@@ -1,0 +1,21 @@
+{
+  "title": "面向 LLM 的数学小题 (Math Puzzles for LLMs)",
+  "upload_type": "dataset",
+  "description": "一组原创的、高开放度开源的面向大语言模型深度推理与构造能力的数学与算法探针小题（Math Puzzles for LLMs）。完整包含题面、评阅标准、完整参考答案与证明、PDF 与 XeLaTeX 源码，以及机器可复算的验证程序与证书。以简体中文为第一语言，README 与项目名称提供英语翻译。本测评集仅为探针，本身不抗数据污染，但针对本集做专项优化无效，因为其背后的命题与评测思路具有抗污染性。",
+  "creators": [
+    {
+      "name": "XCreeperPa"
+    }
+  ],
+  "keywords": [
+    "LLM evaluation",
+    "diagnostic probe",
+    "mathematical reasoning",
+    "math puzzles",
+    "algorithmic reasoning",
+    "formal verification"
+  ],
+  "license": "cc-by-4.0",
+  "language": "zho",
+  "access_right": "open"
+}

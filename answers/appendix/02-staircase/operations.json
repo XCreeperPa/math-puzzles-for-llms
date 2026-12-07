@@ -1,0 +1,7931 @@
+[
+  {
+    "n": 3,
+    "epsilon": 0.2360679774997898,
+    "M": 7,
+    "initial": {
+      "R0": {
+        "x": 1.0,
+        "y": 0.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 2.0,
+        "y": 1.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 2.5,
+        "y": 2.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -2,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 2
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -2,
+        "phase": "移出长度 1 的正方形",
+        "step": 4
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 1,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "remove": true,
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -0.61803398875,
+        "phase": "扩大间隙并居中摆放",
+        "step": 7
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -0.38196601125,
+        "phase": "扩大间隙并居中摆放",
+        "step": 8
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 9
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 10
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 11
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 12
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 13
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 14
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 15
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 16
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 17
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 18
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 19
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 20
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 21
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 1.5,
+        "cy": 1.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.38196601125,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 23
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.61803398875,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -2.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 1.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -2.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 27
+      }
+    ],
+    "batches": [],
+    "strategy": "reverse",
+    "candidateCounts": {
+      "original": 27,
+      "reverse": 27
+    },
+    "variant": "small-fallback",
+    "step_count": 27
+  },
+  {
+    "n": 4,
+    "epsilon": 0.027463231550586276,
+    "M": 86,
+    "initial": {
+      "R0": {
+        "x": 1.5,
+        "y": 0.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 2.5,
+        "y": 1.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 3.0,
+        "y": 2.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 3.5,
+        "y": 3.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -3,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 2
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 4
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 1 的正方形",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 2,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "remove": true,
+        "step": 7
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -0.322875655532,
+        "phase": "扩大间隙并居中摆放",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -0.295412423982,
+        "phase": "扩大间隙并居中摆放",
+        "step": 9
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -0.267949192431,
+        "phase": "扩大间隙并居中摆放",
+        "step": 10
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 11
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 12
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 13
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 14
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 15
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 16
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 17
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 18
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 19
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 20
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 21
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 22
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 23
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 24
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 25
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 26
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 27
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 28
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 29
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 30
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 31
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 32
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 33
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 34
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 35
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 36
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 37
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 38
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 39
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 40
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 41
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 42
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 43
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 44
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 45
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 46
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 47
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 48
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 49
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 50
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 51
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 52
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 53
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 54
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 55
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 56
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 58
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 59
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 60
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 61
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 62
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 63
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 64
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 65
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 66
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 67
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 68
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 69
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 70
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 71
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 72
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 73
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 74
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 75
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 76
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 77
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 78
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 79
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 80
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 81
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 82
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 83
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 84
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 85
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 86
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 87
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 88
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 89
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 90
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 91
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 92
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 93
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 94
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 95
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 96
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 97
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 98
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 99
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 100
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 101
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 102
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 103
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 104
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 105
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 106
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 107
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 108
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 109
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 110
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 111
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 112
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 113
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 114
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 115
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 116
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 117
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 118
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 119
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 120
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 121
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 122
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 123
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 124
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 125
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 126
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 127
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 128
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 129
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 130
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 131
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 132
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 133
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 134
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 135
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 136
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 137
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 138
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 139
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 140
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 141
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 142
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 143
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 144
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 145
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 146
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 147
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 148
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 149
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 150
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 151
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 152
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 153
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 154
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 155
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 156
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 157
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 158
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 159
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 160
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 161
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 162
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 163
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 164
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 165
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 166
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 167
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 168
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 169
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 170
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 171
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 172
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 173
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 174
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 175
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 176
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 177
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 178
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 179
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 180
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 181
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 182
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 183
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 184
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 185
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 186
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 187
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 188
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 189
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 190
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 191
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 192
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 193
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 194
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 195
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 196
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 197
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 198
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 199
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 200
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 201
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 202
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 203
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 204
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 205
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 206
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 207
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 208
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 209
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 210
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 211
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 212
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 213
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 214
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 215
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 216
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 217
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 218
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 219
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 220
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 221
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 222
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 223
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 224
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 225
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 226
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 227
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 228
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 229
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 230
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 231
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 232
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 233
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 234
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 235
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 236
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 237
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 238
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 239
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 240
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 241
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 242
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 243
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 244
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 245
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 246
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 247
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 248
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 249
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 250
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 251
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 252
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 253
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 254
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 255
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 256
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 257
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 258
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 259
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 260
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 261
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 262
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 263
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 264
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 265
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 266
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 267
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.0,
+        "cy": 2.0,
+        "angle": 0.01826507356738252,
+        "degreesExact": "90/86",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 268
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -0.267949192431,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 269
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.295412423982,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 270
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.322875655532,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 271
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -3.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 272
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 1.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 273
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -3.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 274
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 2.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 275
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -3.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 276
+      }
+    ],
+    "batches": [],
+    "strategy": "reverse",
+    "candidateCounts": {
+      "original": 276,
+      "reverse": 276
+    },
+    "variant": "small-fallback",
+    "step_count": 276
+  },
+  {
+    "n": 5,
+    "epsilon": 0.25,
+    "M": 13,
+    "initial": {
+      "R0": {
+        "x": 2.0,
+        "y": 0.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 3.0,
+        "y": 1.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 3.5,
+        "y": 2.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 4.0,
+        "y": 3.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 4.5,
+        "y": 4.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -4,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 2
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 4
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 1,
+        "phase": "移出长度 1 的正方形",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 1 的正方形",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 3,
+        "dy": 0,
+        "phase": "移出长度 1 的正方形",
+        "step": 7
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "remove": true,
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "step": 9
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -1,
+        "phase": "移出长度 1 的正方形",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 2 的矩形",
+        "step": 12
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 5,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 2 的矩形",
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 2,
+        "phase": "移出长度 2 的矩形",
+        "step": 14
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 2,
+        "phase": "移出长度 2 的矩形",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 2,
+        "phase": "移出长度 2 的矩形",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 2 的矩形",
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 3,
+        "dy": 0,
+        "phase": "移出长度 2 的矩形",
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -2,
+        "phase": "移出长度 2 的矩形",
+        "remove": true,
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -1.0,
+        "phase": "扩大间隙并居中摆放",
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -0.75,
+        "phase": "扩大间隙并居中摆放",
+        "step": 21
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -0.5,
+        "phase": "扩大间隙并居中摆放",
+        "step": 22
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 23
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 24
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 25
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 26
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 27
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 28
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 29
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 30
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 31
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 32
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 33
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 34
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 35
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 36
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 37
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 38
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 39
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 40
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 41
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 42
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 43
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 44
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 45
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 46
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 47
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 48
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 49
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 50
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 51
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 52
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 53
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 54
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 55
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 56
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 58
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 59
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 60
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 2.5,
+        "cy": 2.5,
+        "angle": 0.1208304866765305,
+        "degreesExact": "90/13",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 61
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -0.5,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 62
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.75,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 63
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -4.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 64
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 2.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 65
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -4.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 66
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 3.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 67
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -4.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 68
+      }
+    ],
+    "batches": [],
+    "strategy": "reverse",
+    "candidateCounts": {
+      "original": 68,
+      "reverse": 68
+    },
+    "variant": "small-fallback",
+    "step_count": 68
+  },
+  {
+    "n": 6,
+    "epsilon": 0.44719018633874486,
+    "M": 9,
+    "initial": {
+      "R0": {
+        "x": 2.5,
+        "y": 0.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 3.5,
+        "y": 1.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 4.0,
+        "y": 2.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 4.5,
+        "y": 3.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 5.0,
+        "y": 4.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R5": {
+        "x": 5.5,
+        "y": 5.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -4.0,
+        "dy": 0,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -4.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 2
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 2,
+        "cy": 5,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -0.585786437627,
+        "dy": -0.585786437627,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 4
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 0,
+        "cy": 3,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 1,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 7
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 9
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 4,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 12
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "remove": true,
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -1,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 14
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 4,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -1,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "remove": true,
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 3 的矩形",
+        "step": 21
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 6,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 3 的矩形",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 23
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 4,
+        "dy": 0,
+        "phase": "移出长度 3 的矩形",
+        "step": 27
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "remove": true,
+        "step": 28
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -1.658312395178,
+        "phase": "扩大间隙并居中摆放",
+        "step": 29
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -1.211122208839,
+        "phase": "扩大间隙并居中摆放",
+        "step": 30
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -0.7639320225,
+        "phase": "扩大间隙并居中摆放",
+        "step": 31
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 32
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 33
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 34
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 35
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 36
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 37
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 38
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 39
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 40
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 41
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 42
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 43
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 44
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 45
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 46
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 47
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 48
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 49
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 50
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 51
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 52
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 53
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 54
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 55
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 56
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.0,
+        "cy": 3.0,
+        "angle": 0.17453292519943295,
+        "degreesExact": "90/9",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 58
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -0.7639320225,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 59
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -1.211122208839,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 60
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0.341687604822,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 61
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -5.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 62
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 3.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 63
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -5.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 64
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 4.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 65
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -5.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 66
+      }
+    ],
+    "batches": [
+      [
+        1,
+        2
+      ]
+    ],
+    "strategy": "reverse",
+    "variant": "small-fallback",
+    "step_count": 66
+  },
+  {
+    "n": 7,
+    "epsilon": 0.6261326902575863,
+    "M": 8,
+    "initial": {
+      "R0": {
+        "x": 3.0,
+        "y": 0.5,
+        "w": 6,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 4.0,
+        "y": 1.5,
+        "w": 6,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 4.5,
+        "y": 2.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 5.0,
+        "y": 3.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 5.5,
+        "y": 4.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R5": {
+        "x": 6.0,
+        "y": 5.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R6": {
+        "x": 6.5,
+        "y": 6.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -5.0,
+        "dy": 0,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -5.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 2
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 2,
+        "cy": 6,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -0.585786437627,
+        "dy": -0.585786437627,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 4
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 0,
+        "cy": 4,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": 1,
+        "phase": "下方转向、反序缓存：长度 1 至 2",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 7
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 9
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 12
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 5,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "remove": true,
+        "step": 14
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -1,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -6,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 5,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -1,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "remove": true,
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 21
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 2",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -3.0,
+        "dy": 0.0,
+        "phase": "移出长度 3 的矩形",
+        "step": 23
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 1,
+        "cy": 7,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 3 的矩形",
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 27
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 3,
+        "phase": "移出长度 3 的矩形",
+        "step": 28
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 3 的矩形",
+        "step": 29
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 5,
+        "dy": 0,
+        "phase": "移出长度 3 的矩形",
+        "step": 30
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "remove": true,
+        "step": 31
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "step": 32
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "step": 33
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 3 的矩形",
+        "step": 34
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 4 的矩形",
+        "step": 35
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 7,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 4 的矩形",
+        "step": 36
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 37
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 38
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 39
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 4 的矩形",
+        "step": 40
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 5,
+        "dy": 0,
+        "phase": "移出长度 4 的矩形",
+        "step": 41
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "remove": true,
+        "step": 42
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -2.302775637732,
+        "phase": "扩大间隙并居中摆放",
+        "step": 43
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -1.676642947474,
+        "phase": "扩大间隙并居中摆放",
+        "step": 44
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -1.050510257217,
+        "phase": "扩大间隙并居中摆放",
+        "step": 45
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 46
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 47
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 48
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 49
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 50
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 51
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 52
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 53
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 54
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 55
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 56
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 58
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 59
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 60
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 61
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 62
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 63
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 64
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 65
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 66
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 67
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 68
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 3.5,
+        "cy": 3.5,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 69
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.050510257217,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 70
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -1.676642947474,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 71
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0.697224362268,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 72
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -6.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 73
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 4.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 74
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -6.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 75
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 5.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 76
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -6.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 77
+      }
+    ],
+    "batches": [
+      [
+        1,
+        2
+      ]
+    ],
+    "strategy": "reverse",
+    "variant": "small-fallback",
+    "step_count": 77
+  },
+  {
+    "n": 8,
+    "epsilon": 0.7911214920841498,
+    "M": 8,
+    "initial": {
+      "R0": {
+        "x": 3.5,
+        "y": 0.5,
+        "w": 7,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 4.5,
+        "y": 1.5,
+        "w": 7,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 5.0,
+        "y": 2.5,
+        "w": 6,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 5.5,
+        "y": 3.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 6.0,
+        "y": 4.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R5": {
+        "x": 6.5,
+        "y": 5.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R6": {
+        "x": 7.0,
+        "y": 6.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R7": {
+        "x": 7.5,
+        "y": 7.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -5.0,
+        "dy": 0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -5.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 2
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 3,
+        "cy": 7,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -0.585786437627,
+        "dy": -0.585786437627,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 4
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 1,
+        "cy": 5,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": 1,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -5.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 7
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 3,
+        "cy": 6,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -0.87867965644,
+        "dy": -0.87867965644,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 9
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 0,
+        "cy": 3,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": 2,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 12
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 14
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 6,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -1,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -6,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 21
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 6,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 23
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -2,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -7,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 6,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -1,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 27
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 28
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 29
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 30
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 31
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -3.0,
+        "dy": 0.0,
+        "phase": "移出长度 4 的矩形",
+        "step": 32
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 1,
+        "cy": 8,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 4 的矩形",
+        "step": 33
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 34
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 35
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 36
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 37
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 38
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 6,
+        "dy": 0,
+        "phase": "移出长度 4 的矩形",
+        "step": 39
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "remove": true,
+        "step": 40
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 41
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 42
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 43
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 5 的矩形",
+        "step": 44
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 8,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 5 的矩形",
+        "step": 45
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 46
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 47
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 48
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 5 的矩形",
+        "step": 49
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 6,
+        "dy": 0,
+        "phase": "移出长度 5 的矩形",
+        "step": 50
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "remove": true,
+        "step": 51
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -2.936491673104,
+        "phase": "扩大间隙并居中摆放",
+        "step": 52
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -2.14537018102,
+        "phase": "扩大间隙并居中摆放",
+        "step": 53
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -1.354248688935,
+        "phase": "扩大间隙并居中摆放",
+        "step": 54
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 55
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 56
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 58
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 59
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 60
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 61
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 62
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 63
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 64
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 65
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 66
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 67
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 68
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 69
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 70
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 71
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 72
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 73
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 74
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 75
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 76
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 77
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.0,
+        "cy": 4.0,
+        "angle": 0.19634954084936207,
+        "degreesExact": "90/8",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 78
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.354248688935,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 79
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -2.14537018102,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 80
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1.063508326896,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 81
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -7.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 82
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 5.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 83
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -7.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 84
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 6.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 85
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -7.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 86
+      }
+    ],
+    "batches": [
+      [
+        1,
+        3
+      ]
+    ],
+    "strategy": "reverse",
+    "variant": "small-fallback",
+    "step_count": 86
+  },
+  {
+    "n": 9,
+    "epsilon": 0.9449899687775103,
+    "M": 7,
+    "initial": {
+      "R0": {
+        "x": 4.0,
+        "y": 0.5,
+        "w": 8,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 5.0,
+        "y": 1.5,
+        "w": 8,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 5.5,
+        "y": 2.5,
+        "w": 7,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 6.0,
+        "y": 3.5,
+        "w": 6,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 6.5,
+        "y": 4.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R5": {
+        "x": 7.0,
+        "y": 5.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R6": {
+        "x": 7.5,
+        "y": 6.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R7": {
+        "x": 8.0,
+        "y": 7.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R8": {
+        "x": 8.5,
+        "y": 8.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": -6.0,
+        "dy": 0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -6.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 2
+      },
+      {
+        "type": "rotate",
+        "id": "R7",
+        "cx": 3,
+        "cy": 8,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -0.585786437627,
+        "dy": -0.585786437627,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 4
+      },
+      {
+        "type": "rotate",
+        "id": "R7",
+        "cx": 1,
+        "cy": 6,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": 1,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -6.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 7
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 3,
+        "cy": 7,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -0.87867965644,
+        "dy": -0.87867965644,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 9
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 0,
+        "cy": 4,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": 2,
+        "phase": "下方转向、反序缓存：长度 1 至 3",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 12
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 14
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -6,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 7,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -1,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 21
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -7,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 7,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 23
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": -2,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 0,
+        "dy": -8,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 7,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 27
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 0,
+        "dy": -1,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "remove": true,
+        "step": 28
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 29
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 30
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 31
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 32
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 3",
+        "step": 33
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -4.0,
+        "dy": 0.0,
+        "phase": "移出长度 4 的矩形",
+        "step": 34
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 1,
+        "cy": 9,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 4 的矩形",
+        "step": 35
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 36
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 37
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 38
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 39
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 4,
+        "phase": "移出长度 4 的矩形",
+        "step": 40
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 4 的矩形",
+        "step": 41
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 7,
+        "dy": 0,
+        "phase": "移出长度 4 的矩形",
+        "step": 42
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "remove": true,
+        "step": 43
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 44
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 45
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 46
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 4 的矩形",
+        "step": 47
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -3.0,
+        "dy": 0.0,
+        "phase": "移出长度 5 的矩形",
+        "step": 48
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 1,
+        "cy": 9,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 5 的矩形",
+        "step": 49
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 50
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 51
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 52
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 53
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 5 的矩形",
+        "step": 54
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 7,
+        "dy": 0,
+        "phase": "移出长度 5 的矩形",
+        "step": 55
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "remove": true,
+        "step": 56
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 57
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 58
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 59
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 6 的矩形",
+        "step": 60
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 9,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 6 的矩形",
+        "step": 61
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 62
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 63
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 64
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 6 的矩形",
+        "step": 65
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 7,
+        "dy": 0,
+        "phase": "移出长度 6 的矩形",
+        "step": 66
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -6,
+        "phase": "移出长度 6 的矩形",
+        "remove": true,
+        "step": 67
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -3.561552812809,
+        "phase": "扩大间隙并居中摆放",
+        "step": 68
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -2.616562844031,
+        "phase": "扩大间隙并居中摆放",
+        "step": 69
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -1.671572875254,
+        "phase": "扩大间隙并居中摆放",
+        "step": 70
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 71
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 72
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 73
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 74
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 75
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 76
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 77
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 78
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 79
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 80
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 81
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 82
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 83
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 84
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 85
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 86
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 87
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 88
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 89
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 90
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 4.5,
+        "cy": 4.5,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 91
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.671572875254,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 92
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -2.616562844031,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 93
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1.438447187191,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 94
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -8.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 95
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 6.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 96
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -8.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 97
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 7.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 98
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -8.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 99
+      }
+    ],
+    "batches": [
+      [
+        1,
+        3
+      ]
+    ],
+    "strategy": "reverse",
+    "variant": "small-fallback",
+    "step_count": 99
+  },
+  {
+    "n": 10,
+    "epsilon": 1.0897247358851683,
+    "M": 7,
+    "initial": {
+      "R0": {
+        "x": 4.5,
+        "y": 0.5,
+        "w": 9,
+        "h": 1,
+        "a": 0
+      },
+      "R1": {
+        "x": 5.5,
+        "y": 1.5,
+        "w": 9,
+        "h": 1,
+        "a": 0
+      },
+      "R2": {
+        "x": 6.0,
+        "y": 2.5,
+        "w": 8,
+        "h": 1,
+        "a": 0
+      },
+      "R3": {
+        "x": 6.5,
+        "y": 3.5,
+        "w": 7,
+        "h": 1,
+        "a": 0
+      },
+      "R4": {
+        "x": 7.0,
+        "y": 4.5,
+        "w": 6,
+        "h": 1,
+        "a": 0
+      },
+      "R5": {
+        "x": 7.5,
+        "y": 5.5,
+        "w": 5,
+        "h": 1,
+        "a": 0
+      },
+      "R6": {
+        "x": 8.0,
+        "y": 6.5,
+        "w": 4,
+        "h": 1,
+        "a": 0
+      },
+      "R7": {
+        "x": 8.5,
+        "y": 7.5,
+        "w": 3,
+        "h": 1,
+        "a": 0
+      },
+      "R8": {
+        "x": 9.0,
+        "y": 8.5,
+        "w": 2,
+        "h": 1,
+        "a": 0
+      },
+      "R9": {
+        "x": 9.5,
+        "y": 9.5,
+        "w": 1,
+        "h": 1,
+        "a": 0
+      }
+    },
+    "operations": [
+      {
+        "type": "translate",
+        "id": "R9",
+        "dx": -6.0,
+        "dy": 0,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 1
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": -6.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 2
+      },
+      {
+        "type": "rotate",
+        "id": "R8",
+        "cx": 4,
+        "cy": 9,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 3
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": -0.585786437627,
+        "dy": -0.585786437627,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 4
+      },
+      {
+        "type": "rotate",
+        "id": "R8",
+        "cx": 2,
+        "cy": 7,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 5
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 0,
+        "dy": 1,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 6
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -6.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 7
+      },
+      {
+        "type": "rotate",
+        "id": "R7",
+        "cx": 4,
+        "cy": 8,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 8
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -0.87867965644,
+        "dy": -0.87867965644,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 9
+      },
+      {
+        "type": "rotate",
+        "id": "R7",
+        "cx": 1,
+        "cy": 5,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 10
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": 2,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 11
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -6.0,
+        "dy": 0.0,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 12
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 4,
+        "cy": 7,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 13
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": -1.171572875254,
+        "dy": -1.171572875254,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 14
+      },
+      {
+        "type": "rotate",
+        "id": "R6",
+        "cx": 0,
+        "cy": 3,
+        "angle": 0.7853981633974483,
+        "degreesExact": "45",
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 15
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": 3,
+        "phase": "下方转向、反序缓存：长度 1 至 4",
+        "step": 16
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 17
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 18
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 19
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 20
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 21
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1,
+        "dy": 4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 22
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -6,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 23
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 8,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 24
+      },
+      {
+        "type": "translate",
+        "id": "R6",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "remove": true,
+        "step": 25
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": -1,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 26
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -7,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 27
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 8,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 28
+      },
+      {
+        "type": "translate",
+        "id": "R7",
+        "dx": 0,
+        "dy": -3,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "remove": true,
+        "step": 29
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": -2,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 30
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 0,
+        "dy": -8,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 31
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 8,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 32
+      },
+      {
+        "type": "translate",
+        "id": "R8",
+        "dx": 0,
+        "dy": -2,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "remove": true,
+        "step": 33
+      },
+      {
+        "type": "translate",
+        "id": "R9",
+        "dx": -3,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 34
+      },
+      {
+        "type": "translate",
+        "id": "R9",
+        "dx": 0,
+        "dy": -9,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 35
+      },
+      {
+        "type": "translate",
+        "id": "R9",
+        "dx": 8,
+        "dy": 0,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 36
+      },
+      {
+        "type": "translate",
+        "id": "R9",
+        "dx": 0,
+        "dy": -1,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "remove": true,
+        "step": 37
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 38
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 39
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 40
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 41
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "一次抬升，移出长度 1 至 4",
+        "step": 42
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": -4.0,
+        "dy": 0.0,
+        "phase": "移出长度 5 的矩形",
+        "step": 43
+      },
+      {
+        "type": "rotate",
+        "id": "R5",
+        "cx": 1,
+        "cy": 10,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 5 的矩形",
+        "step": 44
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 45
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 46
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 47
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 48
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 5,
+        "phase": "移出长度 5 的矩形",
+        "step": 49
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 50
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 8,
+        "dy": 0,
+        "phase": "移出长度 5 的矩形",
+        "step": 51
+      },
+      {
+        "type": "translate",
+        "id": "R5",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "remove": true,
+        "step": 52
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 53
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 54
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 55
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -5,
+        "phase": "移出长度 5 的矩形",
+        "step": 56
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": -3.0,
+        "dy": 0.0,
+        "phase": "移出长度 6 的矩形",
+        "step": 57
+      },
+      {
+        "type": "rotate",
+        "id": "R4",
+        "cx": 1,
+        "cy": 10,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 6 的矩形",
+        "step": 58
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 59
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 60
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 61
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 6,
+        "phase": "移出长度 6 的矩形",
+        "step": 62
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -4,
+        "phase": "移出长度 6 的矩形",
+        "step": 63
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 8,
+        "dy": 0,
+        "phase": "移出长度 6 的矩形",
+        "step": 64
+      },
+      {
+        "type": "translate",
+        "id": "R4",
+        "dx": 0,
+        "dy": -6,
+        "phase": "移出长度 6 的矩形",
+        "remove": true,
+        "step": 65
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -6,
+        "phase": "移出长度 6 的矩形",
+        "step": 66
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -6,
+        "phase": "移出长度 6 的矩形",
+        "step": 67
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -6,
+        "phase": "移出长度 6 的矩形",
+        "step": 68
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": -2.0,
+        "dy": 0.0,
+        "phase": "移出长度 7 的矩形",
+        "step": 69
+      },
+      {
+        "type": "rotate",
+        "id": "R3",
+        "cx": 1,
+        "cy": 10,
+        "angle": -1.5707963267948966,
+        "degreesExact": "-90",
+        "phase": "移出长度 7 的矩形",
+        "step": 70
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": 7,
+        "phase": "移出长度 7 的矩形",
+        "step": 71
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": 7,
+        "phase": "移出长度 7 的矩形",
+        "step": 72
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": 7,
+        "phase": "移出长度 7 的矩形",
+        "step": 73
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -3,
+        "phase": "移出长度 7 的矩形",
+        "step": 74
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 8,
+        "dy": 0,
+        "phase": "移出长度 7 的矩形",
+        "step": 75
+      },
+      {
+        "type": "translate",
+        "id": "R3",
+        "dx": 0,
+        "dy": -7,
+        "phase": "移出长度 7 的矩形",
+        "remove": true,
+        "step": 76
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": -0.5,
+        "dy": -4.17944947177,
+        "phase": "扩大间隙并居中摆放",
+        "step": 77
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -0.5,
+        "dy": -3.089724735885,
+        "phase": "扩大间隙并居中摆放",
+        "step": 78
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -1.0,
+        "dy": -2.0,
+        "phase": "扩大间隙并居中摆放",
+        "step": 79
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 80
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 81
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 82
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 83
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 84
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 85
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 86
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 87
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 88
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 89
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 90
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 91
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 92
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 93
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 94
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 95
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 96
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 97
+      },
+      {
+        "type": "rotate",
+        "id": "R0",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 98
+      },
+      {
+        "type": "rotate",
+        "id": "R1",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 99
+      },
+      {
+        "type": "rotate",
+        "id": "R2",
+        "cx": 5.0,
+        "cy": 5.0,
+        "angle": 0.2243994752564138,
+        "degreesExact": "90/7",
+        "phase": "逐根转向，总计逆时针 90°",
+        "step": 100
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": -2.0,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 101
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": -3.089724735885,
+        "dy": 0,
+        "phase": "将左侧竖直矩形靠左排齐",
+        "step": 102
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 1.82055052823,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 103
+      },
+      {
+        "type": "translate",
+        "id": "R0",
+        "dx": 0,
+        "dy": -9.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 104
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 7.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 105
+      },
+      {
+        "type": "translate",
+        "id": "R1",
+        "dx": 0,
+        "dy": -9.5,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 106
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 8.0,
+        "dy": 0,
+        "phase": "依次通过出口移出",
+        "step": 107
+      },
+      {
+        "type": "translate",
+        "id": "R2",
+        "dx": 0,
+        "dy": -9.0,
+        "phase": "依次通过出口移出",
+        "remove": true,
+        "step": 108
+      }
+    ],
+    "batches": [
+      [
+        1,
+        4
+      ]
+    ],
+    "strategy": "reverse",
+    "variant": "small-fallback",
+    "step_count": 108
+  }
+]

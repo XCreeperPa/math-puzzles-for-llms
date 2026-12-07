@@ -1,0 +1,22 @@
+bloom at move 12
+bloom at move 35
+bloom at move 37
+37-move witness passed replay and lower-bound search checks.
+prefix UU  nodes 848990392  terminals 0
+prefix UR  nodes 869676049  terminals 0
+prefix UD  nodes 328081177  terminals 0
+prefix UL  nodes 371414684  terminals 0
+prefix RU  nodes 76943564  terminals 0
+prefix RR  nodes 47451802  terminals 0
+prefix RD  nodes 76189803  terminals 0
+prefix RL  nodes 316368427  terminals 0
+prefix DU  nodes 328081177  terminals 0
+prefix DR  nodes 99111155  terminals 0
+prefix DD  nodes 71755093  terminals 0
+prefix DL  nodes 102572164  terminals 0
+prefix LU  nodes 303174384  terminals 0
+prefix LR  nodes 328081177  terminals 0
+prefix LD  nodes 109743842  terminals 0
+prefix LL  nodes 5  terminals 0
+H=36  nodes=4277634895  terminals=0
+Optimal move count: 37.

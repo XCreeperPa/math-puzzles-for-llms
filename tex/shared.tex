@@ -1,0 +1,39 @@
+\documentclass[UTF8,11pt,a4paper,fontset=windows]{ctexart}
+\usepackage[top=23mm,bottom=23mm,left=24mm,right=24mm,footskip=11mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,tabularx,tikz}
+\setmainfont{Times New Roman}
+\setmonofont{Consolas}
+\setCJKsansfont[BoldFont=Microsoft YaHei Bold]{Microsoft YaHei}
+\ctexset{
+  section={format=\large\bfseries,beforeskip=1.35ex,afterskip=.65ex},
+  subsection={format=\normalsize\bfseries,beforeskip=1ex,afterskip=.45ex}
+}
+\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{6pt}
+\linespread{1.18}
+\pagestyle{plain}
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{proposition}{命题}
+\newtheorem{lemma}{引理}
+\theoremstyle{definition}
+\newtheorem{definition}{定义}
+\renewcommand{\proofname}{证明}
+
+\usepackage{mathtools,caption}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage[hidelinks,unicode,bookmarksdepth=0]{hyperref}
+\captionsetup{font=small,skip=5pt,hypcap=false}
+\newcommand{\collectionheading}[1]{%
+  \begin{center}
+  {\Large\bfseries 面向 LLM 的数学小题\par}
+  \vspace{.75ex}{\small 出题人 XCreeperPa\quad #1\par}
+  \end{center}\vspace{.7ex}}
+\newcommand{\problemheading}[2]{%
+  \phantomsection
+  \pdfbookmark[0]{#1\space #2}{problem-#1}
+  \begin{center}{\Large\bfseries #1\quad #2\par}\end{center}\vspace{.6ex}}
+\newcommand{\lead}[1]{\textbf{#1}\quad}
+\newcommand{\code}[1]{\texttt{#1}}
+\raggedbottom
+

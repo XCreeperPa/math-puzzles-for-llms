@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this probe collection, please cite it as below."
+title: "面向 LLM 的数学小题 (Math Puzzles for LLMs)"
+version: "1.0.0"
+date-released: "2026-12-07"
+authors:
+  - family-names: "XCreeperPa"
+    alias: "XCreeperPa"
+repository-code: "https://github.com/XCreeperPa/math-puzzles-for-llms"
+license: "CC-BY-4.0"
+keywords:
+  - "LLM evaluation"
+  - "mathematical reasoning"
+  - "diagnostic probe"
+  - "math puzzles"
+  - "algorithmic reasoning"
+abstract: >-
+  An original, openly released diagnostic probe collection of mathematical and
+  algorithmic puzzles for evaluating large language models, including complete
+  problem statements, full reference solutions, proofs, PDF/XeLaTeX sources,
+  and independently reproducible verification code and certificates. Simplified
+  Chinese is the primary language; English is provided for the project title
+  and README.

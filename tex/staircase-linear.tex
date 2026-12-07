@@ -1,0 +1,565 @@
+\subsection{结论与算法选择}\label{sec:linear-1}
+
+对任意整数  $n\ge3$ ，均存在符合题意的有限操作序列，可以把全部矩形移出。以下给出显式算法，并证明每一步的整个连续运动过程合法。
+
+算法分三种规模。
+
+\begin{center}\small
+\begin{tabularx}{\linewidth}{@{}lX@{}}\toprule
+条件 & 采用的构造\\\midrule
+偶数 $n\ge34$ ，或奇数 $n\ge43$ & 批量取出短条，再用四轮转向处理全部剩余长条\\
+其余 $n\ge12$ & 批量取出短条，继续取至剩$\lfloor n/4\rfloor$根，再用两轮转向收尾\\
+3\ensuremath{\le} $n\le11$ & 取至剩两根或三根，放入安全圆后逐根旋转收尾\\
+\bottomrule\end{tabularx}\end{center}
+
+四轮转向角度为0°\ensuremath{\to}$27^\circ$\ensuremath{\to}$41.5^\circ$\ensuremath{\to}$53.5^\circ$\ensuremath{\to}$90^\circ$。在适用规模中，操作数满足下列上界。
+
+\[
+12n-3\left\lfloor\frac{n-2}{2}\right\rfloor-6
+=\begin{cases}(21n-6)/2,&n\text{为偶数},\\(21n-3)/2,&n\text{为奇数}.\end{cases}
+\]
+
+其余规模仅有有限个，故整个算法的操作数为$O(n)$。每根矩形至少需要移动一次，任何解法至少需要n步，因此最优操作次数的渐近阶为$\Theta(n)$。这里的最优性指随 $n$ 增长的阶数。各固定规模的最少操作数尚未确定。
+
+附录给出八组实例的操作数。具体序列、生成器与严格区间证书见本 PDF 的附件。
+
+\subsection{编号、动作与姿态表示}\label{sec:linear-2}
+
+初始矩形为
+
+\[
+R_0=[0,n-1]\times[0,1],\qquad
+R_i=[i,n]\times[i,i+1]\quad(1\le i<n).
+\]
+
+记 $L_0=L_1=n-1$，$L_i=n-i$（$i\ge1$），宽度均为 $1$。缺口为 $[n-2,n-1]\times\{0\}$。旋转角以逆时针为正。零向量平移可省略，完整移出后直接取走，不另计动作。
+
+所有循环中的动作严格逐根执行。将目标平移到指定位置，指一次从当前位置直达目标的直线平移。
+
+用随矩形转动的指定顶点 $P$表示姿态。
+
+\[
+e_\theta=(\cos\theta,\sin\theta),\quad\nu_\theta=(-\sin\theta,\cos\theta),
+\]
+\[
+R(P,L,\theta)=\{P-u e_\theta-v\nu_\theta:0\le u\le L,0\le v\le1\}.
+\]
+
+$\theta=0$ 时 $P$ 为右上角。$\theta=90^\circ$ 时矩形为 $[P_x,P_x+1]\times[P_y-L,P_y]$。法向投影为 $[P\cdot\nu_\theta-1,P\cdot\nu_\theta]$。
+
+
+\subsection{两个运动引理}\label{sec:linear-3}
+
+\subsubsection{平行布局之间至多每根平移一次}\label{sec:linear-3-1}
+
+设两组布局角度同为θ，矩形编号顺序相同。起始指定顶点为 $P_i$，目标为 $Q_i$，且相邻投影均满足
+
+\[
+P_{i+1}\cdot\nu_\theta-P_i\cdot\nu_\theta\ge1,
+\qquad
+Q_{i+1}\cdot\nu_\theta-Q_i\cdot\nu_\theta\ge1.
+\]
+
+假设两组矩形都在方框内。令
+
+\[
+d_i=(Q_i-P_i)\cdot\nu_\theta.
+\]
+
+依次执行。
+
+\begin{enumerate}
+\item 对 $d_i\le0$ 的矩形，按编号从小到大，平移向量 $Q_i-P_i$。
+\item 对 $d_i>0$ 的矩形，按编号从大到小，平移同样的目标向量。
+\end{enumerate}
+
+全过程无碰撞。
+
+证明可以完全投影到法向的一维区间上。向负方向移动时，下面需要向负方向移动的区间已经就位。下面尚待正移的区间还在其目标位置以下。上面的未移动区间则不会被碰到。正方向的动作按反向编号进行，同理成立。法向投影内部不重叠，原矩形内部就不重叠。
+
+每次是端点布局之间的直线平移。方框凸，所以两端都在框内时，整段平移也在框内。切向位移的大小不影响上述投影分离证明。
+
+\subsubsection{一轮大角度转向可逐根执行}\label{sec:linear-3-2}
+
+设 $0\le\alpha<\beta\le\pi/2$，固定顶点为 $P_0,\ldots,P_{m-1}$。假设对每对相邻顶点及所有 $\theta\in[\alpha,\beta]$，
+
+\[
+(P_{i+1}-P_i)\cdot\nu_\theta\ge1.
+\tag{1}\label{eq:spacing}
+\]
+
+并且每根绕自身 $P_i$ 从 $\alpha$ 转到 $\beta$的整个扫掠都位于方框内。
+
+那么按 $i=0,1,\ldots,m-1$ 的顺序，每根一次绕 $P_i$ 逆时针旋转 $\beta-\alpha$，即可合法完成整轮。
+
+\textbf{与尚未转动的上方矩形分离。} 当前矩形在角度θ时，其任一点在 $\nu_\alpha$ 方向的投影为
+
+\[
+P_i\cdot\nu_\alpha-u\sin(\theta-\alpha)-v\cos(\theta-\alpha)
+\le P_i\cdot\nu_\alpha.
+\]
+
+它不会越过自己的起始上侧支撑线。上方未动矩形的下侧支撑线至少高出1个单位的顶点投影差，因而不会重叠。
+
+\textbf{与已经转好的下方矩形分离。} 在 $\nu_\beta$ 方向，当前矩形任一点满足
+
+\[
+P_i\cdot\nu_\beta+u\sin(\beta-\theta)-v\cos(\beta-\theta)
+\ge P_i\cdot\nu_\beta-1.
+\]
+
+下方已转好的矩形最高投影不超过 $P_j\cdot\nu_\beta$（$j<i$）。由式~\eqref{eq:spacing}，两者分离。
+
+非相邻矩形的顶点投影差是相邻差之和，因此同样安全。
+
+这个证明允许同一时刻有些矩形已到 $\beta$、有些仍在 $\alpha$。中间只有当前这一根在动。
+
+\subsection{批量取出长度1至q的矩形}\label{sec:linear-4}
+
+本节用于 $n\ge6$。令
+
+\[
+q=\left\lfloor\frac{n-2}{2}\right\rfloor\ge2.
+\]
+
+目标是在左上方形成贴顶的竖直缓存，长度从左到右依次为
+
+\[
+q,q-1,\ldots,2,1.
+\]
+
+长度为 $k$ 的矩形最终占据
+
+\[
+C_k=[q-k,q-k+1]\times[n-k,n].
+\]
+
+\subsubsection{先存单位正方形}\label{sec:linear-4-1}
+
+将 $R_{n-1}$ 水平平移向量 $(q-n,0)$，得到
+
+\[
+C_1=[q-1,q]\times[n-1,n].
+\]
+
+顶行没有其他矩形，故该动作合法。正方形不需要旋转，也不单独退出。
+
+\subsubsection{其他短条在缓存下方转向}\label{sec:linear-4-2}
+
+按 $k=2,3,\ldots,q$ 处理。令
+
+\[
+i=n-k,\quad j=q-k,\quad h=n-k+1,\quad
+d=k\left(1-\frac1{\sqrt2}\right).
+\]
+
+对 $R_i$ 依次执行。
+
+\begin{enumerate}
+\item 水平平移至 $[j,q]\times[h-1,h]$。
+\item 绕 $P=(q,h)$ 逆时针旋转 $45^\circ$。
+\item 平移 $(-d,-d)$。
+\item 绕 $Q=(j,n-2k+1)$ 逆时针旋转 $45^\circ$。
+\item 向上平移 $k-1$。
+\end{enumerate}
+
+第四步完成后的矩形为
+
+\[
+[j,j+1]\times[n-2k+1,n-k+1],
+\]
+
+第五步将其送入 $C_k$。每根短条用五步入库，已缓存的矩形不必重新排列。
+
+\subsubsection{转向全过程的合法性}\label{sec:linear-4-3}
+
+尚未处理的水平矩形都位于 $y-x\le1$ 一侧。第一次旋转中任一点可写成
+
+\[
+x=q-u\cos\theta+v\sin\theta,\qquad
+y=h-u\sin\theta-v\cos\theta,
+\]
+
+其中 $0\le u\le k, 0\le v\le1, 0\le\theta\le\pi/4$。于是
+
+\[
+y-x\ge h-q-\sqrt2
+=n-k+1-q-\sqrt2
+\ge3-\sqrt2>1.
+\]
+
+中间的斜向平移保持 $y-x$ 不变。第二次旋转以 $Q$ 为基点，长边方向从 $45^\circ$ 转至 $90^\circ$，对 $y-x$ 的贡献非负，短边贡献至少为 $-\sqrt2$，故仍有
+
+\[
+y-x\ge n-k-q+1-\sqrt2>1.
+\]
+
+因此两次旋转和中间平移均与剩余水平矩形分离。
+
+已有缓存长度小于 $k$，底边均不低于 $h$。转向全过程满足 $y\le h$，所以与已有缓存不发生内部重叠。转动时横坐标位于 $[j,q+1]$，最低点不低于 $n-2k\ge2$，最高点不超过 $n-1$，故不穿墙。斜向平移的各点坐标介于两端姿态之间，也不越墙。
+
+最后向上入库时，其他缓存都位于第 $j+1$ 列或更右边。在第 $j$ 列内部，剩余水平矩形的顶边最高为 $j+1$，而目标矩形的初始底边满足
+
+\[
+(n-2k+1)-(j+1)=n-k-q\ge2.
+\]
+
+因此上移合法。最初水平就位始终在目标原行中进行，其他水平矩形在其下方，已有缓存在该行上方，也合法。
+
+\subsubsection{一次抬升，清空整批缓存}\label{sec:linear-4-4}
+
+缓存完成后，剩余水平矩形为 $R_0,\ldots,R_{n-q-1}$。从上到下依次移动。
+
+\begin{itemize}
+\item 对 $i=n-q-1,\ldots,1$，令 $R_i$ 上移 $q$。
+\item 对 $R_0$，执行一次平移 $(1,q)$。
+\end{itemize}
+
+这里把 $R_0$ 的右移合并在抬升中，之后所有剩余水平矩形均位于 $x\ge1$。
+
+第 $j$ 列缓存的底边为 $n-q+j$。能够进入该列内部的水平矩形，抬升后的顶边不超过 $q+j+1$。由
+
+\[
+2q+1\le n
+\]
+
+可知两者不重叠。对 $R_0$，整个斜向平移的顶边不超过 $q+1\le n-q$，也低于缓存。其他水平矩形已抬升，最低底边为 $q+1$。故这次斜移安全。
+
+随后按 $k=q,q-1,\ldots,1$ 退出。令 $j=q-k$，对缓存中的长度 $k$ 矩形依次执行。
+
+\begin{enumerate}
+\item 左移 $j$，到达 $[0,1]\times[n-k,n]$。
+\item 下移 $n-k$，到达 $[0,1]\times[0,k]$。
+\item 右移 $n-2$，对准缺口。
+\item 下移 $k$，然后取走。
+\end{enumerate}
+
+当前矩形始终是最左侧尚未取出的缓存，故左移不穿过其他缓存。第0列内部没有水平障碍，下降安全。所有水平矩形的底边至少为 $q\ge k$，所以底部右移安全。最后的下移始终处于缺口正下方。
+
+
+清空缓存后暂不复位。记 $m=n-q$。剩余的 $R_0,\ldots,R_{m-1}$ 全部水平，右端均为 $n$，顶边为 $q+i+1$。缓存与取出共 $n+8q-5$ 步。四轮分支直接进入第\ref{sec:linear-5}节，其他分支进入第\ref{sec:linear-6}节。
+
+
+\subsection{四轮转向分支}\label{sec:linear-5}
+
+本节用于偶数 $n\ge34$ 或奇数 $n\ge43$ ，q、m及起始状态由第\ref{sec:linear-4}节给出。
+
+\subsubsection{逐步构造}\label{sec:linear-5-1}
+
+第一轮的目标顶点为 $P_0=(n-1,q)$ 和 $P_i=(n-i,q+i+1)$（$i\ge1$）。将 $R_0$ 平移 $(-1,-1)$，将各 $R_i$ 平移 $(-i,0)$。随后按编号递增，各绕 $P_i$ 逆时针转 $27^\circ$。
+
+后三轮的起止角 $(\alpha,\beta)$ 依次为 $(27^\circ,41.5^\circ)$、$(41.5^\circ,53.5^\circ)$、$(53.5^\circ,90^\circ)$。令 $c=\cos\alpha$、$s=\sin\beta$，设置
+
+\[
+X_0=n-1,\quad Y_0=(n-1)s+1,\quad X_*=(n-m+1)c+1,
+\]
+
+\[
+P_i=\left(X_0+\frac{i}{m-1}(X_*-X_0),\quad Y_0+\frac{i}{m-1}(n-Y_0)\right).
+\]
+
+保持角度 $\alpha$，用平行重排引理将各矩形平移到指定顶点。记位移向量为 $D_i$，先按编号递增处理 $D_i\cdot\nu_\alpha\le0$ 的矩形，再按编号递减处理 $D_i\cdot\nu_\alpha>0$ 的矩形。之后按编号递增，各绕自己的 $P_i$ 转 $\beta-\alpha$。
+
+到 $90^\circ$ 后，按 $i=m-1,\ldots,1$，把竖条依次靠左排入第 $0,\ldots,m-2$ 列。再按 $i=0,\ldots,m-1$，将各条水平对准出口 $[n-2,n-1]$，向下平移 $n$ 并取走。
+
+上述每项平移或旋转各算一次，始终只移动一根。
+
+\subsubsection{连续运动合法性}\label{sec:linear-5-2}
+
+使用第\ref{sec:linear-3}节的两条引理。同角度有序布局之间，每根一次平移即可重排。指定顶点的法向间距足够时，可以从下到上逐根完成整轮转向。两条引理不要求各轮角度相等。以下核验新角度所需的全部条件。
+
+\paragraph{第一轮}
+
+相邻顶点差为 $(0,2)$ 或 $(-1,1)$。对 $0\le\theta\le27^\circ$，法向间距分别为 $2\cos\theta$ 和 $\sin\theta+\cos\theta$，均至少为 $1$。转动时横坐标在 $[0,n-1+\sin27^\circ]$ 内，纵坐标不高于指定顶点。最低点不低于
+
+\[
+q-(n-1)\sin27^\circ-\cos27^\circ.
+\]
+
+$L\sin\theta+\cos\theta$ 在此区间递增，因为剩余长度 $L\ge q+1\ge17$。基点 $n=34,43$ 的严格下界分别为 $0.127306984406$、$0.041392486750$。$n$ 每增加 $2$，该下界增加 $1-2\sin27^\circ>0.092019000520$。因此第一轮全程在框内。
+
+\paragraph{后三轮墙界}
+
+转动期间 $\alpha\le\theta\le\beta$，坐标满足
+
+\[
+P_{i,x}-L_i\cos\theta\le x\le P_{i,x}+\sin\theta,
+\quad P_{i,y}-L_i\sin\theta-\cos\theta\le y\le P_{i,y}.
+\]
+
+由 $P_{i,x}\le n-1$、$P_{i,y}\le n$ 和 $P_{i,y}\ge(n-1)\sin\beta+1$，右、上、下三面均安全。左侧对 $i=0$ 直接成立。对 $i\ge1$ 令 $t=i/(m-1)$，则
+
+\[
+P_{i,x}-L_i\cos\alpha=(1-t)[n(1-\cos\alpha)-1]+t\ge0,
+\]
+
+这里 $\alpha\ge27^\circ$、$n\ge34$，且 $34(1-\cos27^\circ)-1>2.705778177595$。
+
+\paragraph{后三轮相邻分离}
+
+相邻顶点差为 $(-A,B)$，其中
+
+\[
+A=\frac{n-2-(n-m+1)\cos\alpha}{m-1},\quad
+B=\frac{(n-1)(1-\sin\beta)}{m-1}.
+\]
+
+$A>0$、$B\ge0$。$f(\theta)=A\sin\theta+B\cos\theta$ 是凹函数，故只需证明 $f(\alpha),f(\beta)\ge1$。
+
+偶数时 $A=2-\cos\alpha-4/n$，$B=(2-2/n)(1-\sin\beta)$。奇数时
+\[
+A=2-\cos\alpha-\frac{6-2\cos\alpha}{n+1},\qquad
+B=\left(2-\frac{4}{n+1}\right)(1-\sin\beta).
+\]
+同一奇偶类中 $A,B$ 均随 $n$ 不减，所以只需核验 $n=34,43$。
+
+下表给出 $\min\{f(\alpha),f(\beta)\}-1$ 向下舍入后的严格下界。
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrr@{}}\toprule
+轮次 & $n=34$ & $n=43$\\\midrule
+$27^\circ$\ensuremath{\to}$41.5^\circ$ & 0.033594523476 & 0.033838956887\\
+$41.5^\circ$\ensuremath{\to}$53.5^\circ$ & 0.036175448410 & 0.041617885938\\
+$53.5^\circ$\ensuremath{\to}$90^\circ$ & 0.034989947886 & 0.041678697622\\
+\bottomrule\end{tabular*}\end{center}
+
+各项下界均为正。\code{solver/certify.py}用 Machin 恒等式的反正切交错级数给出π的有理区间，再用正弦、余弦Taylor多项式及Lagrange余项做有理区间运算，生成\code{certificate.json}。所有关键下界均严格为正。
+
+因此各轮平移的起终布局满足重排引理，各轮旋转满足逐根转向引理。最终相邻顶点横向间距大于1。先从左到右把$R_{m-1},\ldots,R_1$靠左排齐，各次均向左移动且不穿过其他条。其后从右到左逐根对准出口，剩余列均在出口左侧。向下退出始终处于缺口列内，所以完整过程连续合法。
+
+
+\subsubsection{操作数}\label{sec:linear-5-3}
+
+批量取出用 $n+8q-5$ 步，四轮准备与旋转至多用 $8m$ 步，竖直排齐和退出共 $3m-1$ 步。合计不超过 $12n-3q-6$ 步。例如 $n=100$ 的构造为 $1047$ 步。
+
+
+\subsection{中小规模的逐根处理}\label{sec:linear-6}
+
+\subsubsection{继续取短条}\label{sec:linear-6-1}
+
+对未采用第\ref{sec:linear-5}节且 $n\ge6$ 的规模，先完成第\ref{sec:linear-4}节。若 $n\ge12$ ，令目标剩余根数r=$\lfloor n/4\rfloor$。若6\ensuremath{\le} $n\le11$ ，令r=3。
+
+将 $R_0,\ldots,R_{n-q-2}$ 依次各下移 $q$，保留最上面的 $R_{n-q-1}$ 在顶行。然后按 $k=q+1,\ldots,n-r$ 处理长度 $k$ 的矩形 $R_i$，其中 $i=n-k$。
+
+\begin{enumerate}
+\item 平移至 $[1,k+1]\times[n-1,n]$。
+\item 绕 $(1,n)$ 顺时针旋转 $90^\circ$，成为 $[0,1]\times[n-k,n]$。
+\item 按 $j=i-1,\ldots,0$，将其余矩形各上移 $k$。
+\item 目标依次下移 $n-k$、右移 $n-2$、下移 $k$，取走。
+\item 若 $k<n-r$，按 $j=0,\ldots,i-2$ 把横条各下移 $k$，保留最上面一根。若 $k=n-r$，所有剩余横条均不复位。
+\end{enumerate}
+
+每一轮开始，除顶行目标外，$R_0=[1,n]\times[0,1]$，$R_j=[j,n]\times[j,j+1]$（$j\ge1$）。每轮取走一根。由于 $r\ge3$，始终有 $k\le n-3$。
+
+结束后只剩 $R_0,\ldots,R_{r-1}$，右端为 $n$，顶边为 $n-r+i+1$。$n\ge12$ 进入第\ref{sec:linear-7}节，$6\le n\le11$ 进入第\ref{sec:linear-8}节。
+
+\subsubsection{顶部转向的连续合法性}\label{sec:linear-6-2}
+
+令 $c=\cos\theta,s=\sin\theta$，转动矩形内任一点为
+
+\[
+x=1+uc-vs,\qquad y=n-us-vc,
+\]
+
+其中 $0\le u\le k, 0\le v\le1, 0\le\theta\le\pi/2$。有
+
+\[
+0\le x\le k+1<n,\qquad y\ge n-\sqrt{k^2+1}>n-k-1.
+\]
+
+只有最高障碍行 $[n-k-1,n]\times[n-k-1,n-k]$ 可能接近它，而该行左端至少为2。
+
+若某点探入 $y<n-k$，则 $us+vc>k$。对中间角度，
+
+\[
+x<1+kc-\frac{ks(1-s)}c
+=1+\frac{kc}{1+s}.
+\]
+
+该部分非空又要求 $ks+c>k$，从而 $kc/(1+s)<1$，故 $x<2$。也就是说，探入障碍高度的部分全部留在障碍左侧。两个端点角度直接检查即可。
+
+后续目标在第0列、水平障碍在 $x\ge1$，底部通道高度为 $k$，因此抬升与退出合法。复位按从下到上的顺序进行，不会穿过未复位矩形。
+
+\subsubsection{$n=3$ 、4、5的启动}\label{sec:linear-6-3}
+
+这三个规模不使用第一批合并缓存。先处理单位正方形。
+
+\begin{enumerate}
+\item 正方形左移 $n-1$，到左上角。
+\item 从上到下将 $R_{n-2},\ldots,R_1$ 各上移1。
+\item 将 $R_0$ 平移 $(1,1)$。
+\item 正方形下移 $n-1$、右移 $n-2$、下移1，取走。
+\end{enumerate}
+
+这些动作分别使用顶行、第0列和高1的底部通道。$R_0$ 斜移的顶边不超过2，其他水平矩形底边至少为2，故合法。
+
+\begin{itemize}
+\item $n=3,4$。剩余矩形不复位，直接进入第\ref{sec:linear-8}节收尾。
+\item $n=5$。将 $R_0,R_1,R_2$ 各下移1，保留长度2的 $R_3$ 在顶行。按第\ref{sec:linear-6-1}节处理长度2，然后进入第\ref{sec:linear-8}节收尾。
+\end{itemize}
+
+\subsection{两轮较大转角收尾}\label{sec:linear-7}
+
+对进入本节的 $n\ge12$，令 $m=\lfloor n/4\rfloor$、$H=n-m$。第\ref{sec:linear-6}节结束后只剩 $R_0,\ldots,R_{m-1}$，并保留最后一次抬升。将 $R_0$ 平移 $(-1,-1)$，其余 $R_i$ 平移 $(-i,0)$，使指定顶点为 $P_0=(n-1,H)$、$P_i=(n-i,H+i+1)$（$i\ge1$）。
+
+令 $\alpha=\arcsin(3/4)$、$c=\sqrt7/4$、$t=\cot\alpha=\sqrt7/3$。按编号递增，各绕 $P_i$ 旋转 $\alpha$。其最低点至少为
+
+\[H-(n-1)\cdot\frac34-\frac{\sqrt7}{4}\ge\frac{3-\sqrt7}{4}>0.\]
+
+第一对相邻顶点的法向间距为 $2\cos\theta\ge\sqrt7/2>1$，其余为 $\sin\theta+\cos\theta\ge1$，故逐根转向引理适用。
+
+在角度 $\alpha$ 下，将顶点平移至
+
+\[Q_0=(n-1,n),\qquad Q_i=(n-i-(i+1)t,n)\quad(i\ge1).\]
+
+全部平移的法向分量相同且为正，故按编号从大到小移动即可。目标矩形左端的最小值出现在最后一根，为
+
+\[n(1-c)-m(1+t-c)+(1-c)>0,\]
+
+其中 $m\le n/4$ 使 $n$ 的系数仍为正。目标布局全部在框内。
+
+再按编号递增，各绕 $Q_i$ 转至竖直。第一对顶点横向差为 $2t$，其余为 $1+t$。在 $[\alpha,90^\circ]$ 上法向间距分别至少为 $2c$ 和 $\sin\alpha+\cos\alpha$，均大于 $1$。整个转动的最低点不低于 $n-\sqrt{(n-1)^2+1}>0$，其他墙界直接成立。
+
+每根竖直后立即平移对准出口并下移 $n$ 取走。第一根只需左移 $1$。此时第二根的最右边不超过 $n-1-2t+\sin\alpha<n-2$，因为 $2\sqrt7/3-3/4>1$。其余未转矩形更靠左。随后各根向右对准出口也畅通。
+
+准备、第一轮旋转、整体重排、第二轮旋转、对准和退出各m步，共6m步。例如 $n=20$ 的完整序列为237步。
+
+
+
+\subsection{安全圆收尾（$3\le n\le11$）}\label{sec:linear-8}
+
+令
+
+\[
+m=\begin{cases}2,&n=3,\\3,&n\ge4,\end{cases}
+\qquad C=(n/2,n/2).
+\]
+
+剩余长度为 $\ell_0=\ell_1=n-1$，以及 $\ell_2=n-2$（若 $m=3$）。
+
+\subsubsection{放入安全圆}\label{sec:linear-8-1}
+
+当 $n\ge4$ 时，定义
+
+\[
+A=\frac{\sqrt{2n-1}}2,\qquad B=\sqrt{n-1},\qquad
+g=\frac{A+B-3}{2}>0,
+\]
+
+\[
+y_0=\frac12-A,\quad y_1=\frac{B-A}{2},\quad y_2=B-\frac12.
+\]
+
+当 $n=3$ 时，定义
+
+\[
+g=\sqrt5-2,\qquad y_0=-\frac{1+g}{2},\quad y_1=\frac{1+g}{2}.
+\]
+
+按 $i=0,1,\ldots,m-1$ 的顺序，将每根矩形一次平移，使中心到达
+
+\[
+(n/2,n/2+y_i).
+\]
+
+每根向下进入目标高度。尚未移动的矩形在它原位置上方，已经放好的矩形在其目标位置下方，并留有间隙。具体而言，$n\ge5$ 时原中心高度分别为 $n-5/2,n-3/2,n-1/2$，目标中心逐项不高于原中心。$n=3,4$ 的原中心高度为 $i+3/2$，代入同样成立。相邻目标中心的高度差为 $1+g$。故准备平移全程不碰撞。
+
+所有矩形均位于以 $C$ 为圆心、半径 $n/2$ 的闭圆内。对 $n\ge4$，只需利用
+
+\[
+\frac{(n-1)^2}{4}+A^2=\frac{n^2}{4},\qquad
+\frac{(n-2)^2}{4}+B^2=\frac{n^2}{4},
+\]
+
+并检查 $|y_1|+1/2\le A$。对 $n=3$，角点的距离平方为 $1+5/4=9/4$。此闭圆完全位于方框内。
+
+\subsubsection{有限次单矩形旋转}\label{sec:linear-8-2}
+
+令 $a=(n-1)/2$，并取
+
+\[
+t=\begin{cases}g/2,&n=3,\\A-1,&n\ge4.\end{cases}
+\]
+
+选取满足下式的最小正整数 $M$。
+
+\[
+a\sin\frac{\pi}{2M}
++t\left(1-\cos\frac{\pi}{2M}\right)<g.
+\]
+
+由于左端在 $M\to\infty$ 时趋于0，而 $g>0$，该整数一定存在。可从 $M=1$ 起顺序检查。
+
+令 $\delta=\pi/(2M)$。执行 $M$ 轮，每轮按 $R_0,R_1,\ldots,R_{m-1}$ 的顺序，各绕同一固定点 $C$ 逆时针旋转一次 $\delta$。每一步仍然只移动一根。
+
+墙的安全性由安全圆保证。对于任意上下两根，在上方矩形的旋转坐标系中，下方矩形的领先角度为 $0\le\phi\le\delta$。其最高点相对原上边的升高不超过
+
+\[
+a\sin\phi+t(1-\cos\phi)
+\le a\sin\delta+t(1-\cos\delta)<g.
+\]
+
+因此仍有一条水平分隔线位于两根之间，内部不重叠。所有轮次结束后，每根都恰好转过 $90^\circ$。
+
+\subsubsection{排齐后退出}\label{sec:linear-8-3}
+
+旋转后 $R_i$ 的中心为 $(n/2-y_i,n/2)$，从右到左依次为 $R_0,R_1,\ldots$。
+
+先按 $i=m-1,m-2,\ldots,1$ 的顺序，将这些矩形水平移到左侧第 $m-1-i$ 列的中心。每次都是从最左侧尚未排齐的矩形开始，因此不会穿过其他矩形。
+
+再按 $i=0,1,\ldots,m-1$ 的顺序，将当前最右侧矩形平移至中心横坐标 $n-3/2$，随后下移 $(n+\ell_i)/2$，取走。已排齐的其他矩形都在它左侧，退出通道畅通。对小规模中可能出现的向左对准出口动作，直接代入上述坐标也不穿过其他矩形。
+
+\subsection{完整性、终止性与复杂度}\label{sec:linear-9}
+
+三个规模分支互相覆盖且不冲突。 $n\ge6$ 时缓存阶段取出1,…,q。四轮分支将剩余矩形全部竖直后退出。中小规模分支逐根取到指定剩余根数，再按第\ref{sec:linear-7}节或第\ref{sec:linear-8}节收尾。 $n=3$ 、4、5由第\ref{sec:linear-6-3}节启动并在第\ref{sec:linear-8}节结束。
+
+所有平移与旋转在全过程中的合法性已分别证明。每次只有一根在运动，旋转中心在该次动作中固定。退出时矩形横向区间始终为[n\ensuremath{-}2,n\ensuremath{-}1]，最终上边到达y=0，符合允许边界接触的取走规则。
+
+缓存、逐根处理和大角度转向均为有限循环。安全圆中的M因g>0而有限。算法必定终止。
+
+所有 $n\ge43$ 采用四轮分支，步数为$O(n)$。其余n仅有限个，故整个算法为$O(n)$。结合每根至少移动一次的$\Omega(n)$下界，得到最优阶$\Theta(n)$。
+
+\clearpage
+\subsection{八组具体序列与动画}\label{sec:linear-10}
+
+附件中的《八组具体操作序列》逐条列出 $n=3$ ,4,5,6,7,8,9,10全部动作，包含矩形编号、平移向量或旋转中心和有向角。旋转角度同时保留精确表达式，如90/M度。坐标小数是本答案根式公式的数值表示。
+
+\code{operations.csv}与\code{operations.json}是同样八组序列的机器可读版本。\code{animation.html}可离线切换、播放、暂停、单步、拖动进度及导出，默认展示 $n=100$ 的四轮构造，可一键切换 $n=3$ 并选择八组原题实例。
+
+下表列出八组构造的操作数。
+
+\begin{center}\small
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}\toprule
+n & 操作数 & 安全圆旋转轮数M & 每次旋转角\\\midrule
+3 & 27 & 7 & +90/7度\\
+4 & 276 & 86 & +90/86度\\
+5 & 68 & 13 & +90/13度\\
+6 & 66 & 9 & +90/9度\\
+7 & 77 & 8 & +90/8度\\
+8 & 86 & 8 & +90/8度\\
+9 & 99 & 7 & +90/7度\\
+10 & 108 & 7 & +90/7度\\
+\bottomrule\end{tabular*}\end{center}
+
+\subsection{程序与核验}
+请从 PDF 的附件面板提取并解压附录 ZIP，在 \code{02-staircase} 目录运行以下命令。\label{sec:linear-11}
+
+使用Python标准库即可生成任意 $n\ge3$ 的完整序列。
+
+\begin{verbatim}
+python solver/solve.py 100 --output n100.json
+\end{verbatim}
+
+关键不等式的严格有理区间证书可独立重建。
+
+\begin{verbatim}
+python solver/certify.py
+\end{verbatim}
+
+可选的独立轨迹采样需要NumPy。
+
+\begin{verbatim}
+python solver/solve.py 10 --verify --output n10.json
+\end{verbatim}
+
+解析证明负责任意n及连续运动的合法性。采样检查代码生成结果与构造一致。核验记录见\code{verification.json}和\code{four-stage-verification.json}。

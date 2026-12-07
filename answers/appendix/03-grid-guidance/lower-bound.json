@@ -1,0 +1,4430 @@
+{
+  "horizon": 34,
+  "base_variables": 52952,
+  "base_clauses": 218407,
+  "base_cnf_sha256": "5e16d91e22066c04bcef6abf34ee02dabdb7d25675aa968b965455b0ab92fbc3",
+  "engine": "CaDiCaL 1.9.5",
+  "result": "UNSAT",
+  "groups": 106,
+  "schedules": 6572,
+  "direct_schedules": 6553,
+  "portal_schedules": 19,
+  "group_results": [
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 11,
+      "schedules": 171,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 7.03
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 12,
+      "schedules": 153,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 4.47
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 13,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.97
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 14,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 6.23
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 15,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 12.2
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 16,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.75
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 17,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 16.33
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 18,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 16.86
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 19,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 33.0
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 20,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 41.03
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 21,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 54.83
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 22,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 181.95
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 23,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 326.0
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 24,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 475.45
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 25,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "four portal counts",
+      "checks": [
+        {
+          "upper_count": 3,
+          "result": "UNSAT",
+          "seconds": 24.36
+        },
+        {
+          "upper_count": 0,
+          "result": "UNSAT",
+          "seconds": 11.766
+        },
+        {
+          "upper_count": 1,
+          "result": "UNSAT",
+          "seconds": 32.61
+        },
+        {
+          "upper_count": 2,
+          "result": "UNSAT",
+          "seconds": 28.484
+        }
+      ]
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 26,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "four portal counts",
+      "checks": [
+        {
+          "upper_count": 3,
+          "result": "UNSAT",
+          "seconds": 41.766
+        },
+        {
+          "upper_count": 0,
+          "result": "UNSAT",
+          "seconds": 25.75
+        },
+        {
+          "upper_count": 1,
+          "result": "UNSAT",
+          "seconds": 72.125
+        },
+        {
+          "upper_count": 2,
+          "result": "UNSAT",
+          "seconds": 72.828
+        }
+      ]
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 27,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "four portal counts",
+      "checks": [
+        {
+          "upper_count": 3,
+          "result": "UNSAT",
+          "seconds": 107.797
+        },
+        {
+          "upper_count": 0,
+          "result": "UNSAT",
+          "seconds": 28.016
+        },
+        {
+          "upper_count": 1,
+          "result": "UNSAT",
+          "seconds": 123.421
+        },
+        {
+          "upper_count": 2,
+          "result": "UNSAT",
+          "seconds": 163.047
+        }
+      ]
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 28,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 765.17
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 11,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 2.14
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 12,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 1.08
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 13,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.67
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 14,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 1.86
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 15,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 4.91
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 16,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 6.23
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 17,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.09
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 18,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.0
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 19,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.81
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 20,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 18.91
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 21,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 37.53
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 22,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 55.02
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 23,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 90.14
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 24,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 54.25
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 25,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.02
+    },
+    {
+      "order": [
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 26,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.0
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 8,
+      "schedules": 171,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 4.2
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 9,
+      "schedules": 153,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 1.08
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 10,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 6.61
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 11,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 4.59
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 12,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.36
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 13,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 7.5
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 14,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.88
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 15,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 7.61
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 16,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.44
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 17,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.5
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 18,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 13.11
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 19,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 17.84
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 20,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 14.81
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 21,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 18.52
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 22,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 29.06
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 23,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 28.33
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 24,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 54.39
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          6
+        ]
+      ],
+      "first": 25,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 35.12
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 8,
+      "schedules": 190,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.27
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 9,
+      "schedules": 171,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 3.67
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 10,
+      "schedules": 153,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.42
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 11,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.61
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 12,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.0
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 13,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 6.95
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 14,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.44
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 15,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 7.75
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 16,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 12.58
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 17,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.3
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 18,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 18.98
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 19,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 14.48
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 20,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 18.58
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 21,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 16.08
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 22,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 24.31
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 23,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 36.77
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 24,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 71.38
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 25,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 60.92
+    },
+    {
+      "order": [
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 26,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 51.95
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 10,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.83
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 11,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.41
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 12,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.73
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 13,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.41
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 14,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 1.64
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 15,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.39
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 16,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.38
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 17,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.62
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 18,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.86
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 19,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 1.84
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 20,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.11
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 21,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.12
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 22,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.94
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 23,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 9.42
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 24,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.0
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          1
+        ],
+        [
+          9,
+          4
+        ]
+      ],
+      "first": 25,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 0.0
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 10,
+      "schedules": 190,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 4.62
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 11,
+      "schedules": 171,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 3.2
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 12,
+      "schedules": 153,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.5
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 13,
+      "schedules": 136,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 3.33
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 14,
+      "schedules": 120,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.5
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 15,
+      "schedules": 105,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 3.75
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 16,
+      "schedules": 91,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 8.25
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 17,
+      "schedules": 78,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 5.81
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 18,
+      "schedules": 66,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 11.77
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 19,
+      "schedules": 55,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 10.59
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 20,
+      "schedules": 45,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 26.38
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 21,
+      "schedules": 36,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 24.56
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 22,
+      "schedules": 28,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 29.53
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 23,
+      "schedules": 21,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 30.66
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 24,
+      "schedules": 15,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 27.72
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 25,
+      "schedules": 10,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 32.66
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 26,
+      "schedules": 6,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 71.53
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 27,
+      "schedules": 3,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 94.92
+    },
+    {
+      "order": [
+        [
+          9,
+          6
+        ],
+        [
+          9,
+          4
+        ],
+        [
+          9,
+          1
+        ]
+      ],
+      "first": 28,
+      "schedules": 1,
+      "result": "UNSAT",
+      "method": "direct SAT",
+      "seconds": 82.81
+    }
+  ],
+  "direct_crosscheck": {
+    "result": "UNSAT",
+    "groups": 106,
+    "schedules": 6572,
+    "group_results": [
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 11,
+        "schedules": 171,
+        "result": "UNSAT",
+        "seconds": 7.03
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 12,
+        "schedules": 153,
+        "result": "UNSAT",
+        "seconds": 4.47
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 13,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 9.97
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 14,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 6.23
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 15,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 12.2
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 16,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 10.75
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 17,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 16.33
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 18,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 16.86
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 19,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 33.0
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 20,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 41.03
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 21,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 54.83
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 22,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 181.95
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 23,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 326.0
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 24,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 475.45
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 25,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 1267.7
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 26,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 1779.12
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 27,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 1443.92
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 28,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 765.17
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 11,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 2.14
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 12,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 1.08
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 13,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 5.67
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 14,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 1.86
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 15,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 4.91
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 16,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 6.23
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 17,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 8.09
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 18,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 9.0
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 19,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 8.81
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 20,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 18.91
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 21,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 37.53
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 22,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 55.02
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 23,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 90.14
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 24,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 54.25
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 25,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 0.02
+      },
+      {
+        "order": [
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 26,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 0.0
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 8,
+        "schedules": 171,
+        "result": "UNSAT",
+        "seconds": 4.2
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 9,
+        "schedules": 153,
+        "result": "UNSAT",
+        "seconds": 1.08
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 10,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 6.61
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 11,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 4.59
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 12,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 9.36
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 13,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 7.5
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 14,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 8.88
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 15,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 7.61
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 16,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 10.44
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 17,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 10.5
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 18,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 13.11
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 19,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 17.84
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 20,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 14.81
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 21,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 18.52
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 22,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 29.06
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 23,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 28.33
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 24,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 54.39
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            6
+          ]
+        ],
+        "first": 25,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 35.12
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 8,
+        "schedules": 190,
+        "result": "UNSAT",
+        "seconds": 5.27
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 9,
+        "schedules": 171,
+        "result": "UNSAT",
+        "seconds": 3.67
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 10,
+        "schedules": 153,
+        "result": "UNSAT",
+        "seconds": 8.42
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 11,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 5.61
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 12,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 8.0
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 13,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 6.95
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 14,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 9.44
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 15,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 7.75
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 16,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 12.58
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 17,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 10.3
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 18,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 18.98
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 19,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 14.48
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 20,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 18.58
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 21,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 16.08
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 22,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 24.31
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 23,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 36.77
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 24,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 71.38
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 25,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 60.92
+      },
+      {
+        "order": [
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 26,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 51.95
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 10,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 0.83
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 11,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 0.41
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 12,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 0.73
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 13,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 0.41
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 14,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 1.64
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 15,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 0.39
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 16,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 0.38
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 17,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 0.62
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 18,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 0.86
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 19,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 1.84
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 20,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 10.11
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 21,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 9.12
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 22,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 10.94
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 23,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 9.42
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 24,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 0.0
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            1
+          ],
+          [
+            9,
+            4
+          ]
+        ],
+        "first": 25,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 0.0
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 10,
+        "schedules": 190,
+        "result": "UNSAT",
+        "seconds": 4.62
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 11,
+        "schedules": 171,
+        "result": "UNSAT",
+        "seconds": 3.2
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 12,
+        "schedules": 153,
+        "result": "UNSAT",
+        "seconds": 5.5
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 13,
+        "schedules": 136,
+        "result": "UNSAT",
+        "seconds": 3.33
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 14,
+        "schedules": 120,
+        "result": "UNSAT",
+        "seconds": 5.5
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 15,
+        "schedules": 105,
+        "result": "UNSAT",
+        "seconds": 3.75
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 16,
+        "schedules": 91,
+        "result": "UNSAT",
+        "seconds": 8.25
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 17,
+        "schedules": 78,
+        "result": "UNSAT",
+        "seconds": 5.81
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 18,
+        "schedules": 66,
+        "result": "UNSAT",
+        "seconds": 11.77
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 19,
+        "schedules": 55,
+        "result": "UNSAT",
+        "seconds": 10.59
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 20,
+        "schedules": 45,
+        "result": "UNSAT",
+        "seconds": 26.38
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 21,
+        "schedules": 36,
+        "result": "UNSAT",
+        "seconds": 24.56
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 22,
+        "schedules": 28,
+        "result": "UNSAT",
+        "seconds": 29.53
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 23,
+        "schedules": 21,
+        "result": "UNSAT",
+        "seconds": 30.66
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 24,
+        "schedules": 15,
+        "result": "UNSAT",
+        "seconds": 27.72
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 25,
+        "schedules": 10,
+        "result": "UNSAT",
+        "seconds": 32.66
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 26,
+        "schedules": 6,
+        "result": "UNSAT",
+        "seconds": 71.53
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 27,
+        "schedules": 3,
+        "result": "UNSAT",
+        "seconds": 94.92
+      },
+      {
+        "order": [
+          [
+            9,
+            6
+          ],
+          [
+            9,
+            4
+          ],
+          [
+            9,
+            1
+          ]
+        ],
+        "first": 28,
+        "schedules": 1,
+        "result": "UNSAT",
+        "seconds": 82.81
+      }
+    ]
+  }
+}

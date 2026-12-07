@@ -1,0 +1,848 @@
+{
+  "branches": {
+    "L1_a": {
+      "verified": true,
+      "seconds": 27.96,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 1,
+        "mirror": false,
+        "final_level": [
+          6144,
+          4000
+        ],
+        "fg_clusters": [
+          287,
+          41
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 5,
+          "mode": "grid",
+          "polys": 462,
+          "refuted": 17712,
+          "seconds": 3.6,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 187,
+          "refuted": 18920,
+          "aed_checked": 4258,
+          "seconds": 2.69,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 147,
+          "refuted": 3170,
+          "aed_checked": 3386,
+          "seconds": 1.16,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 77,
+          "refuted": 3201,
+          "aed_checked": 3364,
+          "seconds": 1.04,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 81,
+          "refuted": 4782,
+          "aed_checked": 6302,
+          "seconds": 1.62,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 81,
+          "refuted": 4737,
+          "aed_checked": 6398,
+          "seconds": 2.57,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 91,
+          "refuted": 71,
+          "seconds": 3.71
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 103,
+          "refuted": 69,
+          "seconds": 2.11
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 113,
+          "refuted": 64,
+          "seconds": 2.58
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 78,
+          "refuted": 127,
+          "seconds": 1.77
+        },
+        {
+          "bins": 6144,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 143,
+          "refuted": 60,
+          "seconds": 2.09
+        }
+      ]
+    },
+    "L1_b": {
+      "verified": true,
+      "seconds": 24.29,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 1,
+        "mirror": true,
+        "final_level": [
+          6144,
+          4000
+        ],
+        "fg_clusters": [
+          250,
+          117
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 5,
+          "mode": "grid",
+          "polys": 463,
+          "refuted": 36414,
+          "seconds": 3.09,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 203,
+          "refuted": 7666,
+          "aed_checked": 1629,
+          "seconds": 1.21,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 131,
+          "refuted": 755,
+          "aed_checked": 1212,
+          "seconds": 0.81,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 79,
+          "refuted": 852,
+          "aed_checked": 1302,
+          "seconds": 0.7,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 87,
+          "refuted": 1268,
+          "aed_checked": 2057,
+          "seconds": 1.29,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 91,
+          "refuted": 1121,
+          "aed_checked": 2097,
+          "seconds": 2.75,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 111,
+          "refuted": 6,
+          "seconds": 2.5
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 125,
+          "refuted": 6,
+          "seconds": 2.35
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 161,
+          "refuted": 6,
+          "seconds": 3.19
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 104,
+          "refuted": 16,
+          "seconds": 1.36
+        },
+        {
+          "bins": 6144,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 175,
+          "refuted": 7,
+          "seconds": 2.47
+        }
+      ]
+    },
+    "L2_m0": {
+      "verified": true,
+      "seconds": 57.43,
+      "final": {
+        "status": "EMPTY",
+        "final_level": [
+          48,
+          20
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 460,
+          "refuted": 196545,
+          "aed_checked": 197,
+          "seconds": 56.92,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid",
+          "polys": 121,
+          "refuted": 34,
+          "empty_at": "A",
+          "seconds": 0.47,
+          "backend": "cpp",
+          "grid_search": "rows"
+        }
+      ]
+    },
+    "L2_m1": {
+      "verified": true,
+      "seconds": 60.04,
+      "final": {
+        "status": "EMPTY",
+        "final_level": [
+          48,
+          20
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 462,
+          "refuted": 225087,
+          "aed_checked": 135,
+          "seconds": 59.56,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid",
+          "polys": 115,
+          "refuted": 50,
+          "empty_at": "A",
+          "seconds": 0.44,
+          "backend": "cpp",
+          "grid_search": "rows"
+        }
+      ]
+    },
+    "L2_t0": {
+      "verified": true,
+      "seconds": 10.92,
+      "final": {
+        "status": "EMPTY",
+        "final_level": [
+          48,
+          20
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 461,
+          "refuted": 24722,
+          "aed_checked": 246,
+          "seconds": 10.2,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid",
+          "polys": 149,
+          "refuted": 24,
+          "empty_at": "A",
+          "seconds": 0.68,
+          "backend": "cpp",
+          "grid_search": "rows"
+        }
+      ]
+    },
+    "L2_t1": {
+      "verified": true,
+      "seconds": 10.33,
+      "final": {
+        "status": "EMPTY",
+        "final_level": [
+          48,
+          20
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 462,
+          "refuted": 30067,
+          "aed_checked": 311,
+          "seconds": 8.81,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid",
+          "polys": 141,
+          "refuted": 49,
+          "empty_at": "A",
+          "seconds": 1.48,
+          "backend": "cpp",
+          "grid_search": "rows"
+        }
+      ]
+    },
+    "L2_a_c0": {
+      "verified": true,
+      "seconds": 181.57,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 2,
+        "mirror": false,
+        "final_level": [
+          3072,
+          4000
+        ],
+        "fg_clusters": [
+          288,
+          194
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 460,
+          "refuted": 991680,
+          "aed_checked": 2624,
+          "seconds": 129.37,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 373,
+          "refuted": 71683,
+          "aed_checked": 792,
+          "seconds": 31.89,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 101,
+          "refuted": 20462,
+          "aed_checked": 762,
+          "seconds": 1.57,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 81,
+          "refuted": 29970,
+          "aed_checked": 883,
+          "seconds": 2.16,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 89,
+          "refuted": 23316,
+          "aed_checked": 871,
+          "seconds": 3.18,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 109,
+          "refuted": 207,
+          "seconds": 2.64
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 119,
+          "refuted": 185,
+          "seconds": 2.06
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 153,
+          "refuted": 197,
+          "seconds": 2.53
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 102,
+          "refuted": 294,
+          "seconds": 1.84
+        }
+      ]
+    },
+    "L2_a_c1": {
+      "verified": true,
+      "seconds": 169.94,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 2,
+        "mirror": false,
+        "final_level": [
+          3072,
+          4000
+        ],
+        "fg_clusters": [
+          232,
+          228
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 462,
+          "refuted": 1172305,
+          "aed_checked": 2360,
+          "seconds": 132.42,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 359,
+          "refuted": 57504,
+          "aed_checked": 796,
+          "seconds": 19.31,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 89,
+          "refuted": 21613,
+          "aed_checked": 781,
+          "seconds": 1.41,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 77,
+          "refuted": 32291,
+          "aed_checked": 934,
+          "seconds": 2.21,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 87,
+          "refuted": 24846,
+          "aed_checked": 932,
+          "seconds": 3.3,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 107,
+          "refuted": 138,
+          "seconds": 2.52
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 115,
+          "refuted": 121,
+          "seconds": 1.82
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 149,
+          "refuted": 138,
+          "seconds": 2.22
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 100,
+          "refuted": 204,
+          "seconds": 1.24
+        }
+      ]
+    },
+    "L2_b_c0": {
+      "verified": true,
+      "seconds": 140.45,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 2,
+        "mirror": true,
+        "final_level": [
+          6144,
+          4000
+        ],
+        "fg_clusters": [
+          216,
+          151
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 460,
+          "refuted": 596662,
+          "aed_checked": 3413,
+          "seconds": 73.05,
+          "backend": "cpp",
+          "grid_search": "hybrid"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 411,
+          "refuted": 25450,
+          "aed_checked": 404,
+          "seconds": 46.99,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 81,
+          "refuted": 6085,
+          "aed_checked": 400,
+          "seconds": 0.75,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 69,
+          "refuted": 11675,
+          "aed_checked": 677,
+          "seconds": 1.25,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 69,
+          "refuted": 9753,
+          "aed_checked": 677,
+          "seconds": 1.73,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 79,
+          "refuted": 205,
+          "seconds": 2.65
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 95,
+          "refuted": 194,
+          "seconds": 2.75
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 105,
+          "refuted": 191,
+          "seconds": 3.02
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 74,
+          "refuted": 251,
+          "seconds": 3.09
+        },
+        {
+          "bins": 6144,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 135,
+          "refuted": 157,
+          "seconds": 2.69
+        }
+      ]
+    },
+    "L2_b_c1": {
+      "verified": true,
+      "seconds": 114.36,
+      "final": {
+        "status": "CONTAINED",
+        "layout": 2,
+        "mirror": true,
+        "final_level": [
+          6144,
+          4000
+        ],
+        "fg_clusters": [
+          213,
+          106
+        ]
+      },
+      "levels": [
+        {
+          "bins": 24,
+          "scale": 10,
+          "mode": "grid-ae",
+          "polys": 462,
+          "refuted": 543741,
+          "aed_checked": 2960,
+          "seconds": 59.75,
+          "backend": "cpp",
+          "grid_search": "hybrid"
+        },
+        {
+          "bins": 48,
+          "scale": 20,
+          "mode": "grid-ae",
+          "polys": 387,
+          "refuted": 19442,
+          "aed_checked": 344,
+          "seconds": 38.8,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 96,
+          "scale": 40,
+          "mode": "grid-ae",
+          "polys": 85,
+          "refuted": 5159,
+          "aed_checked": 333,
+          "seconds": 0.62,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 192,
+          "scale": 100,
+          "mode": "grid-ae",
+          "polys": 67,
+          "refuted": 9442,
+          "aed_checked": 575,
+          "seconds": 1.09,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 384,
+          "scale": 200,
+          "mode": "grid-ae",
+          "polys": 69,
+          "refuted": 7828,
+          "aed_checked": 575,
+          "seconds": 1.56,
+          "backend": "cpp",
+          "grid_search": "rows"
+        },
+        {
+          "bins": 768,
+          "scale": 500,
+          "mode": "sparse",
+          "polys": 79,
+          "refuted": 166,
+          "seconds": 2.43
+        },
+        {
+          "bins": 1536,
+          "scale": 1000,
+          "mode": "sparse",
+          "polys": 97,
+          "refuted": 131,
+          "seconds": 2.17
+        },
+        {
+          "bins": 3072,
+          "scale": 2000,
+          "mode": "sparse",
+          "polys": 107,
+          "refuted": 139,
+          "seconds": 2.45
+        },
+        {
+          "bins": 3072,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 75,
+          "refuted": 225,
+          "seconds": 1.73
+        },
+        {
+          "bins": 6144,
+          "scale": 4000,
+          "mode": "sparse",
+          "polys": 135,
+          "refuted": 134,
+          "seconds": 1.92
+        }
+      ]
+    }
+  },
+  "local_uniqueness": {
+    "layout1": "aniso(1/200,1/30)",
+    "layout2": "aniso(1/200,1/26)",
+    "verified_pure_fraction": true
+  },
+  "stage0": {
+    "bins": 24,
+    "scale": 5,
+    "polys": 481,
+    "total_a": 1066,
+    "refuted_a": 842,
+    "surviving_a": 224,
+    "seconds": 8.37,
+    "backend": "cpp"
+  },
+  "all_10_branches_verified": true
+}

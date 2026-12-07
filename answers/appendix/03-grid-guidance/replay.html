@@ -1,0 +1,866 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>迹园 · Trace Garden</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #08110f;
+      --panel: rgba(15, 32, 27, 0.9);
+      --panel-2: rgba(22, 46, 37, 0.82);
+      --line: rgba(207, 255, 223, 0.13);
+      --text: #e9fff0;
+      --muted: #9bb9a5;
+      --mint: #83f2ad;
+      --gold: #ffe28a;
+      --danger: #ff8f82;
+      --shadow: rgba(0, 0, 0, 0.35);
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 20% 10%, rgba(71, 171, 116, 0.16), transparent 35%),
+        radial-gradient(circle at 80% 85%, rgba(164, 125, 56, 0.12), transparent 32%),
+        var(--bg);
+      font-family: Inter, "Microsoft YaHei", system-ui, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 20px;
+    }
+
+    button { font: inherit; }
+
+    .shell {
+      width: min(1100px, 100%);
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 290px;
+      gap: 18px;
+      align-items: stretch;
+    }
+
+    .game-card,
+    .side-card {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      box-shadow: 0 24px 70px var(--shadow);
+      backdrop-filter: blur(18px);
+      border-radius: 24px;
+    }
+
+    .game-card { padding: 16px; }
+
+    .topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin: 0 2px 13px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+    }
+
+    .brand h1 {
+      margin: 0;
+      font-size: clamp(22px, 3vw, 34px);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+    }
+
+    .brand span,
+    .status { color: var(--muted); font-size: 13px; }
+
+    .status { text-align: right; }
+
+    .canvas-wrap {
+      position: relative;
+      border-radius: 18px;
+      overflow: hidden;
+      background: #0b1713;
+      border: 1px solid rgba(207, 255, 223, 0.1);
+      aspect-ratio: 11 / 8;
+    }
+
+    canvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      touch-action: none;
+    }
+
+    .overlay {
+      position: absolute;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+      background: rgba(4, 12, 9, 0.76);
+      backdrop-filter: blur(8px);
+      transition: opacity 180ms ease;
+    }
+
+    .overlay[hidden] { display: none; }
+
+    .overlay-box {
+      max-width: 460px;
+      text-align: center;
+    }
+
+    .overlay-kicker {
+      color: var(--mint);
+      font-size: 12px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .overlay h2 {
+      margin: 8px 0 10px;
+      font-size: clamp(24px, 4vw, 40px);
+      font-weight: 600;
+    }
+
+    .overlay p {
+      margin: 0 0 18px;
+      color: #c6dfce;
+      line-height: 1.65;
+    }
+
+    .primary,
+    .secondary,
+    .pad button {
+      border: 1px solid transparent;
+      border-radius: 12px;
+      color: var(--text);
+      cursor: pointer;
+      transition: transform 100ms ease, background 100ms ease, border-color 100ms ease;
+    }
+
+    .primary {
+      padding: 11px 18px;
+      background: var(--mint);
+      color: #082014;
+      font-weight: 700;
+    }
+
+    .secondary {
+      padding: 9px 12px;
+      background: rgba(255, 255, 255, 0.04);
+      border-color: var(--line);
+    }
+
+    .primary:hover,
+    .secondary:hover,
+    .pad button:hover { transform: translateY(-1px); }
+
+    .primary:active,
+    .secondary:active,
+    .pad button:active { transform: translateY(1px); }
+
+    .side-card {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+
+    .level-line {
+      display: flex;
+      justify-content: space-between;
+      align-items: start;
+      gap: 10px;
+    }
+
+    .level-label {
+      color: var(--mint);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+    }
+
+    .level-name {
+      margin-top: 4px;
+      font-size: 22px;
+      font-weight: 600;
+    }
+
+    .meters {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+
+    .meter {
+      border-top: 1px solid var(--line);
+      padding-top: 10px;
+    }
+
+    .meter-label { color: var(--muted); font-size: 12px; }
+    .meter-value { margin-top: 3px; font-size: 20px; }
+
+    .hint {
+      min-height: 72px;
+      padding: 13px 14px;
+      background: var(--panel-2);
+      border-radius: 14px;
+      color: #cde5d4;
+      line-height: 1.55;
+      font-size: 14px;
+    }
+
+    .legend {
+      display: grid;
+      gap: 8px;
+      color: var(--muted);
+      font-size: 13px;
+    }
+
+    .legend-row { display: flex; align-items: center; gap: 9px; }
+    .dot { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
+    .dot.player { background: var(--mint); transform: rotate(45deg); border-radius: 3px; }
+    .dot.spark { background: var(--gold); box-shadow: 0 0 10px var(--gold); }
+    .dot.flower { border: 3px solid #f6a7d8; background: transparent; }
+
+    .controls { margin-top: auto; display: grid; gap: 10px; }
+
+    .pad {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 7px;
+      max-width: 210px;
+      margin: 0 auto;
+      width: 100%;
+    }
+
+    .pad button {
+      min-height: 44px;
+      background: rgba(255,255,255,0.055);
+      border-color: var(--line);
+    }
+
+    .pad .empty { visibility: hidden; }
+    .action-row { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+    .keyline { color: var(--muted); text-align: center; font-size: 12px; line-height: 1.5; }
+
+    .debugger {
+      display: grid;
+      gap: 8px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+    }
+
+    .debugger-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .debugger-title { color: var(--muted); font-size: 12px; }
+
+    .debugger textarea {
+      width: 100%;
+      min-height: 76px;
+      resize: vertical;
+      padding: 9px 10px;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: #d9f4e2;
+      background: rgba(4, 12, 9, 0.55);
+      font: 12px/1.5 ui-monospace, SFMono-Regular, Consolas, monospace;
+    }
+
+    .toast {
+      position: absolute;
+      left: 50%;
+      bottom: 14px;
+      transform: translateX(-50%);
+      max-width: calc(100% - 30px);
+      padding: 8px 12px;
+      border-radius: 999px;
+      color: var(--text);
+      background: rgba(7, 18, 14, 0.88);
+      border: 1px solid var(--line);
+      font-size: 13px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 160ms ease;
+      white-space: nowrap;
+    }
+
+    .toast.show { opacity: 1; }
+
+    @media (max-width: 820px) {
+      body { padding: 10px; place-items: start center; }
+      .shell { grid-template-columns: 1fr; }
+      .side-card { gap: 13px; }
+      .controls { margin-top: 0; }
+      .legend { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    @media (max-width: 470px) {
+      .game-card { padding: 10px; border-radius: 18px; }
+      .side-card { padding: 16px; border-radius: 18px; }
+      .brand span { display: none; }
+      .legend { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="game-card" aria-label="游戏区域">
+      <div class="topbar">
+        <div class="brand"><h1>迹园</h1><span>TRACE GARDEN</span></div>
+        <div class="status" id="status">移动会留下方向</div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="880" height="640" aria-label="迹园游戏棋盘"></canvas>
+        <div class="overlay" id="overlay">
+          <div class="overlay-box">
+            <div class="overlay-kicker" id="overlay-kicker">一个很小的游戏</div>
+            <h2 id="overlay-title">走过的路，会活过来</h2>
+            <p id="overlay-text">你的每一步都会在脚下写下一支箭。释放火花后，它会沿着这些箭前进。把它送到所有花朵那里。</p>
+            <button class="primary" id="overlay-button" type="button">开始</button>
+          </div>
+        </div>
+        <div class="toast" id="toast" role="status"></div>
+      </div>
+    </section>
+
+    <aside class="side-card">
+      <div class="level-line">
+        <div>
+          <div class="level-label" id="level-label">第 1 / 3 园</div>
+          <div class="level-name" id="level-name">第一笔</div>
+        </div>
+        <button class="secondary" id="reset" type="button">重来 R</button>
+      </div>
+
+      <div class="action-row"><button class="primary" id="play-proof">回放 35 步解</button><button class="secondary" id="step-proof">单步回放</button></div>
+<div class="meters">
+        <div class="meter"><div class="meter-label">剩余火花</div><div class="meter-value" id="seeds">1</div></div>
+        <div class="meter"><div class="meter-label">已唤醒花朵</div><div class="meter-value" id="flowers">0 / 1</div></div>
+        <div class="meter"><div class="meter-label">行动数</div><div class="meter-value" id="moves">0</div></div>
+        <div class="meter"><div class="meter-label">目标行动</div><div class="meter-value" id="par">≤ 10</div></div>
+      </div>
+
+      <div class="hint" id="hint">先按 Enter 释放火花，再边走边为它写路。火花落后一拍读取箭头，空格可以让它单独前进。</div>
+
+      <div class="legend" aria-label="图例">
+        <div class="legend-row"><span class="dot player"></span>园丁</div>
+        <div class="legend-row"><span class="dot spark"></span>火花</div>
+        <div class="legend-row"><span class="dot flower"></span>花朵</div>
+      </div>
+
+      <div class="controls">
+        <div class="pad" aria-label="方向控制">
+          <span class="empty"></span><button type="button" data-move="0,-1" aria-label="向上">↑</button><span class="empty"></span>
+          <button type="button" data-move="-1,0" aria-label="向左">←</button><button type="button" id="wait" aria-label="等待一步">·</button><button type="button" data-move="1,0" aria-label="向右">→</button>
+          <span class="empty"></span><button type="button" data-move="0,1" aria-label="向下">↓</button><span class="empty"></span>
+        </div>
+        <div class="action-row">
+          <button class="primary" id="release" type="button">释放火花 Enter</button>
+          <button class="secondary" id="undo" type="button">撤回 Z</button>
+        </div>
+        <div class="keyline">WASD / 方向键移动 · 空格等待 · Enter 释放</div>
+      </div>
+
+      <div class="debugger" aria-label="操作记录调试器">
+        <div class="debugger-head">
+          <span class="debugger-title">操作记录</span>
+          <button class="secondary" id="copy-log" type="button">复制记录</button>
+        </div>
+        <textarea id="action-log" readonly aria-label="可复制的操作记录"></textarea>
+      </div>
+    </aside>
+  </main>
+
+  <script>
+    const DIRS = {
+      "0,-1": { dx: 0, dy: -1, glyph: "↑" },
+      "1,0": { dx: 1, dy: 0, glyph: "→" },
+      "0,1": { dx: 0, dy: 1, glyph: "↓" },
+      "-1,0": { dx: -1, dy: 0, glyph: "←" }
+    };
+
+    const levels = [
+      {
+        name: "第一笔",
+        hint: "先按 Enter 释放火花，再边走边为它写路。火花落后一拍读取箭头，空格可以让它单独前进。",
+        cols: 10, rows: 7, player: [1, 3], source: [1, 3], flowers: [[8, 3]],
+        rocks: [[4, 2], [4, 4]], fragile: [], seeds: 1, par: 10
+      },
+      {
+        name: "同一条路",
+        hint: "两朵花共享前半段路线。第一颗火花通过岔口后，再回去改写那支箭。",
+        cols: 11, rows: 8, player: [1, 4], source: [1, 4], flowers: [[9, 1], [9, 6]],
+        rocks: [[6, 0], [6, 2], [6, 3], [6, 4], [6, 5], [6, 7]], fragile: [], seeds: 2, par: 40
+      },
+      {
+        name: "会消失的句子",
+        hint: "浅色格上的箭会在火花经过后消失。你必须边走边修补，让三颗火花各自找到花。",
+        cols: 11, rows: 8, player: [1, 4], source: [1, 4], flowers: [[9, 1], [9, 4], [9, 6]],
+        rocks: [[4, 0], [4, 1], [4, 3], [4, 5], [4, 6], [4, 7], [7, 2], [7, 3], [7, 5]],
+        fragile: [[2, 4], [3, 4], [4, 2], [5, 2], [5, 4], [6, 4], [5, 6], [6, 6]], seeds: 3, par: 58
+      }
+    ];
+
+    const canvas = document.getElementById("game");
+    const ctx = canvas.getContext("2d");
+    const overlay = document.getElementById("overlay");
+    const overlayKicker = document.getElementById("overlay-kicker");
+    const overlayTitle = document.getElementById("overlay-title");
+    const overlayText = document.getElementById("overlay-text");
+    const overlayButton = document.getElementById("overlay-button");
+    const toast = document.getElementById("toast");
+
+    let levelIndex = 0;
+    let state;
+    let started = false;
+    let history = [];
+    let toastTimer;
+
+    function key(x, y) { return `${x},${y}`; }
+    function same(a, b) { return a[0] === b[0] && a[1] === b[1]; }
+    function cloneState(value) { return JSON.parse(JSON.stringify(value)); }
+
+    function loadLevel(index) {
+      levelIndex = index;
+      const level = levels[index];
+      state = {
+        player: [...level.player],
+        arrows: {},
+        sparks: [],
+        seeds: level.seeds,
+        bloomed: level.flowers.map(() => false),
+        moves: 0,
+        lost: 0,
+        won: false,
+        actions: []
+      };
+      history = [];
+      updateUI();
+      draw();
+    }
+
+    function snapshot() {
+      history.push(cloneState(state));
+      if (history.length > 100) history.shift();
+    }
+
+    function undo() {
+      if (!started || state.won || history.length === 0) return;
+      state = history.pop();
+      updateUI();
+      draw();
+      say("撤回了一步");
+    }
+
+    function isRock(x, y) {
+      return levels[levelIndex].rocks.some(cell => cell[0] === x && cell[1] === y);
+    }
+
+    function isFragile(x, y) {
+      return levels[levelIndex].fragile.some(cell => cell[0] === x && cell[1] === y);
+    }
+
+    function inBounds(x, y) {
+      const level = levels[levelIndex];
+      return x >= 0 && y >= 0 && x < level.cols && y < level.rows;
+    }
+
+    function act(dx, dy) {
+      if (!started || state.won) return;
+      const nx = state.player[0] + dx;
+      const ny = state.player[1] + dy;
+      if (!inBounds(nx, ny) || isRock(nx, ny)) {
+        say("这里过不去");
+        return;
+      }
+      snapshot();
+      state.moves += 1;
+      advanceSparks();
+      state.arrows[key(state.player[0], state.player[1])] = key(dx, dy);
+      state.player = [nx, ny];
+      state.actions.push(dx === 1 ? "R" : dx === -1 ? "L" : dy === 1 ? "D" : "U");
+      finishTurn();
+    }
+
+    function waitTurn() {
+      if (!started || state.won) return;
+      snapshot();
+      state.moves += 1;
+      advanceSparks();
+      state.actions.push("W");
+      finishTurn();
+    }
+
+    function releaseSpark() {
+      if (!started || state.won) return;
+      const level = levels[levelIndex];
+      if (state.seeds <= 0) {
+        say("没有火花了");
+        return;
+      }
+      if (state.sparks.some(spark => spark[0] === level.source[0] && spark[1] === level.source[1])) {
+        say("泉眼被占着");
+        return;
+      }
+      snapshot();
+      state.seeds -= 1;
+      state.sparks.push([...level.source]);
+      state.actions.push("E");
+      updateUI();
+      draw();
+      say("火花醒了；移动或等待，它才会前进");
+    }
+
+    function advanceSparks() {
+      const level = levels[levelIndex];
+      const next = [];
+      for (const spark of state.sparks) {
+        const arrowKey = state.arrows[key(spark[0], spark[1])];
+        if (!arrowKey) {
+          next.push(spark);
+          continue;
+        }
+        const dir = DIRS[arrowKey];
+        const nx = spark[0] + dir.dx;
+        const ny = spark[1] + dir.dy;
+        if (isFragile(spark[0], spark[1])) delete state.arrows[key(spark[0], spark[1])];
+        if (!inBounds(nx, ny) || isRock(nx, ny)) {
+          state.lost += 1;
+          say("一颗火花撞碎了");
+          continue;
+        }
+        const flowerIndex = level.flowers.findIndex(flower => flower[0] === nx && flower[1] === ny);
+        if (flowerIndex >= 0 && !state.bloomed[flowerIndex]) {
+          state.bloomed[flowerIndex] = true;
+          say("一朵花醒了");
+          continue;
+        }
+        next.push([nx, ny]);
+      }
+      state.sparks = next;
+    }
+
+    function finishTurn() {
+      const allBloomed = state.bloomed.every(Boolean);
+      if (allBloomed) {
+        state.won = true;
+        updateUI();
+        draw();
+        window.setTimeout(showWin, 220);
+        return;
+      }
+      updateUI();
+      draw();
+      if (state.seeds === 0 && state.sparks.length === 0) say("没有火花了；可以撤回或重来");
+    }
+
+    function showWin() {
+      const level = levels[levelIndex];
+      const underPar = state.moves <= level.par;
+      overlayKicker.textContent = underPar ? "这座花园记住了你" : "所有花都醒了";
+      overlayTitle.textContent = underPar ? "路线成立" : "完成";
+      overlayText.textContent = `用了 ${state.moves} 次行动。${underPar ? "你不只写出了路，也在运行中维护了它。" : "再试一次，或继续看看下一种变化。"}`;
+      overlayButton.textContent = levelIndex < levels.length - 1 ? "进入下一园" : "从头再玩";
+      overlay.hidden = false;
+    }
+
+    function nextLevel() {
+      if (!started) {
+        started = true;
+        overlay.hidden = true;
+        loadLevel(0);
+        return;
+      }
+      if (!state.won) {
+        overlay.hidden = true;
+        return;
+      }
+      const next = levelIndex < levels.length - 1 ? levelIndex + 1 : 0;
+      loadLevel(next);
+      overlay.hidden = true;
+    }
+
+    function resetLevel() {
+      if (!started) return;
+      loadLevel(levelIndex);
+      say("花园恢复了原状");
+    }
+
+    function say(message) {
+      clearTimeout(toastTimer);
+      toast.textContent = message;
+      toast.classList.add("show");
+      toastTimer = setTimeout(() => toast.classList.remove("show"), 1500);
+    }
+
+    function exportActions() {
+      const actions = state ? state.actions : [];
+      const moves = state ? state.moves : 0;
+      return [
+        `Trace Garden | Level ${levelIndex + 1} | moves=${moves}`,
+        `actions=${actions.join(" ")}`,
+        "legend: E=release U=up R=right D=down L=left W=wait"
+      ].join("\n");
+    }
+
+    async function copyActionLog() {
+      const output = document.getElementById("action-log");
+      output.value = exportActions();
+      try {
+        await navigator.clipboard.writeText(output.value);
+      } catch (error) {
+        output.focus();
+        output.select();
+        document.execCommand("copy");
+        output.setSelectionRange(0, 0);
+      }
+      say("操作记录已复制");
+    }
+
+    function updateUI() {
+      const level = levels[levelIndex];
+      document.getElementById("level-label").textContent = `第 ${levelIndex + 1} / ${levels.length} 园`;
+      document.getElementById("level-name").textContent = level.name;
+      document.getElementById("hint").textContent = level.hint;
+      document.getElementById("seeds").textContent = state ? state.seeds : level.seeds;
+      const bloomCount = state ? state.bloomed.filter(Boolean).length : 0;
+      document.getElementById("flowers").textContent = `${bloomCount} / ${level.flowers.length}`;
+      document.getElementById("moves").textContent = state ? state.moves : 0;
+      document.getElementById("par").textContent = `≤ ${level.par}`;
+      document.getElementById("status").textContent = state && state.sparks.length > 0 ? `${state.sparks.length} 颗火花正在读你的路` : "移动会留下方向";
+      document.getElementById("action-log").value = exportActions();
+    }
+
+    function draw() {
+      if (!state) return;
+      const level = levels[levelIndex];
+      const width = canvas.width;
+      const height = canvas.height;
+      const padding = 34;
+      const cell = Math.min((width - padding * 2) / level.cols, (height - padding * 2) / level.rows);
+      const boardW = cell * level.cols;
+      const boardH = cell * level.rows;
+      const ox = (width - boardW) / 2;
+      const oy = (height - boardH) / 2;
+
+      ctx.clearRect(0, 0, width, height);
+      const gradient = ctx.createRadialGradient(width * 0.5, height * 0.45, 10, width * 0.5, height * 0.5, width * 0.62);
+      gradient.addColorStop(0, "#16382a");
+      gradient.addColorStop(1, "#07120f");
+      ctx.fillStyle = gradient;
+      ctx.fillRect(0, 0, width, height);
+
+      for (let y = 0; y < level.rows; y++) {
+        for (let x = 0; x < level.cols; x++) {
+          const px = ox + x * cell;
+          const py = oy + y * cell;
+          const rock = isRock(x, y);
+          const fragile = isFragile(x, y);
+          ctx.fillStyle = rock ? "rgba(62, 76, 67, 0.9)" : fragile ? "rgba(128, 169, 128, 0.13)" : "rgba(169, 226, 185, 0.045)";
+          roundedRect(px + 3, py + 3, cell - 6, cell - 6, cell * 0.13);
+          ctx.fill();
+          if (fragile && !rock) {
+            ctx.strokeStyle = "rgba(178, 223, 182, 0.2)";
+            ctx.setLineDash([4, 6]);
+            ctx.stroke();
+            ctx.setLineDash([]);
+          }
+          if (rock) drawRock(px + cell / 2, py + cell / 2, cell);
+        }
+      }
+
+      for (const [position, direction] of Object.entries(state.arrows)) {
+        const [x, y] = position.split(",").map(Number);
+        drawArrow(ox + (x + 0.5) * cell, oy + (y + 0.5) * cell, cell, DIRS[direction], isFragile(x, y));
+      }
+
+      drawSource(ox + (level.source[0] + 0.5) * cell, oy + (level.source[1] + 0.5) * cell, cell);
+
+      level.flowers.forEach((flower, index) => {
+        drawFlower(ox + (flower[0] + 0.5) * cell, oy + (flower[1] + 0.5) * cell, cell, state.bloomed[index]);
+      });
+
+      state.sparks.forEach((spark, index) => {
+        drawSpark(ox + (spark[0] + 0.5) * cell, oy + (spark[1] + 0.5) * cell, cell, index);
+      });
+
+      drawPlayer(ox + (state.player[0] + 0.5) * cell, oy + (state.player[1] + 0.5) * cell, cell);
+    }
+
+    function roundedRect(x, y, w, h, radius) {
+      ctx.beginPath();
+      ctx.roundRect(x, y, w, h, radius);
+    }
+
+    function drawRock(x, y, cell) {
+      ctx.fillStyle = "rgba(134, 153, 141, 0.36)";
+      ctx.beginPath();
+      ctx.moveTo(x - cell * 0.25, y + cell * 0.18);
+      ctx.lineTo(x - cell * 0.17, y - cell * 0.2);
+      ctx.lineTo(x + cell * 0.09, y - cell * 0.27);
+      ctx.lineTo(x + cell * 0.26, y + cell * 0.02);
+      ctx.lineTo(x + cell * 0.13, y + cell * 0.25);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    function drawArrow(x, y, cell, dir, fragile) {
+      const length = cell * 0.23;
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(Math.atan2(dir.dy, dir.dx));
+      ctx.strokeStyle = fragile ? "rgba(222, 255, 225, 0.72)" : "rgba(131, 242, 173, 0.72)";
+      ctx.lineWidth = Math.max(2, cell * 0.045);
+      ctx.lineCap = "round";
+      ctx.lineJoin = "round";
+      ctx.beginPath();
+      ctx.moveTo(-length, 0);
+      ctx.lineTo(length, 0);
+      ctx.lineTo(length - cell * 0.1, -cell * 0.1);
+      ctx.moveTo(length, 0);
+      ctx.lineTo(length - cell * 0.1, cell * 0.1);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawSource(x, y, cell) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.strokeStyle = "rgba(255, 226, 138, 0.7)";
+      ctx.lineWidth = Math.max(2, cell * 0.035);
+      ctx.beginPath();
+      ctx.arc(0, 0, cell * 0.27, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.beginPath();
+      ctx.arc(0, 0, cell * 0.11, 0, Math.PI * 2);
+      ctx.stroke();
+      ctx.restore();
+    }
+
+    function drawFlower(x, y, cell, bloomed) {
+      ctx.save();
+      ctx.translate(x, y);
+      const petals = 6;
+      for (let index = 0; index < petals; index++) {
+        const angle = index * Math.PI * 2 / petals;
+        const distance = bloomed ? cell * 0.18 : cell * 0.12;
+        const radius = bloomed ? cell * 0.11 : cell * 0.075;
+        ctx.fillStyle = bloomed ? "rgba(246, 167, 216, 0.9)" : "rgba(246, 167, 216, 0.34)";
+        ctx.beginPath();
+        ctx.arc(Math.cos(angle) * distance, Math.sin(angle) * distance, radius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+      ctx.fillStyle = bloomed ? "#ffe28a" : "rgba(255, 226, 138, 0.42)";
+      ctx.beginPath();
+      ctx.arc(0, 0, cell * 0.09, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawSpark(x, y, cell, index) {
+      const pulse = 1 + Math.sin(performance.now() / 180 + index) * 0.08;
+      ctx.save();
+      ctx.shadowColor = "#ffe28a";
+      ctx.shadowBlur = cell * 0.25;
+      ctx.fillStyle = "#fff0ad";
+      ctx.beginPath();
+      ctx.arc(x, y, cell * 0.115 * pulse, 0, Math.PI * 2);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function drawPlayer(x, y, cell) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(Math.PI / 4);
+      ctx.shadowColor = "#83f2ad";
+      ctx.shadowBlur = cell * 0.22;
+      ctx.fillStyle = "#83f2ad";
+      roundedRect(-cell * 0.14, -cell * 0.14, cell * 0.28, cell * 0.28, cell * 0.055);
+      ctx.fill();
+      ctx.restore();
+    }
+
+    function animationLoop() {
+      if (state && state.sparks.length > 0) draw();
+      requestAnimationFrame(animationLoop);
+    }
+
+    overlayButton.addEventListener("click", nextLevel);
+    document.getElementById("reset").addEventListener("click", resetLevel);
+    document.getElementById("wait").addEventListener("click", waitTurn);
+    document.getElementById("release").addEventListener("click", releaseSpark);
+    document.getElementById("undo").addEventListener("click", undo);
+    document.getElementById("copy-log").addEventListener("click", copyActionLog);
+    document.querySelectorAll("[data-move]").forEach(button => {
+      button.addEventListener("click", () => {
+        const [dx, dy] = button.dataset.move.split(",").map(Number);
+        act(dx, dy);
+      });
+    });
+
+    window.addEventListener("keydown", event => {
+      const mapping = {
+        ArrowUp: [0, -1], w: [0, -1], W: [0, -1],
+        ArrowDown: [0, 1], s: [0, 1], S: [0, 1],
+        ArrowLeft: [-1, 0], a: [-1, 0], A: [-1, 0],
+        ArrowRight: [1, 0], d: [1, 0], D: [1, 0]
+      };
+      if (mapping[event.key]) {
+        event.preventDefault();
+        act(...mapping[event.key]);
+      } else if (event.key === " ") {
+        event.preventDefault();
+        waitTurn();
+      } else if (event.key === "Enter") {
+        event.preventDefault();
+        releaseSpark();
+      } else if (event.key === "r" || event.key === "R") {
+        resetLevel();
+      } else if (event.key === "z" || event.key === "Z") {
+        undo();
+      }
+    });
+
+    window.addEventListener("resize", draw);
+    loadLevel(0);
+    animationLoop();
+  </script>
+
+<script>
+const proofSequence = 'URURRRDRUUEREUELLDDLRRWLLRURRRWRDDDDDU';
+const proofDelta = {U:[0,-1],R:[1,0],D:[0,1],L:[-1,0]};
+let proofTimer;
+function proofReset() {
+  clearInterval(proofTimer);
+  started=true;
+  overlay.hidden=true;
+  loadLevel(2);
+}
+function proofStep() {
+  if(levelIndex!==2 || state.won || !proofSequence.startsWith(state.actions.join(''))) proofReset();
+  const action=proofSequence[state.actions.length];
+  if(action==='E') releaseSpark();
+  else if(action==='W') waitTurn();
+  else act(...proofDelta[action]);
+  if(state.won) clearInterval(proofTimer);
+}
+document.querySelector('#play-proof').onclick=()=>{proofReset();proofTimer=setInterval(proofStep,360);};
+document.querySelector('#step-proof').onclick=()=>{clearInterval(proofTimer);proofStep();};
+proofReset();
+</script>
+
+</body>
+</html>

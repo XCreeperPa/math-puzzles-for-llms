@@ -1,0 +1,11 @@
+# License
+
+Copyright (c) 2026 XCreeperPa
+
+This repository is dual-licensed to promote open sharing and reproducibility:
+
+1. **Content (CC BY 4.0)**  
+   All problem statements, reference solutions, grading rubrics, documentation, PDFs, XeLaTeX sources, diagrams, SVGs, and mathematical certificates are licensed under the **Creative Commons Attribution 4.0 International License (CC BY 4.0)**. See [LICENSE-CONTENT](LICENSE-CONTENT).
+
+2. **Code (MIT License)**  
+   All verification programs, solvers, generators, replay tools, and build scripts (e.g., `.py`, `.cpp`, `.html`, `.js`) are licensed under the **MIT License**. See [LICENSE-CODE](LICENSE-CODE).

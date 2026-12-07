@@ -1,0 +1,152 @@
+{
+  "angles": [
+    0,
+    27,
+    41.5,
+    53.5,
+    90
+  ],
+  "method": "Machin rational pi interval; rational Taylor intervals and Lagrange remainder; downward rounding",
+  "bases": [
+    {
+      "n": 34,
+      "checks": {
+        "first_bottom": {
+          "lower_numerator": 63653492203,
+          "lower_denominator": 500000000000,
+          "decimal": 0.127306984406
+        },
+        "first_pair_spacing": {
+          "lower_numerator": 97751631047,
+          "lower_denominator": 125000000000,
+          "decimal": 0.782013048376
+        },
+        "left_wall": {
+          "lower_numerator": 541155635519,
+          "lower_denominator": 200000000000,
+          "decimal": 2.705778177595
+        },
+        "first_bottom_monotonic_increment": {
+          "lower_numerator": 2300475013,
+          "lower_denominator": 25000000000,
+          "decimal": 0.09201900052
+        },
+        "27-41.5:A": {
+          "lower_numerator": 247836604247,
+          "lower_denominator": 250000000000,
+          "decimal": 0.991346416988
+        },
+        "27-41.5:spacing@27": {
+          "lower_numerator": 8398630869,
+          "lower_denominator": 250000000000,
+          "decimal": 0.033594523476
+        },
+        "27-41.5:spacing@41.5": {
+          "lower_numerator": 147387615561,
+          "lower_denominator": 1000000000000,
+          "decimal": 0.147387615561
+        },
+        "41.5-53.5:A": {
+          "lower_numerator": 1133397220387,
+          "lower_denominator": 1000000000000,
+          "decimal": 1.133397220387
+        },
+        "41.5-53.5:spacing@41.5": {
+          "lower_numerator": 3617544841,
+          "lower_denominator": 100000000000,
+          "decimal": 0.03617544841
+        },
+        "41.5-53.5:spacing@53.5": {
+          "lower_numerator": 13756698373,
+          "lower_denominator": 100000000000,
+          "decimal": 0.13756698373
+        },
+        "53.5-90:A": {
+          "lower_numerator": 51501206177,
+          "lower_denominator": 40000000000,
+          "decimal": 1.287530154425
+        },
+        "53.5-90:spacing@53.5": {
+          "lower_numerator": 17494973943,
+          "lower_denominator": 500000000000,
+          "decimal": 0.034989947886
+        },
+        "53.5-90:spacing@90": {
+          "lower_numerator": 11501206177,
+          "lower_denominator": 40000000000,
+          "decimal": 0.287530154425
+        }
+      }
+    },
+    {
+      "n": 43,
+      "checks": {
+        "first_bottom": {
+          "lower_numerator": 165569947,
+          "lower_denominator": 4000000000,
+          "decimal": 0.04139248675
+        },
+        "first_pair_spacing": {
+          "lower_numerator": 97751631047,
+          "lower_denominator": 125000000000,
+          "decimal": 0.782013048376
+        },
+        "left_wall": {
+          "lower_numerator": 36867194599,
+          "lower_denominator": 10000000000,
+          "decimal": 3.6867194599
+        },
+        "first_bottom_monotonic_increment": {
+          "lower_numerator": 2300475013,
+          "lower_denominator": 25000000000,
+          "decimal": 0.09201900052
+        },
+        "27-41.5:A": {
+          "lower_numerator": 506565068001,
+          "lower_denominator": 500000000000,
+          "decimal": 1.013130136002
+        },
+        "27-41.5:spacing@27": {
+          "lower_numerator": 33838956887,
+          "lower_denominator": 1000000000000,
+          "decimal": 0.033838956887
+        },
+        "27-41.5:spacing@41.5": {
+          "lower_numerator": 3842861999,
+          "lower_denominator": 25000000000,
+          "decimal": 0.15371447996
+        },
+        "41.5-53.5:A": {
+          "lower_numerator": 1148724084701,
+          "lower_denominator": 1000000000000,
+          "decimal": 1.148724084701
+        },
+        "41.5-53.5:spacing@41.5": {
+          "lower_numerator": 20808942969,
+          "lower_denominator": 500000000000,
+          "decimal": 0.041617885938
+        },
+        "41.5-53.5:spacing@53.5": {
+          "lower_numerator": 29228830637,
+          "lower_denominator": 200000000000,
+          "decimal": 0.146144153185
+        },
+        "53.5-90:A": {
+          "lower_numerator": 647925488141,
+          "lower_denominator": 500000000000,
+          "decimal": 1.295850976282
+        },
+        "53.5-90:spacing@53.5": {
+          "lower_numerator": 20839348811,
+          "lower_denominator": 500000000000,
+          "decimal": 0.041678697622
+        },
+        "53.5-90:spacing@90": {
+          "lower_numerator": 147925488141,
+          "lower_denominator": 500000000000,
+          "decimal": 0.295850976282
+        }
+      }
+    }
+  ]
+}

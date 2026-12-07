@@ -1,0 +1,24 @@
+# Exploratory / intermediate research workspace (excluded from public release)
+research/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+
+# LaTeX build artifacts
+tex/*.aux
+tex/*.log
+tex/*.out
+tex/*.toc
+tex/*.fls
+tex/*.fdb_latexmk
+tex/*.synctex.gz
+tex/*.xdv
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.tmp

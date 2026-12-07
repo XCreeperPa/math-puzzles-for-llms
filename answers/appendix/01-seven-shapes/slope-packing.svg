@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-0.2 -0.2 9.4 9.4" width="564" height="564" role="img" aria-labelledby="title">
+  <title id="title">七个图形在 9×9 正方形内的不重叠摆法，大正方形贴角</title>
+  <rect width="9" height="9" fill="#fbfaf6"/>
+  <g transform="translate(0 9) scale(1 -1)" stroke="#263547" stroke-width=".025" stroke-linejoin="round">
+    <rect x="0" y="0" width="5" height="5" fill="#a6c0e0"/>
+    <rect x="7" y="4" width="2" height="2" fill="#f7c681"/>
+    <polygon points="5.8,4.4 7,6 3,9 1.8,7.4" fill="#abd3a2"/>
+    <polygon points="7,6 9,6 9,9 3,9" fill="#efa5a0"/>
+    <circle cx="7" cy="2" r="2" fill="#9ad3d1"/>
+    <polygon points="0,5 3,9 0,9" fill="#fae295"/>
+    <polygon points="0,5 5,5 1.8,7.4" fill="#cbb3df"/>
+  </g>
+  <rect width="9" height="9" fill="none" stroke="#263547" stroke-width=".045"/>
+  <g fill="#172234" font-family="sans-serif" font-size=".4" text-anchor="middle" dominant-baseline="central">
+    <text x="2.5" y="6.5">A</text>
+    <text x="8" y="4">B</text>
+    <text x="4.4" y="2.3">C</text>
+    <text x="7" y="1.15">D</text>
+    <text x="7" y="7">E</text>
+    <text x="1" y="1.2">F</text>
+    <text x="2.25" y="3.2">G</text>
+  </g>
+</svg>
