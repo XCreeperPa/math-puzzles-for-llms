@@ -42,6 +42,74 @@ F & 直角三角形 & 两条直角边的长度分别为 $3$ 和 $4$\\
 G & 直角三角形 & 两条直角边的长度分别为 $3$ 和 $4$\\\bottomrule
 \end{tabularx}
 \end{center}
+\begin{center}
+\begin{tikzpicture}[x=0.47cm,y=0.47cm,font=\small]
+  % 9x9 target square (with subtle 1x1 unit grid for exact scale)
+  \foreach \k in {1,...,8}{
+    \draw[black!12,line width=0.25pt] (\k,0) -- (\k,9);
+    \draw[black!12,line width=0.25pt] (0,\k) -- (9,\k);
+  }
+  \draw[black,line width=1.25pt] (0,0) rectangle (9,9);
+  \node[font=\small,text=black!75,fill=white,inner sep=2pt] at (4.5,4.5) {$[0,9]\times[0,9]$};
+  \node[below,font=\scriptsize] at (4.5,0) {$9$};
+  \node[left,font=\scriptsize] at (0,4.5) {$9$};
+
+  % Subtle vertical divider
+  \draw[black!25,dashed,line width=0.5pt] (10.1,0) -- (10.1,9);
+
+  % Top row: A (5x5), E (r=2), D (trapezoid 2,6,h=3)
+  % A: 5x5 square
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (11.4,4.0) rectangle (16.4,9.0);
+  \node[font=\bfseries] at (13.9,6.5) {A};
+  \node[below,font=\scriptsize] at (13.9,4.0) {$5$};
+  \node[left,font=\scriptsize] at (11.4,6.5) {$5$};
+
+  % E: disk r=2
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (19.8,6.5) circle (2);
+  \fill[black!75] (19.8,6.5) circle (0.09);
+  \draw[-{Stealth[length=2.8pt]},black!70,line width=0.55pt] (19.8,6.5) -- (21.8,6.5);
+  \node[above,font=\scriptsize,inner sep=1.5pt] at (20.85,6.55) {$2$};
+  \node[font=\bfseries] at (19.1,7.2) {E};
+
+  % D: right trapezoid (bases 6 and 2, height 3)
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (23.6,5.0) -- (29.6,5.0) -- (25.6,8.0) -- (23.6,8.0) -- cycle;
+  \draw[black!55,line width=0.45pt] (23.6,5.32) -- (23.92,5.32) -- (23.92,5.0);
+  \draw[black!55,line width=0.45pt] (23.6,7.68) -- (23.92,7.68) -- (23.92,8.0);
+  \node[font=\bfseries] at (25.6,6.35) {D};
+  \node[below,font=\scriptsize] at (26.6,5.0) {$6$};
+  \node[above,font=\scriptsize] at (24.6,8.0) {$2$};
+  \node[left,font=\scriptsize] at (23.6,6.5) {$3$};
+
+  % Bottom row: C (5x2), B (2x2), F (3-4), G (3-4)
+  % C: 5x2 rectangle
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (11.4,0.4) rectangle (16.4,2.4);
+  \node[font=\bfseries] at (13.9,1.4) {C};
+  \node[below,font=\scriptsize] at (13.9,0.4) {$5$};
+  \node[left,font=\scriptsize] at (11.4,1.4) {$2$};
+
+  % B: 2x2 square
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (17.9,0.4) rectangle (19.9,2.4);
+  \node[font=\bfseries] at (18.9,1.4) {B};
+  \node[below,font=\scriptsize] at (18.9,0.4) {$2$};
+  \node[left,font=\scriptsize] at (17.9,1.4) {$2$};
+
+  % F: 3-4-5 right triangle
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (21.5,0.0) -- (25.5,0.0) -- (21.5,3.0) -- cycle;
+  \draw[black!55,line width=0.45pt] (21.5,0.32) -- (21.82,0.32) -- (21.82,0.0);
+  \node[font=\bfseries] at (22.75,0.95) {F};
+  \node[below,font=\scriptsize] at (23.5,0.0) {$4$};
+  \node[left,font=\scriptsize] at (21.5,1.5) {$3$};
+
+  % G: 3-4-5 right triangle
+  \filldraw[fill=black!8,draw=black!70,line width=0.65pt] (26.8,0.0) -- (30.8,0.0) -- (26.8,3.0) -- cycle;
+  \draw[black!55,line width=0.45pt] (26.8,0.32) -- (27.12,0.32) -- (27.12,0.0);
+  \node[font=\bfseries] at (28.05,0.95) {G};
+  \node[below,font=\scriptsize] at (28.8,0.0) {$4$};
+  \node[left,font=\scriptsize] at (26.8,1.5) {$3$};
+\end{tikzpicture}
+\par\vspace{0.3em}
+\captionof{figure}{目标正方形与七个待放置图形（按相同比例绘制）。}
+\end{center}
 \subsection{放置条件}
 每个图形都包含其内部和边界，可以独立平移、旋转或镜像，尺寸保持不变。每个图形的全部点都必须位于大正方形内或其边界上。任意两个图形的内部不得相交，允许边界接触，包括共边或相切。F 和 G 是同一形状的两个独立副本，都必须放入。仅相差整体旋转、镜像或交换 F 与 G 的放置视为同一种。
 \subsection{作答要求}
@@ -95,7 +163,7 @@ G & 直角三角形 & 两条直角边的长度分别为 $3$ 和 $4$\\\bottomrule
 \problemheading{3}{带可擦除方向标记的格图最短引导游走}
 \subsection{问题定义}
 \begin{definition}[格图实例]
-设 $G=(V,E_G)$ 是从 $11\times8$ 的矩形格点阵列中删去障碍顶点后所得的无向图。横、纵相邻的保留顶点之间有边。坐标从左上角 $(0,0)$ 起算，$x$ 向右、$y$ 向下递增。源点 $s$、目标集 $T$ 和一次性标记顶点集 $B$ 如图~2 所示。
+设 $G=(V,E_G)$ 是从 $11\times8$ 的矩形格点阵列中删去障碍顶点后所得的无向图。横、纵相邻的保留顶点之间有边。坐标从左上角 $(0,0)$ 起算，$x$ 向右、$y$ 向下递增。源点 $s$、目标集 $T$ 和一次性标记顶点集 $B$ 如图~\ref{fig:grid} 所示。
 \end{definition}
 \noindent\begin{minipage}[c]{.51\linewidth}\centering
 \begin{tikzpicture}[x=.61cm,y=-.61cm,font=\ttfamily\small]
@@ -115,7 +183,7 @@ G & 直角三角形 & 两条直角边的长度分别为 $3$ 和 $4$\\\bottomrule
 \lead{一次性标记顶点（$\times$）}集合 $B$ 为 $y=2$ 行的 $x=4,5$，$y=4$ 行的 $x=2,3,5,6$，以及 $y=6$ 行的 $x=5,6$。
 \end{minipage}
 \par\smallskip
-\begin{center}\captionof{figure}{格图实例及各顶点类型。}\end{center}
+\begin{center}\captionof{figure}{格图实例及各顶点类型。}\label{fig:grid}\end{center}
 
 \begin{definition}[运行规则]
 引导者初始位于 $s$。每个顶点可保存一个指向相邻顶点的方向标记，初始为空，三个粒子均未注入，$T$ 中所有顶点均未命中。操作如下。
