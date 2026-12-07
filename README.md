@@ -1,5 +1,7 @@
 **简体中文** | [English](README_EN.md)
 
+[![DOI](https://zenodo.org/badge/github/1487261293.svg)](https://doi.org/10.5281/zenodo.24943624)
+
 <!-- PROBLEM_HEADER_START -->
 # 面向 LLM 的数学小题
 
@@ -88,4 +90,7 @@
 - **题面、参考答案、文档、PDF、TeX 与图形**：[CC BY 4.0](LICENSE-CONTENT)
 - **验证脚本、求解器、回放页面与其他源代码**：[MIT License](LICENSE-CODE)
 
-如在评测报告、论文或公开讨论中使用本项目，请注明作者 **XCreeperPa** 与项目出处（亦可通过仓库根目录的 [CITATION.cff](CITATION.cff) 自动生成引用）。
+如在评测报告、论文或公开讨论中使用本项目，请注明作者 **XCreeperPa** 与项目出处（亦可通过仓库根目录的 [CITATION.cff](CITATION.cff) 自动生成引用）：
+
+- **Zenodo Concept DOI（始终指向最新版本）**：`10.5281/zenodo.24943624`（https://doi.org/10.5281/zenodo.24943624）
+- **Zenodo `v1.0.0` DOI**：`10.5281/zenodo.24943625`（https://doi.org/10.5281/zenodo.24943625）

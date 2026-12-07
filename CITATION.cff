@@ -7,6 +7,7 @@ authors:
   - family-names: "XCreeperPa"
     alias: "XCreeperPa"
 repository-code: "https://github.com/XCreeperPa/math-puzzles-for-llms"
+doi: "10.5281/zenodo.24943624"
 license: "CC-BY-4.0"
 keywords:
   - "LLM evaluation"

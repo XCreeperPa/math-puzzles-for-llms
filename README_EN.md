@@ -1,5 +1,7 @@
 [简体中文](README.md) | **English**
 
+[![DOI](https://zenodo.org/badge/github/1487261293.svg)](https://doi.org/10.5281/zenodo.24943624)
+
 # Math Puzzles for LLMs
 
 Chinese Title: **面向 LLM 的数学小题**  
@@ -66,4 +68,7 @@ This repository is dual-licensed (see [LICENSE](LICENSE)):
 - **Problems, reference solutions, documentation, PDFs, TeX sources, and figures**: [CC BY 4.0](LICENSE-CONTENT)
 - **Verification scripts, solvers, replay tools, and other source code**: [MIT License](LICENSE-CODE)
 
-If you use or reference this collection in evaluations, papers, or public discussions, please credit **XCreeperPa** and cite the repository (see [CITATION.cff](CITATION.cff)).
+If you use or reference this collection in evaluations, papers, or public discussions, please credit **XCreeperPa** and cite the repository (see [CITATION.cff](CITATION.cff)):
+
+- **Zenodo Concept DOI (always resolves to the latest version)**: `10.5281/zenodo.24943624` (https://doi.org/10.5281/zenodo.24943624)
+- **Zenodo `v1.0.0` DOI**: `10.5281/zenodo.24943625` (https://doi.org/10.5281/zenodo.24943625)
