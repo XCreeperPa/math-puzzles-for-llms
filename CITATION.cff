@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this probe collection, please cite it as below."
 title: "面向 LLM 的数学小题 (Math Puzzles for LLMs)"
-version: "1.0.0"
-date-released: "2026-12-07"
+version: "1.1.0"
+date-released: "2026-12-14"
 authors:
   - family-names: "XCreeperPa"
     alias: "XCreeperPa"
@@ -15,6 +15,8 @@ keywords:
   - "diagnostic probe"
   - "math puzzles"
   - "algorithmic reasoning"
+  - "Lean 4"
+  - "formal verification"
 abstract: >-
   An original, openly released diagnostic probe collection of mathematical and
   algorithmic puzzles for evaluating large language models, including complete

@@ -19,7 +19,7 @@
 - **原创探针测试**：本项目全部题目均为原创，定位为面向大语言模型深度推理、构造与证明能力的**探针测试（Diagnostic Probe）**，而非封闭式打榜题库。
 - **高开放度开源**：为促进 LLM 数学与算法测评方法的发展，本项目完整公开**全部题目、评阅标准、完整参考答案与证明、PDF 与 XeLaTeX 源码，以及机器可复算的验证代码与证书**。
 - **语言策略**：本项目以**简体中文**为第一语言，仅对项目名称与 README 提供英文版本（[README_EN.md](README_EN.md)）作为第二语言；**题目正文与参考答案保持中文原文，不提供英文翻译**。
-- **持续演进**：当前版本（`v1.0.0`）收录 3 道原创题，后续可能视情况继续扩充新题，并通过 GitHub Release 同步归档至 Zenodo。
+- **持续演进**：当前版本（`v1.1.0`）收录 3 道原创题（新增 GPT 6.3 Astra (high) 三题解答修订版及第 1 题 Lean 4 形式化证明），后续可能视情况继续扩充新题，并通过 GitHub Release 同步归档至 Zenodo。
 
 ## 关于数据污染的说明
 
@@ -56,6 +56,8 @@
 ## 参考答案、评阅标准与复算附录
 
 - **评阅标准**：[answers/grading.md](answers/grading.md)
+- [**GPT 6.3 Astra（high）三题解答（修订版）及复算程序**](answers/gpt-6.3-astra-high/解答.md)。模型在 ChatGPT Codex 上独立完成三题原解答，总用时不超过 30 分钟。复核后修正了第一题的误差界和第二题的平移顺序。
+- [**第 1 题 Lean 4 形式化证明（由 GPT 6.3 Astra (persistent) 完成）**](lean/problem1/README.md)：位于 [lean/problem1/](lean/problem1/)（主文件 [Problem1.lean](lean/problem1/Problem1.lean) 及 `Seven/` 下 17 个模块），基于 `Lean v4.36.0` + `Mathlib v4.36.0` 完整证明基础定理 `problem1_basic`（仅依赖标准公理）与进阶唯一性定理 `problem1_advanced`（含 3 处 `native_decide` 计算证书，无 `sorry` 与自定义公理），已从零全量编译复核通过。
 - **完整参考答案册 PDF**：[output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf)（已内嵌完整复算附录 ZIP）
 - **复算附录（在线浏览）**：[answers/appendix/](answers/appendix/)（说明见 [answers/appendix/README.md](answers/appendix/README.md)）
 - **复算附录（打包下载）**：[answers/XCreeperPa-LLM-math-appendix.zip](answers/XCreeperPa-LLM-math-appendix.zip)，内含：
@@ -74,8 +76,11 @@
 ├── problems/                                     # 逐题 Markdown 与合并脚本
 ├── answers/
 │   ├── grading.md                                # 评阅标准
+│   ├── gpt-6.3-astra-high/                       # 模型解答修订版、图示、动画与复算程序
 │   ├── appendix/                                 # 解压后的复算程序、证书与回放
 │   └── XCreeperPa-LLM-math-appendix.zip          # 打包版复算附录
+├── lean/
+│   └── problem1/                                 # 第 1 题 Lean 4 形式化证明（GPT 6.3 Astra (persistent)）
 ├── output/pdf/                                   # 题册与参考答案册 PDF
 ├── tex/                                          # XeLaTeX 源文件
 ├── LICENSE / LICENSE-CONTENT / LICENSE-CODE      # 开源协议

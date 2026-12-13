@@ -22,3 +22,8 @@ tex/*.xdv
 .DS_Store
 Thumbs.db
 *.tmp
+
+# Lean build artifacts & local backups
+.lake/
+**/.lake/
+Problem1-lean-codex-backup-*.zip

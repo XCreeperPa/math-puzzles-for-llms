@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>阶梯矩形移出 · 3 至 10 阶动画</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182f31;--dim:#617575;--light:#e2e8e4;--sea:#087b69;--mint:#e1f4ed;--amber:#db692a;--paper:#f4f6f3;--mono:ui-monospace,"Cascadia Mono",Consolas,monospace}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.55 "Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}
+button,select,input{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+button,select{border:0;background:none;white-space:nowrap;padding:0;display:inline-flex;align-items:center;justify-content:center;gap:7px;transition:background .15s,color .15s,box-shadow .15s;border-radius:10px}
+button:hover,select:hover{background:#eaf0eb}
+button:disabled{opacity:.28;cursor:default;background:transparent}
+button:active:not(:disabled){transform:translateY(1px)}
+:focus-visible{outline:3px solid #eca148;outline-offset:3px}
+.ico{display:block;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.wrap{width:min(1120px,94%);margin:clamp(16px,4vh,46px) auto 14px}
+header,.flex,.between,.right,.cluster{display:flex;align-items:center}
+header,.between{justify-content:space-between}
+header{gap:20px;margin:0 3px 21px}
+.brand{gap:14px}
+.logo{width:46px;height:46px}
+h1{font-size:clamp(22px,2.1vw,29px);line-height:1.28;margin:0;font-weight:730;letter-spacing:.02em}
+.kicker{font:600 11px/1.3 var(--mono);color:var(--sea);letter-spacing:.15em;margin-bottom:4px}
+.group{gap:14px}
+.group label{font-size:14px;font-weight:600}
+.group i{font-family:Georgia;font-size:18px}
+#sizes{padding:4px;display:flex;border-radius:13px;background:#e5ebe6;gap:2px}
+#sizes button{font:600 15px var(--mono);height:35px;width:clamp(33px,3.25vw,44px);border-radius:9px}
+#sizes button:hover{background:#ffffffa6}
+#sizes [aria-pressed=true],#sizes [aria-pressed=true]:hover{background:var(--ink);color:white;box-shadow:0 2px 4px #122d3220}
+.shell{border-radius:23px;border:1px solid #dbe3dd;overflow:hidden;background:white;box-shadow:0 15px 44px -24px #20392c36,0 2px 5px -3px #20392c0f}
+.main{display:grid;grid-template-columns:minmax(0,1fr) 342px;height:clamp(472px,calc(100dvh - 267px),666px)}
+.scene{position:relative;overflow:hidden;background-color:#f9fbf8;background-image:radial-gradient(#cbd9d3a3 .85px,transparent 1px);background-size:17px 17px;background-position:center}
+#drawing{width:100%;height:100%;display:block;user-select:none;position:absolute;inset:0}
+.tools{position:absolute;right:14px;top:14px;gap:6px;display:flex;flex-direction:column}
+.tools button{width:36px;height:36px;border:1px solid #dce6df;background:#fffffff2;border-radius:11px;box-shadow:0 2px 5px #0e362308}
+.tools button:hover{border-color:#78ac99}
+.tools [aria-pressed=true]{color:var(--sea);background:#def3ea;border-color:#c7e6d9}
+.sizeTag{position:absolute;top:19px;left:18px;line-height:1;font:600 14px var(--mono);color:#6c817c;letter-spacing:.025em}
+#finish{position:absolute;left:50%;top:45%;transform:translate(-50%,-50%);display:flex;flex-direction:column;align-items:center;gap:6px;min-width:190px}
+#finish[hidden]{display:none}
+#finish b{font-size:22px}
+#finish small{color:var(--dim);font-size:13px}
+#finish .ok{color:var(--sea);background:var(--mint);width:48px;height:48px;border-radius:50%;display:grid;place-items:center}
+#finish .ok svg{width:28px;height:28px}
+#again{margin-top:10px;background:var(--ink);color:white;padding:8px 15px;font-weight:600;font-size:14px}
+aside{border-left:1px solid var(--light);min-height:0;display:flex;flex-direction:column;padding:23px 24px 18px;overflow:hidden}
+.label{font-size:13px;font-weight:600;color:var(--dim);letter-spacing:.025em}
+.num{font-family:var(--mono);font-variant-numeric:tabular-nums;font-size:14px}
+.progress strong{font-weight:700;color:var(--sea);font-size:19px}
+.progress .num{color:var(--dim)}
+#pieces{display:flex;gap:5px;margin:8px 0 18px}
+#pieces span{display:flex;align-items:center;justify-content:center;font:600 13px var(--mono);height:29px;flex:1;background:var(--tint);border-radius:6px;color:var(--tone);position:relative}
+#pieces .gone{background:#f0f3ef;color:#75887e}
+#pieces .gone:after{content:"";position:absolute;width:65%;height:1px;background:#738b81;transform:rotate(-28deg)}
+#pieces .now{color:white;background:var(--col)}
+.current{background:#f4f7f4;padding:15px 16px;border-radius:14px;margin-bottom:21px}
+#action{gap:10px;margin:10px 0 6px;font-size:19px;line-height:1.35;font-weight:680}
+#token{font:650 18px var(--mono);display:grid;place-items:center;flex:none;width:32px;height:32px;color:white;background:var(--sea);border-radius:8px}
+#detail{font-size:12.5px;color:#556e68;line-height:21px;min-height:42px;font-variant-numeric:tabular-nums}
+#detail b{color:var(--ink);font-weight:600}
+#chapters{flex:1;min-height:0;overflow:auto;margin:9px -6px 0;padding:0 4px 0 0;scrollbar-width:thin;scrollbar-color:#d5e2db transparent}
+#chapters button{width:100%;height:39px;display:flex;padding:0 10px;gap:11px;justify-content:flex-start;border-radius:9px;margin-bottom:2px;font-size:14px}
+#chapters button .time{margin-left:auto;font:12px var(--mono);color:var(--dim)}
+.dot{border-radius:50%;border:1px solid #d7e2db;width:21px;height:21px;font:12px var(--mono);display:grid;place-items:center;color:var(--dim);flex:none}
+#chapters .done .dot{border:none;color:var(--sea);background:#e7f3ec}
+.dot svg{width:14px;height:14px;stroke-width:2.5}
+#chapters .chosen{background:var(--mint);color:#096c59;font-weight:650}
+.chosen .dot{background:var(--sea);border-color:var(--sea);color:white}
+#hint{font-size:13px;line-height:1.65;color:#536d67;margin:13px 0 0;border-top:1px solid var(--light);padding:12px 0 0;min-height:57px}
+.transport{border-top:1px solid var(--light);padding:14px 26px 16px;display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center}
+.cluster{gap:4px}
+.cluster button{width:35px;height:39px;border-radius:50%}
+#play{background:var(--sea);color:white;width:49px;height:49px;margin:0 4px;box-shadow:0 3px 9px #0b886528}
+#play svg{width:23px;height:23px}
+#play:hover{background:#076451}
+.timeline{display:flex;gap:13px;align-items:center}
+.clock{font:13px var(--mono);color:var(--dim);min-width:38px}
+#elapsed{color:var(--ink)}
+.track{position:relative;flex:1;height:34px;display:flex;align-items:center}
+input[type=range]{position:relative;margin:0;width:100%;height:34px;background:transparent;appearance:none;-webkit-appearance:none;z-index:3;touch-action:none}
+input[type=range]::-webkit-slider-runnable-track{background:transparent;height:5px}
+input[type=range]::-moz-range-track{background:transparent;height:5px}
+input[type=range]::-webkit-slider-thumb{appearance:none;width:15px;height:15px;border-radius:50%;background:var(--sea);border:2px solid white;margin-top:-5px;box-shadow:0 0 0 1px #087b6955,0 2px 4px #102a2922}
+input[type=range]::-moz-range-thumb{width:12px;height:12px;border-radius:50%;background:var(--sea);border:2px solid white}
+.rail{position:absolute;height:6px;background:#e2e9e4;left:6px;right:6px;border-radius:9px;overflow:hidden}
+#fill{height:100%;background:var(--sea);width:0}
+#ticks i{position:absolute;top:0;width:3px;height:100%;background:white}
+.right{gap:9px;font-size:13px}
+#all,select{font-size:13px;font-weight:600;height:36px;background:#f0f4f1;border-radius:9px;padding:0 10px}
+#all svg{width:17px;height:17px}
+#all[aria-pressed=true]{background:var(--mint);color:var(--sea)}
+#all:hover,select:hover{background:#e3ede7}
+#speed{font:600 14px var(--mono);padding-right:4px}
+footer{margin:15px 4px 0;color:#6d817a;font-size:12px}
+footer .flex{gap:7px}
+footer .ico{width:15px;height:15px}
+kbd{font:12px var(--mono);padding:1px 5px;background:#ffffff8a;border:1px solid #dce5de;border-radius:4px}
+@media(max-height:800px) and (min-width:821px){.wrap{margin-top:16px}header{margin-bottom:14px}aside{padding:17px 20px 12px}.main{height:clamp(450px,calc(100dvh - 208px),610px)}.current{margin-bottom:15px;padding:12px 14px}#pieces{margin-bottom:14px}#chapters button{height:34px}.transport{padding-block:12px}footer{margin-top:11px}}
+@media(max-width:1000px){.main{grid-template-columns:minmax(0,1fr) 300px}.transport{gap:14px;padding-inline:16px}.tools{right:8px;top:8px}.tools button{height:32px;width:32px}.sizeTag{display:none}aside{padding:18px}.timeline{gap:8px}}
+@media(max-width:820px){.wrap{width:min(96%,680px);margin-top:15px}header{flex-wrap:wrap;gap:12px;margin-bottom:13px}.logo{width:39px;height:39px}.group{width:100%;justify-content:space-between}.group label{flex:none}#sizes{flex:1}#sizes button{flex:1;width:auto;height:32px;min-width:25px}.main{display:contents}.shell{display:flex;flex-direction:column;border-radius:17px}.scene{height:min(110vw,54dvh,570px);min-height:304px;order:0}.transport{order:1;display:flex;flex-wrap:wrap;justify-content:space-between;gap:0 8px;padding:1px 14px 11px}.timeline{order:-1;flex:0 0 100%}.cluster{gap:0}#play{height:42px;width:42px}.right{gap:6px}#speed,#all{padding:0 7px;height:33px}.right .ico{display:none}aside{order:2;border:0;border-top:1px solid var(--light);display:grid;grid-template-columns:1fr auto;gap:8px 12px;padding:13px 16px 17px}.progress{gap:10px}#pieces{margin:0;display:none}.current{grid-column:1/3;grid-row:1;margin:0;padding:10px 12px}.current .between{float:right;margin-left:10px;gap:6px}.current .label{display:none}#action{margin:0 0 6px;font-size:16px}#token{width:25px;height:25px;font-size:15px}#detail{min-height:22px}#detail br{display:none}#detail br:after{content:" "}.navhead{grid-column:1/2;grid-row:2}.progress{grid-column:2;grid-row:2}.navhead .dim{display:none}#chapters{grid-column:1/3;display:flex;margin:0;overflow-x:auto;gap:6px;padding-bottom:3px}#chapters button{width:auto;flex:none;font-size:13px;gap:6px;height:34px;border:1px solid #e2ebe4}#chapters .time{display:none}#hint{grid-column:1/3;margin:0;padding:4px 0 0;min-height:auto;border:0}footer{margin:10px 5px 15px}footer .keys{display:none}.tools{top:7px;right:7px}.tools button{width:29px;height:29px;border-radius:8px}.tools svg{width:16px;height:16px}}
+@media(max-width:384px){.cluster button{width:30px}.right{gap:3px}#speed,#all{font-size:12px;padding:0 4px}.group{gap:8px}.transport{padding-inline:9px}}
+#step{font-size:13px;color:#126f61;border-radius:4px;line-height:1.5;gap:5px}
+#step:after{content:"↗";font:14px Arial}
+#step:hover{background:#dcece4}
+dialog{width:min(400px,92vw);padding:24px;border:1px solid var(--light);border-radius:20px;color:var(--ink);box-shadow:0 18px 60px #21363225}
+dialog::backdrop{background:#132c2c52}
+dialog h2{font-size:19px;margin:0}
+dialog p{line-height:1.7;font-size:13px;color:var(--dim);margin:9px 0 16px}
+#number{border:1px solid #b8cfc6;border-radius:8px;width:100%;padding:10px 12px;font:18px var(--mono);color:var(--ink);cursor:text}
+dialog form .flex{margin-top:18px;justify-content:flex-end;gap:10px}
+dialog button{font-size:14px;padding:7px 16px;background:#eef4f0}
+#go{background:var(--sea);color:white}
+@media(max-width:820px){#step{font-size:12px}#detail{line-height:19px}#detail br{display:initial}#detail br:after{content:normal}}
+@media(max-width:390px){#action{font-size:14px;gap:5px}#step{font-size:11px}#step:after{font-size:12px}.current .between{margin-left:3px}}
+@media(max-width:345px){.current .between{float:none;margin-left:0}.current .label{display:inline}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="flex brand">
+    <svg class="logo" viewBox="0 0 48 48" aria-hidden="true"><rect x="1" y="1" width="46" height="46" rx="13" fill="#193839"/><g fill="#fcfaf1"><rect x="9" y="30" width="25" height="6" rx="2"/><rect x="15" y="21" width="24" height="6" rx="2"/><rect x="24" y="12" width="15" height="6" rx="2" fill="#ffaf5e"/></g></svg>
+    <div><div class="kicker">数学小题 &nbsp;/&nbsp; 02</div><h1>阶梯矩形移出</h1></div>
+  </div>
+  <div class="flex group"><label id="nlabel">阶数 <i>n</i></label><div id="sizes" role="group" aria-labelledby="nlabel"></div></div>
+</header>
+<section class="shell" aria-label="动画演示">
+  <div class="main">
+    <div class="scene">
+      <svg id="drawing" role="img" aria-label="正方形框内的阶梯矩形和底边缺口"></svg>
+      <div class="sizeTag" id="sizeTag"></div>
+      <div class="tools">
+        <button id="guides" aria-pressed="true" title="显示或隐藏目标轮廓、转心（G）" aria-label="运动辅助线" data-icon="guide"></button>
+        <button id="wide" aria-pressed="false" title="切换全景，查看框外部分（F）" aria-label="全景视图" data-icon="wide"></button>
+      </div>
+      <div id="finish" hidden><span class="ok" data-icon="check"></span><b>全部移出</b><small id="result"></small><button id="again">重新演示</button></div>
+    </div>
+    <aside>
+      <div class="progress between"><span class="label">已移出</span><span class="num" id="count"></span></div>
+      <div id="pieces"></div>
+      <div class="current">
+        <div class="between"><span class="label" id="state">当前操作</span><button class="num" id="step" title="按操作编号跳转" aria-label="按操作编号跳转"></button></div>
+        <div class="flex" id="action"><span id="token"></span><span id="note"></span></div>
+        <div id="detail"></div>
+      </div>
+      <div class="between navhead"><span class="label">阶段导航</span><span class="dim" style="font-size:12px;color:var(--dim)">点击跳转</span></div>
+      <div id="chapters"></div>
+      <p id="hint"></p>
+    </aside>
+  </div>
+  <div class="transport">
+    <div class="cluster">
+      <button id="home" data-icon="reset" aria-label="回到初始布局" title="回到初始布局（Home）"></button>
+      <button id="back" data-icon="back" aria-label="上一步" title="上一步（←）"></button>
+      <button id="play" aria-label="播放"></button>
+      <button id="next" data-icon="next" aria-label="下一步" title="下一步（→）"></button>
+    </div>
+    <div class="timeline"><span class="clock" id="elapsed"></span><div class="track"><div class="rail"><div id="fill"></div><div id="ticks"></div></div><input id="seek" type="range" value="0" step="any" min="0" aria-label="播放进度"></div><span class="clock" id="total"></span></div>
+    <div class="right"><select id="speed" aria-label="播放速度" title="播放速度"><option>0.25×</option><option>0.5×</option><option selected>1×</option><option>1.5×</option><option>2×</option><option>4×</option></select>
+      <button id="all" aria-pressed="false" title="从 3 阶开始连续播放到 10 阶"><span data-icon="list"></span><span id="allText">连播 3–10</span></button></div>
+  </div>
+</section>
+<footer class="between"><span class="flex"><span data-icon="info"></span>每次只移动一块，缺口宽 1 格。点击操作编号可精确跳转。</span><span class="keys flex"><kbd>空格</kbd>播放 / 暂停　<kbd>←</kbd><kbd>→</kbd>逐步查看</span></footer>
+</div>
+<dialog id="locator" aria-labelledby="locTitle">
+  <form id="finder"><h2 id="locTitle">按操作编号跳转</h2>
+    <p id="locRange"></p><input id="number" name="number" aria-label="操作编号" type="number" min="1" step="1" inputmode="numeric" required>
+    <div class="flex"><button type="button" id="cancel">取消</button><button type="submit" id="go">跳转</button></div>
+  </form>
+</dialog>
+<script>
+'use strict';
+const PI=Math.PI, half=PI/2, sin=Math.sin,cos=Math.cos,abs=Math.abs,eps=1e-9;
+const letter=i=>String.fromCharCode(i+65);
+function corners(p) {
+  const c=cos(p.a),s=sin(p.a),u=p.l*c/2,v=p.l*s/2;
+  return [[p.x-u+s/2,p.y-v-c/2],[p.x+u+s/2,p.y+v-c/2],
+          [p.x+u-s/2,p.y+v+c/2],[p.x-u-s/2,p.y-v+c/2]];
+}
+function rotate(p,o,t) {
+  const dx=p.x-o.x,dy=p.y-o.y;
+  return {...p,x:o.x+dx*cos(t)-dy*sin(t),y:o.y+dx*sin(t)+dy*cos(t),a:p.a+t};
+}
+function moveAt(m,f) {
+  if(f<=0)return m.p;
+  if(f>=1)return m.q;
+  if(m.o)return rotate(m.p,m.o,m.da*f);
+  return {...m.p,x:m.p.x+(m.q.x-m.p.x)*f,y:m.p.y+(m.q.y-m.p.y)*f};
+}
+function motion(p,q){
+  const da=q.a-p.a,dx=q.x-p.x,dy=q.y-p.y;
+  const o=abs(da)<eps?null:{x:(p.x+q.x-dy/Math.tan(da/2))/2,y:(p.y+q.y+dx/Math.tan(da/2))/2};
+  return {p,q,da,o};
+}
+// Check the entire sweep. Every signed distance below is linear in time
+// for a translation, or A+B cos(t)+C sin(t) for a fixed-center rotation.
+function admissible(m,pieces,n) {
+  const {p,q,o,da}=m;
+  const exit=m.exit;
+  if(exit && (o || abs(p.x-(n-1.5))>eps || abs(q.x-p.x)>eps || abs(q.y+p.l/2)>eps ||
+    (p.l>1&&abs(cos(p.a))>eps)))return false;
+  const vals=[p,q];
+  if(o)vals.push(rotate(p,o,half),rotate(p,o,PI));
+  const pts=vals.map(corners);
+  function nonneg(fn){
+    const a=fn(0),d=fn(1);
+    if(Math.min(a,d)<-eps)return false;
+    if(!o)return true;
+    const A=(a+fn(3))/2,B=a-A,C=fn(2)-A;
+    const arg=Math.atan2(-C,-B);
+    return arg<=Math.min(0,da)||arg>=Math.max(0,da)||A-Math.hypot(B,C)>=-eps;
+  }
+  for(let j=0;j<4;j++){
+    if(!nonneg(r=>pts[r][j][0])||!nonneg(r=>n-pts[r][j][0])||
+      !nonneg(r=>n-pts[r][j][1])||(!exit&&!nonneg(r=>pts[r][j][1])))return false;
+  }
+  function face(still,fixed,side){
+    // Test all vertices against one outward half-plane.
+    for(let j=0;j<4;j++){
+      if(!nonneg(r=>{
+        let poly=still?fixed:pts[r],v=still?pts[r][j]:fixed[j];
+        let a=poly[side],b=poly[(side+1)%4];
+        return (v[0]-a[0])*(b[1]-a[1])-(v[1]-a[1])*(b[0]-a[0]);
+      }))return false;
+    }
+    return true;
+  }
+  for(const b of pieces){
+    if(!b||b.i===p.i)continue;
+    const fixed=corners(b);
+    if(![0,1,2,3].some(side=>face(true,fixed,side)||face(false,fixed,side)))return false;
+  }
+  return true;
+}
+function plan(n){
+  const init=Array.from({length:n},(_,i)=>{
+    const l=n-Math.max(1,i);
+    return {i,l,x:(i?i:0)+l/2,y:i+.5,a:0};
+  });
+  const blocks=init.slice(),moves=[],chapters=[];
+  let time=0,removed=0,chapter;
+  function begin(title,hint,focus){
+    chapter={title,hint,focus,start:moves.length,t:time};chapters.push(chapter);
+  }
+  function commit(m,note,exit=false,seconds){
+    const {p,q,da,o}=m;
+    const travel=Math.hypot(p.x-q.x,p.y-q.y)+abs(da)*p.l/2;
+    if(travel<1e-12)return;
+    m.exit=exit;
+    if(!admissible(m,blocks,n))throw Error('非法动作 '+n+' / '+moves.length+' '+note+' '+JSON.stringify(m));
+    const duration=seconds ?? (exit?.58+.085*p.l:o?.14+.34*Math.sqrt(abs(da)):.18+.16*Math.sqrt(travel));
+    Object.assign(m,{note,t:time,end:time+duration,before:blocks.slice(),removed,chapter:chapters.length-1});
+    blocks[p.i]=exit?null:q;
+    if(exit)removed++;
+    moves.push(m);time=m.end;chapter.end=time;chapter.last=moves.length;
+  }
+  function slide(i,x,y,note,exit=false){
+    const p=blocks[i];
+    commit(motion(p,{...p,x,y}),note,exit);
+  }
+  function through(i){
+    const b=blocks[i];
+    slide(i,n-1.5,b.y,'对准缺口');
+    slide(i,n-1.5,-b.l/2,'穿过缺口',true);
+  }
+  begin('阶梯靠左','把上方各块依次推到左墙，腾出最右侧的一整列。缺口在这列左边。');
+  for(let i=1;i<n;i++)slide(i,blocks[i].l/2,blocks[i].y,'向左靠墙');
+  const last=n===3?2:3;
+  for(let i=n-1;i>=last;i--){
+    const k=n-i;
+    begin('移出 '+letter(i),k===1?'让小方块沿右墙滑到底部。依次抬高其他矩形，方块左移一格就能穿过缺口。':'先在右上方把长条转直，沿右墙滑下。逐块抬高下方的矩形，再把长条横移到缺口。',i);
+    if(k===1)slide(i,n-.5,n-.5,'滑到右上角');
+    else{
+      const border=.01;
+      function upperTarget(id,a){
+        const c=cos(a),s=sin(a);
+        return {...blocks[id],x:n-border-(k*c+s)/2,y:n-border-(k*s+c)/2,a:-a};
+      }
+      const start=upperTarget(i,0);
+      slide(i,start.x,start.y,'移到右上方');
+      // §2.1–2.2: rho=.004, equal angular subdivisions.
+      const count=Math.ceil(half/Math.min(1,Math.sqrt(.004/(4*n))));
+      for(let j=1;j<=count;j++){
+        const m=motion(blocks[i],upperTarget(i,half*j/count));
+        m.part=j;m.parts=count;
+        commit(m,'向右转直',false,(1.45+.15*k)/count);
+      }
+      slide(i,n-.5,blocks[i].y,'贴紧右墙');
+    }
+    slide(i,n-.5,k/2,'沿右墙下滑');
+    for(let j=i-1;j>=0;j--)slide(j,blocks[j].x,j+.5+k,'抬高 '+k+' 格');
+    through(i);
+    for(let j=0;j<i;j++)slide(j,blocks[j].x,j+.5,'落回原行');
+  }
+  const top=last-1,L=n-1,U=blocks[top].l,margin=.01;
+  begin('准备转向','按从上到下的顺序，先水平再竖直平移。最外侧两块分别靠近左上角和右下角。');
+  function target(i,a){
+    const c=cos(a),s=sin(a),l=init[i].l;
+    const x=(l*c+s)/2+margin,y=(l*s+c)/2+margin;
+    if(i===0)return {...init[i],a,x:n-x,y};
+    if(i===top)return {...init[i],a,x,y:n-y};
+    const d=(L-U)*c*s/2;
+    return {...init[i],a,x:n/2-d*s,y:n/2+d*c};
+  }
+
+  for(let i=top;i>=0;i--){
+    const start=target(i,0);
+    slide(i,start.x,blocks[i].y,'水平定位');
+    slide(i,start.x,start.y,'竖直定位');
+  }
+  // §2.3: store this interval parametrically. Each small angle uses
+  // 2*last distinct actions, one translation and one rotation per piece.
+  const slices=Math.ceil(half*10000*n), stride=2*last, span=slices*stride;
+  begin('交替转向','按原解法分成 '+slices.toLocaleString('en-US')+' 段。每段从上层起依次平移、绕中心旋转。播放按时间取样，暂停可逐次查看。');
+  const base=blocks.slice(), at=moves.length, t0=time, duration=8+n*.52, dt=duration/span;
+  const region=chapters.length-1;
+  const denseBefore=removed;
+  function micro(j){
+    const slice=Math.floor(j/stride),i=top-Math.floor((j%stride)/2);
+    const a=half*slice/slices,b=half*(slice+1)/slices;
+    const before=base.map((piece,id)=>piece?target(id,id>i?b:a):null);
+    const q=target(i,b),spin=j%2;
+    if(spin)before[i]={...q,a};
+    const p=before[i],end=spin?q:{...q,a};
+    return {p,q:end,da:end.a-p.a,o:spin?{x:p.x,y:p.y}:null,chapter:region,before,
+      index:at+j,t:t0+j*dt,end:t0+(j+1)*dt,removed:denseBefore,
+      note:spin?'绕中心旋转':'平移中心',part:slice+1,parts:slices,phase:j%stride+1,stride};
+  }
+  time=t0+duration;
+  chapter.end=time;chapter.last=at+span;
+  for(let i=0;i<last;i++)blocks[i]=target(i,half);
+  begin('依次出框','先让两侧长条贴墙，留出中间通道。将每根长条对准缺口，竖直向下移出。');
+  slide(0,n-.5,blocks[0].y,'靠右让行');
+  slide(top,.5,blocks[top].y,'靠左让行');
+  if(last===3)through(1);
+  through(0);through(top);
+  const length=moves.length+span,t1=t0+duration;
+  for(let j=0;j<moves.length;j++)moves[j].index=j<at?j:j+span;
+  chapters[region+1].start+=span;chapters[region+1].last+=span;
+  function get(index){
+    if(index<at)return moves[index];
+    if(index<at+span)return micro(index-at);
+    return moves[index-span];
+  }
+  function locate(t){
+    if(t>=time)return length;
+    if(t>=t0 && t<t1)return at+Math.min(span-1,Math.floor((t-t0)/dt+1e-8));
+    let l=t<t0?0:at,r=t<t0?at:moves.length;
+    while(l<r){let mid=(l+r)>>1;if(t<moves[mid].end)r=mid;else l=mid+1;}
+    return moves[l].index;
+  }
+  return {n,init,chapters,time,length,get,locate,at,span,slices,moves};
+
+}
+
+
+const $=id=>document.getElementById(id);
+const icons={
+ guide:'<circle cx="12" cy="12" r="7"/><path d="M12 2v5m0 10v5M2 12h5m10 0h5"/><circle cx="12" cy="12" r="1"/>',
+ wide:'<path d="M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5"/>',
+ check:'<path d="m5 12 4 4L19 6"/>',
+ info:'<circle cx="12" cy="12" r="9"/><path d="M12 11v5m0-9v.2"/>',
+ play:'<path d="M7 4.6v14.8L19 12Z" fill="currentColor"/>',
+ pause:'<path d="M8 5.5v13m8-13v13" stroke-width="4.5"/>',
+ reset:'<path d="M3 10a9 9 0 1 1 2.2 8.2M3 4v6h6"/>',
+ next:'<path d="m6 5 9 7-9 7z" fill="currentColor"/><path d="M19 5v14" stroke-width="2.4"/>',
+ back:'<path d="m18 5-9 7 9 7z" fill="currentColor"/><path d="M5 5v14" stroke-width="2.4"/>',
+ list:'<path d="M3 5h15M3 11h10m-10 6h8m6-4 5 3.5-5 3.5z"/>'
+};
+const icon=k=>'<svg class="ico" viewBox="0 0 24 24" aria-hidden="true">'+icons[k]+'</svg>';
+document.querySelectorAll('[data-icon]').forEach(b=>b.innerHTML=icon(b.dataset.icon));
+const colors=['#127f76','#376caa','#c96136','#8062ad','#ad506d','#ad791e','#3f8553','#3d7e9b','#886149','#6064aa'];
+const cache=new Map(),svg=$('drawing');
+let P,n,t=0,playing=false,all=false,guide=true,wide=false,delay=0,stamp=0,request=0;
+let sz=60,X0,Y0,lastChap=-1,lastText='',lastScene='',stepper=null;
+const num=x=>x.toLocaleString('en-US');
+const fmt=(x,p=3)=>Number(x.toFixed(p)).toString().replace('-','−');
+function clock(t){const sec=Math.floor(t+1e-8);return Math.floor(sec/60)+':'+String(sec%60).padStart(2,'0')}
+const X=x=>X0+x*sz,Y=y=>Y0-y*sz;
+function layout(){
+  if(!P)return;
+  const w=svg.clientWidth,h=svg.clientHeight;
+  const side=w<500?38:49,top=25,bottom=45;
+  const width=Math.min(w-2*side,(h-top-bottom)*n/(wide?2*n-1:n));
+  sz=width/n;X0=(w-width)/2;Y0=(h-top-bottom-width*(wide?2-1/n:1))/2+top+width;
+  svg.setAttribute('viewBox','0 0 '+w+' '+h);
+  const far=Y0+(wide?(n-1)*sz:0);
+  let grid='',tiles='';
+  for(let j=1;j<n;j++)grid+='<path d="M'+X(j)+' '+Y0+'V'+Y(n)+'M'+X0+' '+Y(j)+'H'+X(n)+'"/>';
+  for(const p of P.init){
+    const i=p.i,L=p.l*sz,pad=Math.min(2,sz*.033),r=Math.min(sz*.11,8),font=Math.min(23,sz*.43);
+    let lines='';
+    for(let j=1;j<p.l;j++){
+      let x=j*sz-L/2;
+      lines+='<path d="M'+x+' '+(-sz*.5+pad)+'v'+sz*.17+'M'+x+' '+(sz*.5-pad)+'v-'+sz*.17+'" stroke="#fff" stroke-opacity=".43" stroke-width="1.5"/>';
+    }
+    tiles+='<g id="blk'+i+'"><rect x="'+(-L/2+pad)+'" y="'+(-sz/2+pad)+'" width="'+(L-2*pad)+'" height="'+(sz-2*pad)+'" rx="'+r+'" fill="'+colors[i]+'" stroke="#153331" stroke-opacity=".23"/>'+
+      '<rect x="'+(-L/2+pad+1)+'" y="'+(-sz/2+pad+1)+'" width="'+(L-2*pad-2)+'" height="'+(sz-2*pad-2)+'" rx="'+(r-1)+'" fill="url(#gloss)"/>'+lines+
+      '<text id="txt'+i+'" text-anchor="middle" dy=".35em" font-family="Segoe UI,Arial,sans-serif" font-weight="650" font-size="'+font+'" fill="#fff">'+letter(i)+'</text></g>';
+  }
+  const wall=Math.max(4,Math.min(7,sz*.085)),cx=X(n-1.5),cy=Y0+22;
+  const arrow='<path d="M'+cx+' '+(cy-8)+'v15m-6-6 6 6 6-6" fill="none" stroke="#da6527" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>';
+  svg.innerHTML='<defs><linearGradient id="gloss" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".115"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'+
+    '<linearGradient id="fade" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff" stop-opacity=".97"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>'+
+    '<clipPath id="view"><rect x="0" y="0" width="'+w+'" height="'+(wide?h:Y0+37)+'"/></clipPath></defs>'+
+    '<rect x="'+X0+'" y="'+Y(n)+'" width="'+width+'" height="'+width+'" fill="#fff"/>'+
+    '<g stroke="#dfe6e1" stroke-width="1" fill="none">'+grid+'</g>'+
+    '<path d="M'+X(n-2)+' '+Y0+'v'+(wide?far-Y0:36)+'h'+sz+'V'+Y0+'Z" fill="#ffad5b" opacity=".17"/>'+
+    '<g stroke="#df7b3c" stroke-opacity=".62" stroke-dasharray="4 4" fill="none"><path d="M'+X(n-2)+' '+Y0+'V'+(wide?far:Y0+36)+'M'+X(n-1)+' '+Y0+'V'+(wide?far:Y0+36)+'"/></g>'+
+    '<g clip-path="url(#view)"><g id="tiles">'+tiles+'</g><g id="overlay"></g></g>'+
+    '<path d="M'+X(n-2)+' '+Y0+'H'+X0+'V'+Y(n)+'H'+X(n)+'V'+Y0+'H'+X(n-1)+'" fill="none" stroke="#203b3c" stroke-width="'+wall+'" stroke-linejoin="round"/>'+
+    '<path d="M'+(X(n-2)-Math.min(9,sz/4))+' '+Y0+'H'+X(n-2)+'M'+X(n-1)+' '+Y0+'h'+Math.min(9,sz/4)+'" stroke="#ef8739" stroke-width="'+wall+'"/>'+
+    '<g id="exitArrow">'+arrow+'</g>';
+  lastScene='';render();
+}
+function pose(p){return 'translate('+X(p.x)+' '+Y(p.y)+') rotate('+(-p.a*180/PI)+')'}
+function hintSVG(m){
+  const p=m.p,q=m.q,clr=colors[p.i],L=q.l*sz;
+  let out='<rect x="'+(-L/2+2)+'" y="'+(-sz/2+2)+'" width="'+(L-4)+'" height="'+(sz-4)+'" rx="'+Math.min(7,sz*.08)+'" transform="'+pose(q)+'" fill="'+clr+'" fill-opacity=".055" stroke="'+clr+'" stroke-width="1.7" stroke-dasharray="5 4"/>';
+  if(m.phase)out='<rect x="'+(-L/2+4)+'" y="'+(-sz/2+4)+'" width="'+(L-8)+'" height="'+(sz-8)+'" rx="4" transform="'+pose(p)+'" stroke="white" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>';
+  if(m.o){
+    const x=X(m.o.x),y=Y(m.o.y),r=Math.min(6,sz*.13);
+    out+='<line x1="'+x+'" y1="'+y+'" x2="'+X(p.x)+'" y2="'+Y(p.y)+'" stroke="#172e33" stroke-opacity=".75" stroke-dasharray="4 4"/>';
+    out+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#fff" stroke="#173333" stroke-width="1.5"/><circle cx="'+x+'" cy="'+y+'" r="'+r*.47+'" fill="#173333"/>';
+  }
+  return out;
+}
+function describe(m){
+  const {p,q,o,da}=m,dx=q.x-p.x,dy=q.y-p.y;
+  const dir=(x,y)=>[abs(x)>eps?(x>0?'右':'左')+fmt(abs(x)):'',abs(y)>eps?(y>0?'上':'下')+fmt(abs(y)):''].filter(Boolean).join('，');
+  if(m.phase&&playing)return '<b>转角 '+(q.a*180/PI).toFixed(2)+'°</b>　共 '+num(m.parts)+' 段<br> 暂停后可查看每次平移与旋转';
+  const s=m.phase?'第 '+num(m.part)+' 段 · '+m.phase+'/'+m.stride+'　':'';
+  if(o&&m.phase)return '第 '+num(m.part)+' 段 · '+m.phase+'/'+m.stride+'　逆时针 '+fmt(da*180/PI,7)+'°<br> 转心 ('+fmt(o.x,6)+', '+fmt(o.y,6)+')';
+  if(o)return (da>0?'逆时针':'顺时针')+fmt(abs(da*180/PI),4)+'°'+'<br> 转心 ('+fmt(o.x,5)+', '+fmt(o.y,5)+')';
+  if(m.phase)return s+'平移<br> 位移 ('+fmt(dx,10)+', '+fmt(dy,10)+')';
+  return '<b>'+p.l+' × 1</b>　平移 · '+dir(dx,dy)+' 格<br> 中心 ('+fmt(p.x)+', '+fmt(p.y)+') → ('+fmt(q.x)+', '+fmt(q.y)+')';
+}
+function viewAt(t){
+  const k=P.locate(t),done=k===P.length,m=P.get(done?k-1:k);
+  const f=done?1:Math.min(1,Math.max(0,(t-m.t)/(m.end-m.t)));
+  const eased=m.part?f:f*f*(3-2*f);
+  const blocks=m.before.slice();
+  blocks[m.p.i]=done?null:moveAt(m,eased);
+  return {blocks,m,done,k};
+}
+function listFocus(index,done){
+  if(lastChap===index&&!done)return;
+  lastChap=index;
+  const list=$('chapters');
+  [...list.children].forEach((b,i)=>{
+    const past=done||i<index;
+    b.className=past?'done':i===index?'chosen':'';
+    b.firstChild.innerHTML=past?icon('check'):i+1;
+    if(!done&&i===index)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');
+  });
+  const el=list.children[index],box=list.getBoundingClientRect(),rect=el.getBoundingClientRect();
+  if(rect.bottom>box.bottom+1)list.scrollTop+=rect.bottom-box.bottom+6;
+  if(rect.top<box.top-1)list.scrollTop-=box.top-rect.top+4;
+  if(rect.left<box.left||rect.right>box.right)list.scrollLeft+=rect.left-box.left-10;
+  $('hint').textContent=done?'所有矩形均已完全通过缺口。可选择任一阶段重新查看，或切换阶数。':P.chapters[index].hint;
+}
+function render(){
+  const {blocks,m,done,k}=viewAt(t);
+  const key=k+'_'+playing+'_'+guide+'_'+wide;
+  const compact=!!m.phase&&playing;
+  const id=m.p.i;
+  for(let i=0;i<n;i++){
+    const b=blocks[i],g=$('blk'+i);
+    g.style.display=b?'':'none';
+    if(!b)continue;
+    g.setAttribute('transform',pose(b));
+    const offset=guide&&m.phase&&!compact&&i===id?Math.min(sz*.48,32):0;
+    $('txt'+i).setAttribute('transform','translate('+offset+' 0) rotate('+(b.a*180/PI)+')');
+  }
+  if(lastScene!==key){
+    $('overlay').innerHTML=guide&&!done&&!compact?hintSVG(m):'';
+    $('exitArrow').style.visibility=(!done&&m.exit)?'hidden':'visible';
+    lastScene=key;
+  }
+  if(lastText!==key){
+    $('step').textContent=num(Math.min(k+1,P.length))+' / '+num(P.length);
+    $('state').textContent=done?'已完成':t===0?'第一步':playing?'当前操作':abs(t-m.t)<eps?'下一步':'当前操作';
+    $('count').innerHTML='<strong>'+(done?n:m.removed)+'</strong> / '+n;
+    [...$('pieces').children].forEach((el,i)=>el.className=!blocks[i]?'gone':!compact&&i===id?'now':'');
+    $('token').textContent=done?'✓':compact?(n===3?'2':'3'):letter(id);
+    $('token').style.background=done||compact?'var(--sea)':colors[id];
+    $('note').textContent=done?'全部移出':compact?'块交替转向':m.note;
+    $('detail').innerHTML=done?'共 '+num(P.length)+' 次单块操作<br> 已移出 '+n+' 个矩形':describe(m);
+    $('finish').hidden=!done;
+    $('result').textContent=n+' 阶 · '+num(P.length)+' 次操作';
+    $('back').disabled=t<=0;$('next').disabled=done;
+    listFocus(m.chapter,done);lastText=key;
+  }
+  $('back').disabled=t<=0;
+  $('elapsed').textContent=clock(t);
+  $('seek').value=t;
+  $('fill').style.width=(t/P.time*100)+'%';
+}
+function updatePlay(){
+  $('play').innerHTML=icon(playing?'pause':t>=P.time?'reset':'play');
+  $('play').title=(playing?'暂停':'播放')+'（空格）';
+  $('play').setAttribute('aria-label',playing?'暂停':'播放');
+  $('all').setAttribute('aria-pressed',String(all));
+  $('allText').textContent=all?'停止连播':'连播 3–10';
+  $('all').title=all?'停止连播':'从 3 阶开始连续播放到 10 阶';
+}
+function loadN(value,run=false,wait=0){
+  cancelAnimationFrame(request);stepper=null;
+  n=value;
+  if(!cache.has(n))cache.set(n,plan(n));
+  P=cache.get(n);t=0;playing=run;delay=wait;lastChap=-1;lastText='';lastScene='';
+  [...$('sizes').children].forEach((b,i)=>b.setAttribute('aria-pressed',String(i+3===n)));
+  $('sizeTag').textContent=n+' × '+n;
+  svg.setAttribute('aria-label',n+' 阶阶梯矩形，缺口从 x = '+(n-2)+' 到 '+(n-1));
+  $('pieces').innerHTML=P.init.map(p=>'<span title="'+letter(p.i)+' · '+p.l+' × 1" style="--col:'+colors[p.i]+';--tone:'+colors[p.i]+';--tint:'+colors[p.i]+'1a">'+letter(p.i)+'</span>').join('');
+  $('chapters').innerHTML=P.chapters.map((c,j)=>'<button title="'+c.title+' · 第 '+num(c.start+1)+' 步"><span class="dot">'+(j+1)+'</span>'+c.title+'<span class="time">'+clock(c.t)+'</span></button>').join('');
+  [...$('chapters').children].forEach((b,j)=>b.onclick=()=>jump(P.chapters[j].t,playing));
+  $('ticks').innerHTML=P.chapters.slice(1).map(c=>'<i style="left:'+c.t/P.time*100+'%"></i>').join('');
+  $('total').textContent=clock(P.time);$('seek').max=P.time;
+  layout();updatePlay();if(run)startLoop();
+}
+function startLoop(){cancelAnimationFrame(request);stamp=performance.now();request=requestAnimationFrame(frame)}
+function frame(now){
+  let dt=Math.min(.12,Math.max(0,(now-stamp)/1000));stamp=now;
+  if(!playing)return;
+  if(delay>0){delay-=dt;if(delay<=0&&t>=P.time&&all&&n<10){loadN(n+1,true,.7);return;}}
+  else if(stepper){
+    stepper.progress=Math.min(1,stepper.progress+dt/stepper.wait);
+    t=stepper.from+(stepper.to-stepper.from)*stepper.progress;
+    if(stepper.progress>=1){t=stepper.to;playing=false;stepper=null;updatePlay()}
+    render();
+  }else{
+    t=Math.min(P.time,t+dt*parseFloat($('speed').value));
+    if(t>=P.time){
+      if(all&&n<10)delay=1.2;
+      else {playing=false;all=false;updatePlay()}
+    }
+    render();
+  }
+  if(playing)request=requestAnimationFrame(frame);
+}
+function jump(at,run=false){
+  stepper=null;delay=0;cancelAnimationFrame(request);
+  t=Math.max(0,Math.min(P.time,at));playing=run&&t<P.time;
+  lastText='';lastChap=-1;render();updatePlay();if(playing)startLoop();
+}
+function toggle(){if(playing)jump(t);else jump(t>=P.time?0:t,true)}
+function one(d){
+  const end=stepper?stepper.to:t;
+  const k=P.locate(end);
+  if(d<0&&end===0||d>0&&k>=P.length)return;
+  const idx=d>0?k:(k<P.length&&end-P.get(k).t>1e-9?k:k-1);
+  if(idx<0)return;
+  const m=P.get(idx),to=d>0?m.end:m.t;
+  const dest=d>0&&idx+1<P.length?P.get(idx+1).t:to;
+  if(m.part||stepper||matchMedia('(prefers-reduced-motion: reduce)').matches){jump(dest);return;}
+  stepper={from:t,to:dest,progress:0,wait:Math.min(.68,Math.max(.14,abs(t-dest)))};
+  delay=0;playing=true;updatePlay();startLoop();
+}
+for(let i=3;i<=10;i++){
+  const b=document.createElement('button');b.textContent=i;b.title='演示 '+i+' 阶';
+  b.onclick=()=>{all=false;loadN(i,true,.8)};$('sizes').append(b);
+}
+$('play').onclick=toggle;$('home').onclick=()=>{all=false;jump(0)};
+$('again').onclick=()=>{all=false;jump(0,true)};
+$('next').onclick=()=>one(1);$('back').onclick=()=>one(-1);
+$('all').onclick=()=>{all=!all;if(all)loadN(3,true,.7);else jump(t)};
+$('guides').onclick=()=>{guide=!guide;$('guides').setAttribute('aria-pressed',String(guide));render()};
+$('wide').onclick=()=>{wide=!wide;$('wide').setAttribute('aria-pressed',String(wide));layout()};
+$('seek').oninput=e=>jump(+e.target.value);
+document.addEventListener('keydown',e=>{
+  if($('locator').open||e.ctrlKey||e.metaKey||e.altKey||e.target.tagName==='SELECT')return;
+  if(e.code==='Space'){e.preventDefault();if(!e.repeat)toggle()}
+  else if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();one(e.key==='ArrowLeft'?-1:1)}
+  else if(e.key==='Home'){e.preventDefault();$('home').click()}
+  else if(e.key==='End'){e.preventDefault();all=false;jump(P.time)}
+  else if(e.code==='KeyG')$('guides').click();
+  else if(e.code==='KeyF')$('wide').click();
+});
+$('step').onclick=()=>{
+  jump(t);
+  $('number').max=P.length;
+  $('number').value=Math.min(P.locate(t)+1,P.length);
+  $('locRange').textContent=n+' 阶共 '+num(P.length)+' 次操作。输入 1 至 '+num(P.length)+' 的整数，跳到该步的起始位置。交替转向从第 '+num(P.at+1)+' 步开始。';
+  $('locator').showModal();$('number').select();
+};
+$('cancel').onclick=()=>$('locator').close();
+$('finder').onsubmit=e=>{
+  e.preventDefault();
+  const k=Number($('number').value);
+  if(!Number.isInteger(k)||k<1||k>P.length)return;
+  $('locator').close();jump(P.get(k-1).t);
+};
+new ResizeObserver(()=>layout()).observe(svg);
+loadN(6,!matchMedia('(prefers-reduced-motion: reduce)').matches,1.35);
+
+</script>
+</body></html>

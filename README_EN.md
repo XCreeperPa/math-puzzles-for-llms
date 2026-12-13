@@ -16,7 +16,7 @@ An original collection of mathematical and algorithmic challenges presented in t
 - **Original Diagnostic Probe**: All problems in this collection are **original**. The project is designed as a **diagnostic probe** for evaluating deep mathematical reasoning, construction, and proof capabilities in LLMs—not as a closed leaderboard benchmark.
 - **High Openness**: To foster progress in LLM evaluation methodology, this repository openly releases **all problem statements, grading rubrics, complete reference solutions and proofs, compiled PDFs, XeLaTeX sources, and independently reproducible verification code and certificates**.
 - **Language Policy**: **Simplified Chinese is the primary language** of this project. English is provided as a secondary language only for the project title and README. **Problem statements and reference solutions remain in their original Simplified Chinese and are not translated**, so as to preserve exact mathematical wording and avoid translation ambiguity.
-- **Future Additions**: This initial release (`v1.0.0`) includes 3 original problems. Additional problems may be added in future versions and archived on Zenodo via GitHub Releases.
+- **Future Additions**: The current release (`v1.1.0`) includes 3 original problems, revised model solutions by GPT 6.3 Astra (high), and a Lean 4 formalization of Problem 1 by GPT 6.3 Astra (persistent). Additional problems and formalizations may be added in future versions and archived on Zenodo via GitHub Releases.
 
 ## Note on Data Contamination
 
@@ -53,6 +53,8 @@ Each problem specifies both **Basic** (基础) and **Advanced** (进阶) require
 ## Complete Reference Solutions, Grading & Reproducible Appendix
 
 - **Grading Rubric (Chinese)**: [answers/grading.md](answers/grading.md)
+- [**Revised solutions by GPT 6.3 Astra (high) and verification code (Chinese)**](answers/gpt-6.3-astra-high/解答.md). GPT 6.3 Astra (high) independently completed the original solutions to all three problems in ChatGPT Codex within 30 minutes. A subsequent review corrected an error bound in Problem 1 and the order of translations in Problem 2.
+- [**Problem 1 Lean 4 Formalization by GPT 6.3 Astra (persistent)**](lean/problem1/README.md): Located under [lean/problem1/](lean/problem1/) ([Problem1.lean](lean/problem1/Problem1.lean) and 17 modules in `Seven/`). Built and verified from scratch on `Lean v4.36.0` + `Mathlib v4.36.0`, proving both `problem1_basic` (standard axioms only) and `problem1_advanced` (complete uniqueness classification, with 3 `native_decide` certificates and no `sorry` or custom axioms).
 - **Complete Reference Solutions PDF**: [output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf) (also embeds the full appendix archive)
 - **Reproducible Appendix (Browsable)**: [answers/appendix/](answers/appendix/) (see [answers/appendix/README.md](answers/appendix/README.md))
 - **Reproducible Appendix (ZIP Archive)**: [answers/XCreeperPa-LLM-math-appendix.zip](answers/XCreeperPa-LLM-math-appendix.zip), containing:

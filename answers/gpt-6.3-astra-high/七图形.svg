@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 568" width="1060" height="568" role="img" aria-labelledby="title desc">
+<title id="title">七图形的两种放置</title>
+<desc id="desc">各图左下角为原点。两图中 B、D、E、F 相同。左图的 A 在右上角，右图的 A 倾斜放在中央。</desc>
+<defs>
+<style>
+text {font-family:"Segoe UI","Microsoft YaHei",sans-serif;fill:#19374a}
+.name {font-size:22px;font-weight:600;letter-spacing:.6px}
+.tick {font-size:14px;fill:#506a7b}
+.label {font-size:21px;font-weight:bold;text-anchor:middle;dominant-baseline:central}
+.line {stroke:#1a394a;stroke-width:.035;stroke-linejoin:round}
+</style>
+<pattern id="grid" width="1" height="1" patternUnits="userSpaceOnUse">
+<path d="M1 0H0V1" stroke="#668594" fill="none" stroke-width=".018"/>
+</pattern>
+<g id="base" class="line">
+<rect width="9" height="9" fill="#fff"/>
+<rect width="9" height="9" fill="url(#grid)"/>
+<rect x="0" y="3" width="2" height="2" fill="#ffb990"/>
+<circle cx="2" cy="7" r="2" fill="#c2dafc"/>
+<polygon points="0,0 6,0 2,3 0,3" fill="#8bd6c6"/>
+<polygon points="6,0 9,0 9,4" fill="#eed6a4"/>
+</g>
+<g id="common">
+<g class="label">
+<text x="48" y="-192">B</text><text x="96" y="-336">E</text>
+<text x="102" y="-66">D</text><text x="384" y="-63">F</text>
+</g>
+<rect x="0" y="-432" width="432" height="432" stroke="#142f40" stroke-width="2.5" fill="none"/>
+<path d="M48 0v6M96 0v6M144 0v6M192 0v6M240 0v6M288 0v6M336 0v6M384 0v6M432 0v6M0 -48h-6M0 -96h-6M0 -144h-6M0 -192h-6M0 -240h-6M0 -288h-6M0 -336h-6M0 -384h-6M0 -432h-6" stroke="#496276" stroke-width="1.25"/>
+<g text-anchor="middle" class="tick">
+<text x="0" y="24">0</text><text x="48" y="24">1</text><text x="96" y="24">2</text><text x="144" y="24">3</text><text x="192" y="24">4</text><text x="240" y="24">5</text><text x="288" y="24">6</text><text x="336" y="24">7</text><text x="384" y="24">8</text><text x="432" y="24">9</text>
+<text x="-19" y="-43">1</text><text x="-19" y="-91">2</text><text x="-19" y="-139">3</text><text x="-19" y="-187">4</text><text x="-19" y="-235">5</text><text x="-19" y="-283">6</text><text x="-19" y="-331">7</text><text x="-19" y="-379">8</text><text x="-19" y="-427">9</text>
+</g>
+</g>
+</defs>
+<rect width="1060" height="568" fill="#f5f8fa"/>
+<g transform="translate(62 511)">
+<text class="name" y="-462">Ⅰ　正方形 A 贴角</text>
+<g transform="scale(48 -48)" class="line">
+<use href="#base"/>
+<rect x="4" y="4" width="5" height="5" fill="#4d76a6"/>
+<polygon points="2,3 6,0 7.2,1.6 3.2,4.6" fill="#f5db74"/>
+<polygon points="4,4 7.2,1.6 9,4" fill="#c9b9eb"/>
+</g>
+<use href="#common"/>
+<g class="label"><text x="312" y="-312" style="fill:white">A</text>
+<text x="220.8" y="-110.4">C</text><text x="323.2" y="-153.6">G</text></g>
+</g>
+<g transform="translate(578 511)">
+<text class="name" y="-462">Ⅱ　正方形 A 斜放</text>
+<g transform="scale(48 -48)" class="line">
+<use href="#base"/>
+<polygon points="2,3 6,0 9,4 5,7" fill="#4d76a6"/>
+<rect x="4" y="7" width="5" height="2" fill="#f5db74"/>
+<polygon points="5,7 9,4 9,7" fill="#c9b9eb"/>
+</g>
+<use href="#common"/>
+<g class="label"><text x="264" y="-168" style="fill:white">A</text>
+<text x="312" y="-384">C</text><text x="368" y="-288">G</text></g>
+</g>
+</svg>
