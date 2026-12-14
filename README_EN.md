@@ -16,7 +16,7 @@ An original collection of mathematical and algorithmic challenges presented in t
 - **Original Diagnostic Probe**: All problems in this collection are **original**. The project is designed as a **diagnostic probe** for evaluating deep mathematical reasoning, construction, and proof capabilities in LLMs—not as a closed leaderboard benchmark.
 - **High Openness**: To foster progress in LLM evaluation methodology, this repository openly releases **all problem statements, grading rubrics, complete reference solutions and proofs, compiled PDFs, XeLaTeX sources, and independently reproducible verification code and certificates**.
 - **Language Policy**: **Simplified Chinese is the primary language** of this project. English is provided as a secondary language only for the project title and README. **Problem statements and reference solutions remain in their original Simplified Chinese and are not translated**, so as to preserve exact mathematical wording and avoid translation ambiguity.
-- **Future Additions**: The current release (`v1.1.0`) includes 3 original problems, revised model solutions by GPT 6.3 Astra (high), and a Lean 4 formalization of Problem 1 by GPT 6.3 Astra (persistent). Additional problems and formalizations may be added in future versions and archived on Zenodo via GitHub Releases.
+- **Future Additions**: The current release (`v1.1.1`) includes 3 original problems, revised model solutions by GPT 6.3 Astra (high), a Lean 4 formalization of Problem 1 by GPT 6.3 Astra (persistent) with kernel-verified local rigidity certificates, and a verified partial-solution archive for DeepSeek v4.1 Flash 1214 (max). Additional problems and formalizations may be added in future versions and archived on Zenodo via GitHub Releases.
 
 ## Note on Data Contamination
 
@@ -34,7 +34,7 @@ The following qualitative summary reflects **partial, non-systematic probe testi
 | **GPT** | Able to complete all problems |
 | **Gemini** | Able to complete some problems |
 | **Claude** | Not tested |
-| **Chinese domestic models** | None observed to complete the problems so far |
+| **Chinese domestic models** | **DeepSeek v4.1 Flash 1214 (max)** (2026-12-14) completed part of the Basic tier (Problem 1 Basic passed; Problem 3 Basic reached a verified 36-step solution, 1 step above the 35-step optimum; Problem 2 and all Advanced proofs incomplete) |
 
 ## Problems (Simplified Chinese Originals)
 
@@ -54,6 +54,7 @@ Each problem specifies both **Basic** (基础) and **Advanced** (进阶) require
 
 - **Grading Rubric (Chinese)**: [answers/grading.md](answers/grading.md)
 - [**Revised solutions by GPT 6.3 Astra (high) and verification code (Chinese)**](answers/gpt-6.3-astra-high/解答.md). GPT 6.3 Astra (high) independently completed the original solutions to all three problems in ChatGPT Codex within 30 minutes. A subsequent review corrected an error bound in Problem 1 and the order of translations in Problem 2.
+- [**Partial solutions and verification record for DeepSeek v4.1 Flash 1214 (max) (Chinese)**](answers/deepseek-v4.1-flash-1214-max/README.md) (2026-12-14; original write-up in [解答.md](answers/deepseek-v4.1-flash-1214-max/解答.md)). Independently passed Problem 1 Basic (both exact placements and SVGs) and produced a verified 36-step walk for Problem 3 (1 step above the 35-step optimum, plus a verified SAT lower bound of $\ge 27$; note that the spaced string in `解答.md` drops the 3rd `E`, while the companion script and compact string pass official verification). Problem 2 and all Advanced requirements remain incomplete.
 - v1.1.0 · [**Problem 1 Lean 4 Formalization by GPT 6.3 Astra (persistent)**](lean/problem1/README.md): Located under [lean/problem1/](lean/problem1/) ([Problem1.lean](lean/problem1/Problem1.lean) and 17 modules in `Seven/`). Built and verified from scratch on `Lean v4.36.0` + `Mathlib v4.36.0`, proving both `problem1_basic` (standard axioms only) and `problem1_advanced` (complete uniqueness classification, with 3 `native_decide` certificates and no `sorry` or custom axioms).
 - [Problem 1 kernel verification experiments](lean/kernel-pilot/README.md) (2026-12-14). On main, both local certificates now use kernel checks. The advanced proof still uses `native_decide` for the global search.
 - **Complete Reference Solutions PDF**: [output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf) (also embeds the full appendix archive)

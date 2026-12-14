@@ -1,0 +1,2 @@
+H=26 vars=147195 clauses=-1 result=UNSAT time=554.71s
+UNSAT for H=26 in 554.71s

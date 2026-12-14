@@ -19,7 +19,7 @@
 - **原创探针测试**：本项目全部题目均为原创，定位为面向大语言模型深度推理、构造与证明能力的**探针测试（Diagnostic Probe）**，而非封闭式打榜题库。
 - **高开放度开源**：为促进 LLM 数学与算法测评方法的发展，本项目完整公开**全部题目、评阅标准、完整参考答案与证明、PDF 与 XeLaTeX 源码，以及机器可复算的验证代码与证书**。
 - **语言策略**：本项目以**简体中文**为第一语言，仅对项目名称与 README 提供英文版本（[README_EN.md](README_EN.md)）作为第二语言；**题目正文与参考答案保持中文原文，不提供英文翻译**。
-- **持续演进**：当前版本（`v1.1.0`）收录 3 道原创题（新增 GPT 6.3 Astra (high) 三题解答修订版及第 1 题 Lean 4 形式化证明），后续可能视情况继续扩充新题，并通过 GitHub Release 同步归档至 Zenodo。
+- **持续演进**：当前版本（`v1.1.1`）收录 3 道原创题（含 GPT 6.3 Astra (high) 三题解答修订版、第 1 题 Lean 4 形式化证明及局部证书内核验证进展，以及 DeepSeek v4.1 Flash 1214 (max) 探针测评归档），后续可能视情况继续扩充新题，并通过 GitHub Release 同步归档至 Zenodo。
 
 ## 关于数据污染的说明
 
@@ -37,7 +37,7 @@
 | **GPT** | 可以完成全部题目 |
 | **Gemini** | 可以完成部分题目 |
 | **Claude** | 暂未测试 |
-| **国产模型** | 目前未见可以完成的案例 |
+| **国产模型** | **DeepSeek v4.1 Flash 1214 (max)**（2026-12-14）可完成部分基础题（第 1 题基础通过，第 3 题基础给出 36 步合法解、距最优 35 步差 1 步；第 2 题及全部进阶证明未完成） |
 
 ## 题面
 
@@ -57,6 +57,7 @@
 
 - **评阅标准**：[answers/grading.md](answers/grading.md)
 - [**GPT 6.3 Astra（high）三题解答（修订版）及复算程序**](answers/gpt-6.3-astra-high/解答.md)。模型在 ChatGPT Codex 上独立完成三题原解答，总用时不超过 30 分钟。复核后修正了第一题的误差界和第二题的平移顺序。
+- [**DeepSeek v4.1 Flash 1214 (max) 探针测评归档与复核说明**](answers/deepseek-v4.1-flash-1214-max/README.md)（2026-12-14，原解答见 [解答.md](answers/deepseek-v4.1-flash-1214-max/解答.md)）。模型完成第 1 题基础要求（两种精确合法摆法及 SVG）与第 3 题 36 步合法构造（距最优 35 步差 1 步，另经 SAT 证得下界 $\ge 27$ 步；主文档展示串漏抄 1 个 `E`，配套回放脚本与紧凑串已通过官方复核）；第 2 题及三题进阶要求均未完成。
 - v1.1.0 · [**第 1 题 Lean 4 形式化证明（由 GPT 6.3 Astra (persistent) 完成）**](lean/problem1/README.md)：位于 [lean/problem1/](lean/problem1/)（主文件 [Problem1.lean](lean/problem1/Problem1.lean) 及 `Seven/` 下 17 个模块），基于 `Lean v4.36.0` + `Mathlib v4.36.0` 完整证明基础定理 `problem1_basic`（仅依赖标准公理）与进阶唯一性定理 `problem1_advanced`（含 3 处 `native_decide` 计算证书，无 `sorry` 与自定义公理），已从零全量编译复核通过。
 - [第 1 题纯内核验证阶段记录](lean/kernel-pilot/README.md)（2026-12-14）。主分支已将两处局部证书改为内核检查，进阶证明仍有一处全局 `native_decide`。
 - **完整参考答案册 PDF**：[output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf)（已内嵌完整复算附录 ZIP）
@@ -77,7 +78,8 @@
 ├── problems/                                     # 逐题 Markdown 与合并脚本
 ├── answers/
 │   ├── grading.md                                # 评阅标准
-│   ├── gpt-6.3-astra-high/                       # 模型解答修订版、图示、动画与复算程序
+│   ├── gpt-6.3-astra-high/                       # GPT 6.3 Astra (high) 解答修订版、图示、动画与复算程序
+│   ├── deepseek-v4.1-flash-1214-max/             # DeepSeek v4.1 Flash 1214 (max) 部分成果归档与复核说明
 │   ├── appendix/                                 # 解压后的复算程序、证书与回放
 │   └── XCreeperPa-LLM-math-appendix.zip          # 打包版复算附录
 ├── lean/
