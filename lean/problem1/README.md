@@ -1,6 +1,8 @@
 # 第 1 题 Lean 4 形式化证明（七图形不重叠放置问题）
 
-本目录收录第 1 题（《七图形不重叠放置问题》）基础与进阶要求的完整 **Lean 4** 形式化证明，由 **GPT 6.3 Astra (persistent)** 完成，并在 `Lean v4.36.0` + `Mathlib v4.36.0` 环境下从零全量编译复核通过（零 `sorry`、零自定义 `axiom`、零警告）。
+v1.1.0 发布时，本目录收录第 1 题（《七图形不重叠放置问题》）基础与进阶要求的完整 **Lean 4** 形式化证明，由 **GPT 6.3 Astra (persistent)** 完成，并在 `Lean v4.36.0` + `Mathlib v4.36.0` 环境下从零全量编译复核通过（零 `sorry`、零自定义 `axiom`、零警告）。
+
+主分支已将 `stress_one` 和 `stress_two` 改为 `decide +kernel`。2026-12-14 重编下游依赖链后，进阶定理仅剩全局搜索的一处原生计算依赖。详见[实验记录、证明边界和复现包](../kernel-pilot/README.md)。
 
 ## 证明结论
 
@@ -21,18 +23,16 @@
 'problem1_advanced' depends on axioms: [propext,
  Classical.choice,
  Quot.sound,
- Seven.certificate._native.native_decide.ax_1_1,
- Seven.stress_one._native.native_decide.ax_1_1,
- Seven.stress_two._native.native_decide.ax_1_1]
+ Seven.certificate._native.native_decide.ax_1_1]
 ```
 
 说明：
 - `problem1_basic` 仅依赖 Lean 标准公理，未使用 `native_decide`。
-- `problem1_advanced` 使用了 **3 处 `native_decide`** 验证有限计算证书：
+- `problem1_advanced` 涉及两类有限计算证书，其中仅全局搜索仍使用 `native_decide`：
   1. `Seven.certificate`（[Seven/Certificate.lean](Seven/Certificate.lean)）：执行 `Seven.Engine` 中的 10 轮全局分支定界与区间搜索（完全从初始参数自算，不读外部数据文件）。
-  2. `Seven.stress_one` / `Seven.stress_two`（[Seven/Data.lean](Seven/Data.lean)）：验证两组解附近局部刚性的线性规划对偶权重证书。
+  2. `Seven.stress_one` / `Seven.stress_two`（[Seven/Data.lean](Seven/Data.lean)）：使用 `decide +kernel` 验证两组解附近局部刚性的线性规划对偶权重证书。
 
-## 模块结构（共 18 个 `.lean` 文件）
+## 主证明模块结构（共 18 个 `.lean` 文件）
 
 - **题目定义与基础定理**：`Seven/Basic.lean`
 - **全局区间搜索与覆盖性证明**：`Seven/Engine.lean`、`Seven/Search.lean`、`Seven/Certificate.lean`、`Seven/Vector.lean`、`Seven/Arc.lean`、`Seven/Fan.lean`、`Seven/Grid.lean`、`Seven/Global.lean`

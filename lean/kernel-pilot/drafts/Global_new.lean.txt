@@ -1,0 +1,331 @@
+-- 未完成的实验草稿。尚未编译通过，不属于发布证明。
+import Seven.Grid
+import Seven.Fan
+import Seven.KernelProof
+import Seven.Cert.L0_Proof
+import Seven.Cert.L1_Ref
+import Seven.Cert.L1_Proof
+import Seven.Cert.L2_Ref
+import Seven.Cert.L2_Proof
+import Seven.Cert.L3_Ref
+import Seven.Cert.L3_Proof
+import Seven.Cert.L4_Ref
+import Seven.Cert.L4_Proof
+import Seven.Cert.L5_Ref
+import Seven.Cert.L5_Proof
+import Seven.Cert.L6_Ref
+import Seven.Cert.L6_Proof
+import Seven.Cert.L7_Ref
+import Seven.Cert.L7_Proof
+import Seven.Cert.L8_Ref
+import Seven.Cert.L8_Proof
+import Seven.Cert.L9_Ref
+import Seven.Cert.L9_Proof
+import Seven.Cert.L10_Ref
+import Seven.Cert.L10_Proof
+import Seven.Cert.L11_Ref
+import Seven.Cert.L11_Proof
+import Seven.Cert.L12_Ref
+import Seven.Cert.L12_Proof
+import Seven.Cert.L13_Ref
+import Seven.Cert.L13_Proof
+import Seven.Cert.L14_Ref
+import Seven.Cert.L14_Proof
+import Seven.Cert.L15_Ref
+import Seven.Cert.L15_Proof
+
+/-! 全局定理（100% 纯内核验证版，零 `native_decide`）。 -/
+noncomputable section
+namespace Seven
+open ShapeId
+
+abbrev Config := ShapeId → Pose
+
+def kind : ShapeId → K
+  | A => .a
+  | B => .b
+  | C => .c
+  | D => .d
+  | E => .e
+  | F | G => .t
+
+structure Good (P : Config) : Prop where
+  normal : ∀ i, Normal (kind i) (P i)
+  inside : ∀ i, Inside (kind i) (P i)
+  apart : ∀ i j, i ≠ j → Apart (kind i) (kind j) (P i) (P j)
+
+theorem swap_swap (i : ShapeId) : swapFG (swapFG i) = i := by cases i <;> rfl
+theorem kind_swap (i : ShapeId) : kind (swapFG i) = kind i := by cases i <;> rfl
+
+theorem Good.swap {P : Config} (h : Good P) : Good (P ∘ swapFG) where
+  normal i := by rw [← kind_swap i]; exact h.normal _
+  inside i := by rw [← kind_swap i]; exact h.inside _
+  apart i j hij := by
+    rw [← kind_swap i, ← kind_swap j]
+    apply h.apart
+    intro he
+    exact hij (by simpa only [swap_swap] using congrArg swapFG he)
+
+def target (two : Bool) : ShapeId → Target
+  | A => goalA two
+  | B => goalB
+  | C => goalC two
+  | D => goalD
+  | E => goalE
+  | F => goalF
+  | G => goalG two
+
+def Near (P : Config) (two : Bool) := ∀ i,
+  Close (P i) (target two i)
+    (match i with | B => 3/100 | E => 5/1000 | _ => 3/1000)
+    (match i with | B => 625 | _ => 1000000)
+
+private def idxToShape : Nat → ShapeId
+  | 0 => A
+  | 1 => E
+  | 2 => D
+  | 3 => C
+  | 4 => F
+  | 5 => G
+  | _ => B
+
+private def cfgToVec (P : Config) (v : Nat) : Pose := P (idxToShape v)
+
+private theorem kind_idxToShape (v : Nat) (hv : v < 7) :
+    kind (idxToShape v) = kOf (varShape v) := by
+  have : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+  rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;> rfl
+
+private theorem idxToShape_inj {u v : Nat} (hu : u < 7) (hv : v < 7) (hne : u ≠ v) :
+    idxToShape u ≠ idxToShape v := by
+  have h1 : u = 0 ∨ u = 1 ∨ u = 2 ∨ u = 3 ∨ u = 4 ∨ u = 5 ∨ u = 6 := by omega
+  have h2 : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+  rcases h1 with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;>
+  rcases h2 with rfl | rfl | rfl | rfl | rfl | rfl | rfl <;>
+  first | exact absurd rfl hne | decide
+
+private theorem good_apart_vec {P : Config} (h : Good P) :
+    ∀ u < 7, ∀ v < 7, u ≠ v → Apart (kOf (varShape u)) (kOf (varShape v)) (cfgToVec P u) (cfgToVec P v) := by
+  intro u hu v hv huv
+  rw [← kind_idxToShape u hu, ← kind_idxToShape v hv]
+  exact h.apart (idxToShape u) (idxToShape v) (idxToShape_inj hu hv huv)
+
+private theorem mk_idxVec {α : Type} (a e d c f g b : α) :
+    ∃ x : Nat → α, x 0 = a ∧ x 1 = e ∧ x 2 = d ∧ x 3 = c ∧ x 4 = f ∧ x 5 = g ∧ x 6 = b :=
+  ⟨fun | 0 => a | 1 => e | 2 => d | 3 => c | 4 => f | 5 => g | _ => b,
+   rfl, rfl, rfl, rfl, rfl, rfl, rfl⟩
+
+private theorem refine_step {P : Config} (h : Good P)
+    {refAngle : Bool} {prevStepY nextStepY : Nat}
+    {prevColsA prevColsE prevColsD prevColsC prevColsT prevColsB : List Col}
+    {nextColsA nextColsE nextColsD nextColsC nextColsT nextColsB : List Col}
+    {prevKeepA prevKeepE prevKeepD prevKeepC prevKeepT prevKeepB : Nat}
+    {nextAllA nextAllE nextAllD nextAllC nextAllT nextAllB : Nat}
+    {ctA ctE ctD ctC ctT ctB : T16 Col}
+    {rcA rcE rcD rcC rcT rcB : List CellRefineCert}
+    {prevCV nextCV : Nat → List Col}
+    (hpv : prevCV 0 = prevColsA ∧ prevCV 1 = prevColsE ∧ prevCV 2 = prevColsD ∧
+           prevCV 3 = prevColsC ∧ prevCV 4 = prevColsT ∧ prevCV 5 = prevColsB)
+    (hnv : nextCV 0 = nextColsA ∧ nextCV 1 = nextColsE ∧ nextCV 2 = nextColsD ∧
+           nextCV 3 = nextColsC ∧ nextCV 4 = nextColsT ∧ nextCV 5 = nextColsB)
+    (hctA : checkColTree ctA nextColsA 0 = true)
+    (hctE : checkColTree ctE nextColsE 0 = true)
+    (hctD : checkColTree ctD nextColsD 0 = true)
+    (hctC : checkColTree ctC nextColsC 0 = true)
+    (hctT : checkColTree ctT nextColsT 0 = true)
+    (hctB : checkColTree ctB nextColsB 0 = true)
+    (hrA : checkRefineCover .a refAngle prevStepY nextStepY prevKeepA prevColsA nextColsA.length ctA rcA = true)
+    (hrE : checkRefineCover .e refAngle prevStepY nextStepY prevKeepE prevColsE nextColsE.length ctE rcE = true)
+    (hrD : checkRefineCover .d refAngle prevStepY nextStepY prevKeepD prevColsD nextColsD.length ctD rcD = true)
+    (hrC : checkRefineCover .c refAngle prevStepY nextStepY prevKeepC prevColsC nextColsC.length ctC rcC = true)
+    (hrT : checkRefineCover .t refAngle prevStepY nextStepY prevKeepT prevColsT nextColsT.length ctT rcT = true)
+    (hrB : checkRefineCover .b refAngle prevStepY nextStepY prevKeepB prevColsB nextColsB.length ctB rcB = true)
+    (haA : Nat.beq (allBitsCols nextColsA 0) nextAllA = true)
+    (haE : Nat.beq (allBitsCols nextColsE 0) nextAllE = true)
+    (haD : Nat.beq (allBitsCols nextColsD 0) nextAllD = true)
+    (haC : Nat.beq (allBitsCols nextColsC 0) nextAllC = true)
+    (haT : Nat.beq (allBitsCols nextColsT 0) nextAllT = true)
+    (haB : Nat.beq (allBitsCols nextColsB 0) nextAllB = true)
+    {x : Nat → Nat}
+    (hvc : ValidConfig7 prevStepY prevCV false ⟨prevKeepA, prevKeepE, prevKeepD, prevKeepC, prevKeepT, prevKeepT, prevKeepB⟩ (cfgToVec P) x) :
+    ∃ y, ValidConfig7 nextStepY nextCV false ⟨nextAllA, nextAllE, nextAllD, nextAllC, nextAllT, nextAllT, nextAllB⟩ (cfgToVec P) y := by
+  obtain ⟨hp0, hp1, hp2, hp3, hp4, hp5⟩ := hpv
+  obtain ⟨hn0, hn1, hn2, hn3, hn4, hn5⟩ := hnv
+  have eqA : allBitsCols nextColsA 0 = nextAllA := Nat.eq_of_beq_eq_true haA
+  have eqE : allBitsCols nextColsE 0 = nextAllE := Nat.eq_of_beq_eq_true haE
+  have eqD : allBitsCols nextColsD 0 = nextAllD := Nat.eq_of_beq_eq_true haD
+  have eqC : allBitsCols nextColsC 0 = nextAllC := Nat.eq_of_beq_eq_true haC
+  have eqT : allBitsCols nextColsT 0 = nextAllT := Nat.eq_of_beq_eq_true haT
+  have eqB : allBitsCols nextColsB 0 = nextAllB := Nat.eq_of_beq_eq_true haB
+  obtain ⟨y0, hy0p, hy0b⟩ := checkRefineCover_sound hctA hrA (h.normal A) (h.inside A) (hp0 ▸ hvc.placed 0 (by decide)) (hvc.inState 0 (by decide))
+  obtain ⟨y1, hy1p, hy1b⟩ := checkRefineCover_sound hctE hrE (h.normal E) (h.inside E) (hp1 ▸ hvc.placed 1 (by decide)) (hvc.inState 1 (by decide))
+  obtain ⟨y2, hy2p, hy2b⟩ := checkRefineCover_sound hctD hrD (h.normal D) (h.inside D) (hp2 ▸ hvc.placed 2 (by decide)) (hvc.inState 2 (by decide))
+  obtain ⟨y3, hy3p, hy3b⟩ := checkRefineCover_sound hctC hrC (h.normal C) (h.inside C) (hp3 ▸ hvc.placed 3 (by decide)) (hvc.inState 3 (by decide))
+  obtain ⟨y4, hy4p, hy4b⟩ := checkRefineCover_sound hctT hrT (h.normal F) (h.inside F) (hp4 ▸ hvc.placed 4 (by decide)) (hvc.inState 4 (by decide))
+  obtain ⟨y5, hy5p, hy5b⟩ := checkRefineCover_sound hctT hrT (h.normal G) (h.inside G) (hp4 ▸ hvc.placed 5 (by decide)) (hvc.inState 5 (by decide))
+  obtain ⟨y6, hy6p, hy6b⟩ := checkRefineCover_sound hctB hrB (h.normal B) (h.inside B) (hp5 ▸ hvc.placed 6 (by decide)) (hvc.inState 6 (by decide))
+  obtain ⟨y, e0, e1, e2, e3, e4, e5, e6⟩ := mk_idxVec y0 y1 y2 y3 y4 y5 y6
+  refine ⟨y, hvc.apart, ?_, ?_, fun hc => by cases hc⟩
+  · intro v hv
+    have : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+    rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+    · simpa [varShape, hn0, e0] using hy0p
+    · simpa [varShape, hn1, e1] using hy1p
+    · simpa [varShape, hn2, e2] using hy2p
+    · simpa [varShape, hn3, e3] using hy3p
+    · simpa [varShape, hn4, e4] using hy4p
+    · simpa [varShape, hn4, e5] using hy5p
+    · simpa [varShape, hn5, e6] using hy6p
+  · intro v hv
+    have : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+    rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+    · simpa [State7.get, e0, ← eqA] using hy0b
+    · simpa [State7.get, e1, ← eqE] using hy1b
+    · simpa [State7.get, e2, ← eqD] using hy2b
+    · simpa [State7.get, e3, ← eqC] using hy3b
+    · simpa [State7.get, e4, ← eqT] using hy4b
+    · simpa [State7.get, e5, ← eqT] using hy5b
+    · simpa [State7.get, e6, ← eqB] using hy6b
+
+private theorem near_of_witnesses {P : Config} {two : Bool}
+    (w : (∃ xA, Cell (P A) xA ∧ tight (goalA two) xA = true) ∧
+         (∃ xE, Cell (P E) xE ∧ near goalE 500000 1000000 xE = true) ∧
+         (∃ xD, Cell (P D) xD ∧ tight goalD xD = true) ∧
+         (∃ xC, Cell (P C) xC ∧ tight (goalC two) xC = true) ∧
+         (∃ xF, Cell (P F) xF ∧ tight goalF xF = true) ∧
+         (∃ xG, Cell (P G) xG ∧ tight (goalG two) xG = true) ∧
+         (∃ xB, Cell (P B) xB ∧ near goalB 3000000 625 xB = true)) :
+    Near P two := by
+  obtain ⟨⟨xA, pA, hA⟩, ⟨xE, pE, hE⟩, ⟨xD, pD, hD⟩, ⟨xC, pC, hC⟩, ⟨xF, pF, hF⟩, ⟨xG, pG, hG⟩, ⟨xB, pB, hB⟩⟩ := w
+  intro i
+  cases i
+  · convert near_sound pA (by decide) hA using 1 <;> norm_num [target]
+  · convert near_sound pB (by decide) hB using 1 <;> norm_num [target]
+  · convert near_sound pC (by decide) hC using 1 <;> norm_num [target]
+  · convert near_sound pD (by decide) hD using 1 <;> norm_num [target]
+  · convert near_sound pE (by decide) hE using 1 <;> norm_num [target]
+  · convert near_sound pF (by decide) hF using 1 <;> norm_num [target]
+  · convert near_sound pG (by decide) hG using 1 <;> norm_num [target]
+
+theorem global_cover {P : Config} (h : Good P) :
+    (∃ two, Near P two) ∨ (∃ two, Near (P ∘ swapFG) two) := by
+  open Seven.Cert in
+  have h0 : ∃ x, ValidConfig7 L0.stepY L0.colsVec false
+      ⟨L0.allA, L0.allE, L0.allD, L0.allC, L0.allT, L0.allT, L0.allB⟩ (cfgToVec P) x := by
+    have eqA : allBitsCols L0.colsA 0 = L0.allA := Nat.eq_of_beq_eq_true L0.allEqA
+    have eqE : allBitsCols L0.colsE 0 = L0.allE := Nat.eq_of_beq_eq_true L0.allEqE
+    have eqD : allBitsCols L0.colsD 0 = L0.allD := Nat.eq_of_beq_eq_true L0.allEqD
+    have eqC : allBitsCols L0.colsC 0 = L0.allC := Nat.eq_of_beq_eq_true L0.allEqC
+    have eqT : allBitsCols L0.colsT 0 = L0.allT := Nat.eq_of_beq_eq_true L0.allEqT
+    have eqB : allBitsCols L0.colsB 0 = L0.allB := Nat.eq_of_beq_eq_true L0.allEqB
+    obtain ⟨x0, hx0p, hx0b⟩ := checkInitCover_sound (by decide) L0.initA (h.normal A) (h.inside A)
+    obtain ⟨x1, hx1p, hx1b⟩ := checkInitCover_sound (by decide) L0.initE (h.normal E) (h.inside E)
+    obtain ⟨x2, hx2p, hx2b⟩ := checkInitCover_sound (by decide) L0.initD (h.normal D) (h.inside D)
+    obtain ⟨x3, hx3p, hx3b⟩ := checkInitCover_sound (by decide) L0.initC (h.normal C) (h.inside C)
+    obtain ⟨x4, hx4p, hx4b⟩ := checkInitCover_sound (by decide) L0.initT (h.normal F) (h.inside F)
+    obtain ⟨x5, hx5p, hx5b⟩ := checkInitCover_sound (by decide) L0.initT (h.normal G) (h.inside G)
+    obtain ⟨x6, hx6p, hx6b⟩ := checkInitCover_sound (by decide) L0.initB (h.normal B) (h.inside B)
+    obtain ⟨x, e0, e1, e2, e3, e4, e5, e6⟩ := mk_idxVec x0 x1 x2 x3 x4 x5 x6
+    refine ⟨x, good_apart_vec h, ?_, ?_, fun hc => by cases hc⟩
+    · intro v hv
+      have : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+      rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+      · simpa [varShape, L0.colsVec, L0.colsA, e0] using hx0p
+      · simpa [varShape, L0.colsVec, L0.colsE, e1] using hx1p
+      · simpa [varShape, L0.colsVec, L0.colsD, e2] using hx2p
+      · simpa [varShape, L0.colsVec, L0.colsC, e3] using hx3p
+      · simpa [varShape, L0.colsVec, L0.colsT, e4] using hx4p
+      · simpa [varShape, L0.colsVec, L0.colsT, e5] using hx5p
+      · simpa [varShape, L0.colsVec, L0.colsB, e6] using hx6p
+    · intro v hv
+      have : v = 0 ∨ v = 1 ∨ v = 2 ∨ v = 3 ∨ v = 4 ∨ v = 5 ∨ v = 6 := by omega
+      rcases this with rfl | rfl | rfl | rfl | rfl | rfl | rfl
+      · simpa [State7.get, e0, ← eqA] using hx0b
+      · simpa [State7.get, e1, ← eqE] using hx1b
+      · simpa [State7.get, e2, ← eqD] using hx2b
+      · simpa [State7.get, e3, ← eqC] using hx3b
+      · simpa [State7.get, e4, ← eqT] using hx4b
+      · simpa [State7.get, e5, ← eqT] using hx5b
+      · simpa [State7.get, e6, ← eqB] using hx6b
+  obtain ⟨x0, hv0⟩ := h0
+  have hk0 := L0.level_keep hv0
+  obtain ⟨x1, hv1⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L1.colTreeOkA L1.colTreeOkE L1.colTreeOkD L1.colTreeOkC L1.colTreeOkT L1.colTreeOkB
+    L1.refineA L1.refineE L1.refineD L1.refineC L1.refineT L1.refineB
+    L1.allEqA L1.allEqE L1.allEqD L1.allEqC L1.allEqT L1.allEqB hk0
+  have hk1 := L1.level_keep hv1
+  obtain ⟨x2, hv2⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L2.colTreeOkA L2.colTreeOkE L2.colTreeOkD L2.colTreeOkC L2.colTreeOkT L2.colTreeOkB
+    L2.refineA L2.refineE L2.refineD L2.refineC L2.refineT L2.refineB
+    L2.allEqA L2.allEqE L2.allEqD L2.allEqC L2.allEqT L2.allEqB hk1
+  have hk2 := L2.level_keep hv2
+  obtain ⟨x3, hv3⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L3.colTreeOkA L3.colTreeOkE L3.colTreeOkD L3.colTreeOkC L3.colTreeOkT L3.colTreeOkB
+    L3.refineA L3.refineE L3.refineD L3.refineC L3.refineT L3.refineB
+    L3.allEqA L3.allEqE L3.allEqD L3.allEqC L3.allEqT L3.allEqB hk2
+  have hk3 := L3.level_keep hv3
+  obtain ⟨x4, hv4⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L4.colTreeOkA L4.colTreeOkE L4.colTreeOkD L4.colTreeOkC L4.colTreeOkT L4.colTreeOkB
+    L4.refineA L4.refineE L4.refineD L4.refineC L4.refineT L4.refineB
+    L4.allEqA L4.allEqE L4.allEqD L4.allEqC L4.allEqT L4.allEqB hk3
+  have hk4 := L4.level_keep hv4
+  obtain ⟨x5, hv5⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L5.colTreeOkA L5.colTreeOkE L5.colTreeOkD L5.colTreeOkC L5.colTreeOkT L5.colTreeOkB
+    L5.refineA L5.refineE L5.refineD L5.refineC L5.refineT L5.refineB
+    L5.allEqA L5.allEqE L5.allEqD L5.allEqC L5.allEqT L5.allEqB hk4
+  have hk5 := L5.level_keep hv5
+  obtain ⟨x6, hv6⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L6.colTreeOkA L6.colTreeOkE L6.colTreeOkD L6.colTreeOkC L6.colTreeOkT L6.colTreeOkB
+    L6.refineA L6.refineE L6.refineD L6.refineC L6.refineT L6.refineB
+    L6.allEqA L6.allEqE L6.allEqD L6.allEqC L6.allEqT L6.allEqB hk5
+  have hk6 := L6.level_keep hv6
+  obtain ⟨x7, hv7⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L7.colTreeOkA L7.colTreeOkE L7.colTreeOkD L7.colTreeOkC L7.colTreeOkT L7.colTreeOkB
+    L7.refineA L7.refineE L7.refineD L7.refineC L7.refineT L7.refineB
+    L7.allEqA L7.allEqE L7.allEqD L7.allEqC L7.allEqT L7.allEqB hk6
+  have hk7 := L7.level_keep hv7
+  obtain ⟨x8, hv8⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L8.colTreeOkA L8.colTreeOkE L8.colTreeOkD L8.colTreeOkC L8.colTreeOkT L8.colTreeOkB
+    L8.refineA L8.refineE L8.refineD L8.refineC L8.refineT L8.refineB
+    L8.allEqA L8.allEqE L8.allEqD L8.allEqC L8.allEqT L8.allEqB hk7
+  have hk8 := L8.level_keep hv8
+  obtain ⟨x9, hv9⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L9.colTreeOkA L9.colTreeOkE L9.colTreeOkD L9.colTreeOkC L9.colTreeOkT L9.colTreeOkB
+    L9.refineA L9.refineE L9.refineD L9.refineC L9.refineT L9.refineB
+    L9.allEqA L9.allEqE L9.allEqD L9.allEqC L9.allEqT L9.allEqB hk8
+  have hk9 := L9.level_keep hv9
+  obtain ⟨x10, hv10⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L10.colTreeOkA L10.colTreeOkE L10.colTreeOkD L10.colTreeOkC L10.colTreeOkT L10.colTreeOkB
+    L10.refineA L10.refineE L10.refineD L10.refineC L10.refineT L10.refineB
+    L10.allEqA L10.allEqE L10.allEqD L10.allEqC L10.allEqT L10.allEqB hk9
+  have hk10 := L10.level_keep hv10
+  obtain ⟨x11, hv11⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L11.colTreeOkA L11.colTreeOkE L11.colTreeOkD L11.colTreeOkC L11.colTreeOkT L11.colTreeOkB
+    L11.refineA L11.refineE L11.refineD L11.refineC L11.refineT L11.refineB
+    L11.allEqA L11.allEqE L11.allEqD L11.allEqC L11.allEqT L11.allEqB hk10
+  have hk11 := L11.level_keep hv11
+  obtain ⟨x12, hv12⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L12.colTreeOkA L12.colTreeOkE L12.colTreeOkD L12.colTreeOkC L12.colTreeOkT L12.colTreeOkB
+    L12.refineA L12.refineE L12.refineD L12.refineC L12.refineT L12.refineB
+    L12.allEqA L12.allEqE L12.allEqD L12.allEqC L12.allEqT L12.allEqB hk11
+  have hk12 := L12.level_keep hv12
+  obtain ⟨x13, hv13⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L13.colTreeOkA L13.colTreeOkE L13.colTreeOkD L13.colTreeOkC L13.colTreeOkT L13.colTreeOkB
+    L13.refineA L13.refineE L13.refineD L13.refineC L13.refineT L13.refineB
+    L13.allEqA L13.allEqE L13.allEqD L13.allEqC L13.allEqT L13.allEqB hk12
+  have hk13 := L13.level_keep hv13
+  obtain ⟨x14, hv14⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L14.colTreeOkA L14.colTreeOkE L14.colTreeOkD L14.colTreeOkC L14.colTreeOkT L14.colTreeOkB
+    L14.refineA L14.refineE L14.refineD L14.refineC L14.refineT L14.refineB
+    L14.allEqA L14.allEqE L14.allEqD L14.allEqC L14.allEqT L14.allEqB hk13
+  have hk14 := L14.level_keep hv14
+  obtain ⟨x15, hv15⟩ := refine_step h ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩ ⟨rfl,rfl,rfl,rfl,rfl,rfl⟩
+    L15.colTreeOkA L15.colTreeOkE L15.colTreeOkD L15.colTreeOkC L15.colTreeOkT L15.colTreeOkB
+    L15.refineA L15.refineE L15.refineD L15.refineC L15.refineT L15.refineB
+    L15.allEqA L15.allEqE L15.allEqD L15.allEqC L15.allEqT L15.allEqB hk14
+  rcases L15.level15_final hv15 with ⟨two, w⟩ | ⟨two, w⟩
+  · exact .inl ⟨two, near_of_witnesses w⟩
+  · exact .inr ⟨two, near_of_witnesses (P := P ∘ swapFG) w⟩
+
+end Seven
+end

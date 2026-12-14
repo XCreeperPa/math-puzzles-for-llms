@@ -1,0 +1,2 @@
+'Final0.geo' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Final0.kill' depends on axioms: [propext, Classical.choice, Quot.sound]

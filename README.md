@@ -57,7 +57,8 @@
 
 - **评阅标准**：[answers/grading.md](answers/grading.md)
 - [**GPT 6.3 Astra（high）三题解答（修订版）及复算程序**](answers/gpt-6.3-astra-high/解答.md)。模型在 ChatGPT Codex 上独立完成三题原解答，总用时不超过 30 分钟。复核后修正了第一题的误差界和第二题的平移顺序。
-- [**第 1 题 Lean 4 形式化证明（由 GPT 6.3 Astra (persistent) 完成）**](lean/problem1/README.md)：位于 [lean/problem1/](lean/problem1/)（主文件 [Problem1.lean](lean/problem1/Problem1.lean) 及 `Seven/` 下 17 个模块），基于 `Lean v4.36.0` + `Mathlib v4.36.0` 完整证明基础定理 `problem1_basic`（仅依赖标准公理）与进阶唯一性定理 `problem1_advanced`（含 3 处 `native_decide` 计算证书，无 `sorry` 与自定义公理），已从零全量编译复核通过。
+- v1.1.0 · [**第 1 题 Lean 4 形式化证明（由 GPT 6.3 Astra (persistent) 完成）**](lean/problem1/README.md)：位于 [lean/problem1/](lean/problem1/)（主文件 [Problem1.lean](lean/problem1/Problem1.lean) 及 `Seven/` 下 17 个模块），基于 `Lean v4.36.0` + `Mathlib v4.36.0` 完整证明基础定理 `problem1_basic`（仅依赖标准公理）与进阶唯一性定理 `problem1_advanced`（含 3 处 `native_decide` 计算证书，无 `sorry` 与自定义公理），已从零全量编译复核通过。
+- [第 1 题纯内核验证阶段记录](lean/kernel-pilot/README.md)（2026-12-14）。主分支已将两处局部证书改为内核检查，进阶证明仍有一处全局 `native_decide`。
 - **完整参考答案册 PDF**：[output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf)（已内嵌完整复算附录 ZIP）
 - **复算附录（在线浏览）**：[answers/appendix/](answers/appendix/)（说明见 [answers/appendix/README.md](answers/appendix/README.md)）
 - **复算附录（打包下载）**：[answers/XCreeperPa-LLM-math-appendix.zip](answers/XCreeperPa-LLM-math-appendix.zip)，内含：

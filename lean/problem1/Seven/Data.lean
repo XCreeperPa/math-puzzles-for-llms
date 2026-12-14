@@ -115,8 +115,8 @@ end Seven
 
 namespace Seven
 
-theorem stress_one : stress false testsOne weightsOne = true := by native_decide
-theorem stress_two : stress true testsTwo weightsTwo = true := by native_decide
+theorem stress_one : stress false testsOne weightsOne = true := by decide +kernel
+theorem stress_two : stress true testsTwo weightsTwo = true := by decide +kernel
 
 theorem stress_exists (b : Bool) : ∃ ts ws, stress b ts ws = true := by
   cases b
