@@ -1,5 +1,9 @@
 # 第 1 题进阶的纯内核验证实验
 
+> 本文保留实验当时的结论。后续已完成[全量纯内核验证](../problem1/kernel/README.md)，[实测用时](../problem1/kernel/performance.md)约 4 小时 48 分钟。
+
+后续的[六小时方案与短测试](six-hour/README.md)增加了组合反驳、父节点连接和六路并发实测，内附可独立复跑的小样本。
+
 2026-12-14 阶段存档 · Lean 4.36.0 / Mathlib 4.36.0 · Windows，16 个物理核心、32 个逻辑处理器、约 16 GB 内存。
 
 **进阶定理的全局搜索仍使用一次 `native_decide`。** [局部刚性证书](../problem1/Seven/Data.lean)的两处检查已切换为 `decide +kernel`。本目录记录替换最后一处计算的实验，尚未接入 [Global.lean](../problem1/Seven/Global.lean)。

@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this probe collection, please cite it as below."
 title: "面向 LLM 的数学小题 (Math Puzzles for LLMs)"
-version: "1.1.1"
+version: "1.2.0"
 date-released: "2026-12-15"
 authors:
   - family-names: "XCreeperPa"
@@ -23,4 +23,5 @@ abstract: >-
   problem statements, full reference solutions, proofs, PDF/XeLaTeX sources,
   and independently reproducible verification code and certificates. Simplified
   Chinese is the primary language; English is provided for the project title
-  and README.
+  and README. GPT 6.3 Astra completed the Lean 4 proof of Problem 1.
+  Both the basic and advanced theorems passed full kernel verification.

@@ -1,0 +1,11 @@
+0 {'words': 9903872, 'roots': 151, 'node': 456612, 'step': 456461, 'cuts': 1010095, 'leaf': 4230413, 'range': 630292}
+1 {'words': 19039360, 'roots': 84, 'node': 407158, 'step': 407074, 'cuts': 943020, 'leaf': 9211917, 'range': 2444548}
+2 {'words': 54016, 'roots': 9, 'node': 3159, 'step': 3150, 'cuts': 7461, 'leaf': 24593, 'range': 1509}
+3 {'words': 30752, 'roots': 8, 'node': 2075, 'step': 2067, 'cuts': 4881, 'leaf': 12483, 'range': 1407}
+4 {'words': 31840, 'roots': 8, 'node': 2386, 'step': 2378, 'cuts': 5810, 'leaf': 12177, 'range': 1655}
+5 {'words': 26304, 'roots': 8, 'node': 2042, 'step': 2034, 'cuts': 4894, 'leaf': 9711, 'range': 1099}
+6 {'words': 49120, 'roots': 9, 'node': 3669, 'step': 3660, 'cuts': 8676, 'leaf': 19611, 'range': 1536}
+7 {'words': 79296, 'roots': 8, 'node': 4042, 'step': 4034, 'cuts': 9364, 'leaf': 37141, 'range': 2197}
+8 {'words': 83168, 'roots': 12, 'node': 5371, 'step': 5359, 'cuts': 12651, 'leaf': 35501, 'range': 2741}
+9 {'words': 101216, 'roots': 13, 'node': 7113, 'step': 7100, 'cuts': 16965, 'leaf': 42091, 'range': 3072}
+10 {'words': 566912, 'roots': 30, 'node': 28094, 'step': 28064, 'cuts': 64166, 'leaf': 274116, 'range': 5728}

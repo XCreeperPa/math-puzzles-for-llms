@@ -1,0 +1,22 @@
+RowInput 1.57s rc=0  WS=509 PM=1029
+CutTrial0 11.33s rc=0  WS=843 PM=1394
+CutTrial1 18.43s rc=0  WS=1113 PM=1688
+CutPair0X2 6.27s rc=0  WS=1057 PM=1618
+CutPair0X0 6.41s rc=0  WS=1014 PM=1577
+CutPair0X1 6.61s rc=0  WS=1049 PM=1615
+CutPair1X1 6.66s rc=0  WS=1101 PM=1699
+CutPair1X0 7.06s rc=0  WS=1199 PM=1790
+CutPair1X2 7.52s rc=0  WS=1228 PM=1821
+'CutTrial0X0.linked' depends on axioms: [propext]
+'CutTrial0X1.linked' depends on axioms: [propext]
+'CutTrial0X2.linked' depends on axioms: [propext]
+'CutTrial0X3.linked' depends on axioms: [propext]
+'CutTrial0X4.linked' depends on axioms: [propext]
+'CutTrial0X5.linked' depends on axioms: [propext]
+'CutTrial1X0.linked' depends on axioms: [propext]
+'CutTrial1X1.linked' depends on axioms: [propext]
+'CutTrial1X2.linked' depends on axioms: [propext]
+'CutTrial1X3.linked' depends on axioms: [propext]
+'CutTrial1X4.linked' depends on axioms: [propext]
+'CutTrial1X5.linked' depends on axioms: [propext]
+WALL 6 7.59 min free MiB 1324 7685

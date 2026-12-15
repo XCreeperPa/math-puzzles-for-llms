@@ -1,0 +1,43 @@
+bits 16122433 used 540122
+CutTrial0 13897881 bytes 1165 rows
+CutTrial0X0 T_3 (0, 4, 34) 2012 4209 {'step': 96, 'cuts': 210, 'single': 1318, 'range': 598}
+CutTrial0X1 T_3 (0, 19, 47) 1315 2684 {'single': 965, 'step': 27, 'cuts': 74, 'range': 323}
+CutTrial0X2 T_3 (0, 4, 86) 2050 4536 {'single': 1376, 'step': 369, 'cuts': 749, 'range': 305}
+CutTrial0X3 C_4 (0, 3, 51, 9) 1420 2611 {'step': 59, 'cuts': 118, 'single': 1361}
+CutTrial0X4 C_4 (0, 18, 39, 11) 1420 2611 {'step': 59, 'cuts': 118, 'single': 1361}
+CutTrial0X5 C_4 (0, 3, 4) 1841 4196 {'step': 302, 'cuts': 639, 'single': 1536, 'range': 3}
+bits 8888398 used 773085
+CutTrial1 24178954 bytes 973 rows
+CutTrial1X0 A_4 (0, 50, 94) 1370 2777 {'single': 948, 'step': 18, 'cuts': 52, 'range': 404}
+CutTrial1X1 A_4 (0, 88, 76) 1800 3643 {'single': 1193, 'step': 21, 'cuts': 60, 'range': 586}
+CutTrial1X2 A_4 (0, 117) 1607 3565 {'range': 152, 'single': 1098, 'step': 357, 'cuts': 840}
+CutTrial1X3 E_17 (0, 52, 45) 1490 2876 {'step': 21, 'cuts': 53, 'single': 892, 'range': 577}
+CutTrial1X4 E_17 (0, 90, 29) 1972 3873 {'step': 43, 'cuts': 104, 'range': 777, 'single': 1152}
+CutTrial1X5 E_17 (0, 39) 1759 3745 {'step': 140, 'cuts': 299, 'single': 1619}
+CutTrial0 12.65s rc=0  WS=843 PM=1394
+CutTrial1 20.7s rc=0  WS=1104 PM=1682
+CutPair0X2 7.72s rc=0  WS=1057 PM=1618
+'CutTrial0X4.linked' depends on axioms: [propext]
+'CutTrial0X5.linked' depends on axioms: [propext]
+
+CutPair0X1 8.08s rc=0  WS=1049 PM=1616
+'CutTrial0X2.linked' depends on axioms: [propext]
+'CutTrial0X3.linked' depends on axioms: [propext]
+
+CutPair0X0 8.13s rc=0  WS=1014 PM=1579
+'CutTrial0X0.linked' depends on axioms: [propext]
+'CutTrial0X1.linked' depends on axioms: [propext]
+
+CutPair1X1 8.28s rc=0  WS=1101 PM=1700
+'CutTrial1X2.linked' depends on axioms: [propext]
+'CutTrial1X3.linked' depends on axioms: [propext]
+
+CutPair1X0 8.64s rc=0  WS=1200 PM=1791
+'CutTrial1X0.linked' depends on axioms: [propext]
+'CutTrial1X1.linked' depends on axioms: [propext]
+
+CutPair1X2 9.23s rc=0  WS=1228 PM=1821
+'CutTrial1X4.linked' depends on axioms: [propext]
+'CutTrial1X5.linked' depends on axioms: [propext]
+
+WALL 6 9.28 min free MiB 1776 7915

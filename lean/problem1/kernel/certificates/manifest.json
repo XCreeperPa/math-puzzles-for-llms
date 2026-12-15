@@ -1,0 +1,47 @@
+{
+  "L0-G.tar.xz": {
+    "files": 1618,
+    "sha256": "b5eb2a04aebe27349d1c4b2336a0e076f6cbb3c2842578b21d41cd2cfcfca02d",
+    "size": 5509300
+  },
+  "L0-P.tar.xz": {
+    "files": 462,
+    "sha256": "83a861817c790eb0de28f2f18de118106b0d7bdf1d988d5277fcc94b6f03e027",
+    "size": 3375516
+  },
+  "L0-U.tar.xz": {
+    "files": 2183,
+    "sha256": "77f1da369ff424b76b192219c1b38f7f0384de63b770fb2e4167d1316293076b",
+    "size": 3509260
+  },
+  "L0-tables.tar.xz": {
+    "files": 2080,
+    "sha256": "b289f870e16bc171a320caf92a066173bc4d0a721f0598a7d3d0f950a4a3d307",
+    "size": 2832428
+  },
+  "L1-G.tar.xz": {
+    "files": 2775,
+    "sha256": "6f1d89490bdabb52267ade03ebb5763fb5ed50eeaa7fad90174b6a9397e1de08",
+    "size": 6553900
+  },
+  "L1-P.tar.xz": {
+    "files": 806,
+    "sha256": "dea6746ebe2367058a37de75ef21d1d70d5cfc0fb4a567e2632706fa1392121c",
+    "size": 6659544
+  },
+  "L1-U.tar.xz": {
+    "files": 4301,
+    "sha256": "c5335005d622c6f444dd687f673ba570d04b8d26563ccde87aa1d9629c9912e0",
+    "size": 4783012
+  },
+  "L1-tables.tar.xz": {
+    "files": 4335,
+    "sha256": "d7247c4bb68172dd89380c62ad74e85a198121ea44e01accb3654490fcd03977",
+    "size": 5058176
+  },
+  "L2-L10.tar.xz": {
+    "files": 1739,
+    "sha256": "3c19d3fe65c77495d03c747ae761e32fc1250cbaf31abaac2012d4b30da24f71",
+    "size": 1543184
+  }
+}
