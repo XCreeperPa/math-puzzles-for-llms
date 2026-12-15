@@ -4,66 +4,27 @@
 
 # Math Puzzles for LLMs
 
-Chinese Title: **面向 LLM 的数学小题**  
-Author: **XCreeperPa**
+Chinese title: *面向 LLM 的数学小题* · Author: **XCreeperPa**
 
-An original collection of mathematical and algorithmic challenges presented in the form of intuitive puzzles. Each problem starts from concrete objects or simple, operable rules that are easy to understand, while encouraging creative construction, programmatic computation, and rigorous proof. The collection probes whether large language models can produce verifiable solutions—and go further to find distinct constructions, reduce operational cost, or prove optimality and complete classifications.
+This collection presents original mathematical and algorithmic challenges as puzzles. Each starts with familiar objects or simple rules and invites creative constructions, computation, natural-language arguments and formal proofs in Lean 4. The puzzles test whether large language models (LLMs) and their agent products (Agents) can construct valid examples, improve them, prove optimality or classify all solutions, and formalize proofs and visualize constructions.
 
----
+## v2.0.0
 
-## Positioning & Open Release Policy
+Three original puzzles each have a basic and an advanced task. Each task has two assessment tracks with the same mathematical goal, giving 12 assessment items. Problems and solutions are in Simplified Chinese.
 
-- **Original Diagnostic Probe**: All problems in this collection are **original**. The project is designed as a **diagnostic probe** for evaluating deep mathematical reasoning, construction, and proof capabilities in LLMs—not as a closed leaderboard benchmark.
-- **High Openness**: To foster progress in LLM evaluation methodology, this repository openly releases **all problem statements, grading rubrics, complete reference solutions and proofs, compiled PDFs, XeLaTeX sources, and independently reproducible verification code and certificates**.
-- **Language Policy**: **Simplified Chinese is the primary language** of this project. English is provided as a secondary language only for the project title and README. **Problem statements and reference solutions remain in their original Simplified Chinese and are not translated**, so as to preserve exact mathematical wording and avoid translation ambiguity.
-- **Future Additions**: The current release (`v1.2.0`) includes 3 original problems, revised model solutions by GPT 6.3 Astra (high), a Lean 4 formalization of Problem 1 by GPT 6.3 Astra (persistent) with full kernel verification, and a verified partial-solution archive for DeepSeek v4.1 Flash 1214 (max). Additional problems and formalizations may be added in future versions and archived on Zenodo via GitHub Releases.
+1. The LLM or Agent first solves the task in natural language. The first problem also requires SVG drawings. The second requires concrete motion sequences and animations.
+2. After the solution is accepted, the same LLM or Agent receives **its own solution** and the official Lean 4 definitions and theorem statements. Advanced tasks may use completed basic results.
 
-## Note on Data Contamination
+Each item needs a verified reference solution before evaluation starts. Any correct approach is welcome. Only completed work counts. Partial attempts may be archived. Computation and visualization remain a possible future track.
 
-> **This evaluation set is strictly a probe and is not itself contamination-resistant; however, optimizing specifically for this problem set is futile because the underlying problem-design paradigm is contamination-resistant.**
+## Materials
 
-- **Not contamination-resistant as a static set**: Because all problem statements, full solutions, and verification programs are publicly released, this fixed collection cannot resist training-data contamination and should not be used as a closed scoring benchmark.
-- **Why overfitting this set does not work**: What resists contamination is not this handful of public problem instances, but the **design philosophy behind them**—pairing simple, accessible rules with tiered Basic (constructive) and Advanced (strict optimality / uniqueness proof) goals, backed by objective, machine-checkable verification. Following the same paradigm, fresh problems and variants can be generated continually at low cost, making targeted optimization on this static probe ineffective.
+- [Assessment matrix](V2.md) · [Review criteria](grading.md) · [Evaluation archive](evaluations/README.md)
+- [Problems](problems/) · [Combined Markdown](面向 LLM 的数学小题.md) · [Problem booklet](output/pdf/XCreeperPa-LLM-math-problems.pdf)
+- [Lean 4 starter for Problem 1](problems/lean/Problem1.lean) · [Verified proof](lean/problem1/README.md). Lean references for Problems 2 and 3 remain open.
+- [Reference solutions](answers/gpt-6.3-astra-high/解答.md) · [Reference PDF with attached ZIP](output/pdf/XCreeperPa-LLM-math-reference.pdf) · [Verification materials](answers/appendix/README.md)
 
-## Preliminary Probe Observations
-
-The following qualitative summary reflects **partial, non-systematic probe testing** conducted on **publicly available LLM Agent products existing at the time of release**. No formal or standardized benchmark evaluation has been performed yet:
-
-| Model / Product Family | Probe Observation |
-| --- | --- |
-| **GPT** | Able to complete all problems |
-| **Gemini** | Able to complete some problems |
-| **Claude** | Not tested |
-| **Chinese domestic models** | **DeepSeek v4.1 Flash 1214 (max)** (2026-12-14) completed part of the Basic tier (Problem 1 Basic passed; Problem 3 Basic reached a verified 36-step solution, 1 step above the 35-step optimum; Problem 2 and all Advanced proofs incomplete) |
-
-## Problems (Simplified Chinese Originals)
-
-Each problem specifies both **Basic** (基础) and **Advanced** (进阶) requirements:
-
-| # | Problem (Original Chinese Title) | Focus | Markdown |
-| :---: | --- | --- | --- |
-| 1 | 七图形不重叠放置问题 (*Seven-Shape Non-Overlapping Placement*) | Continuous geometric packing, exact SVG specification, and 20D uniqueness proof | [1-seven-shape-placement.md](problems/1-seven-shape-placement.md) |
-| 2 | 阶梯矩形移出问题 (*Staircase Rectangle Removal*) | Continuous rigid-body motion planning and asymptotically optimal $O(n)$ move construction | [2-staircase-rectangle-removal.md](problems/2-staircase-rectangle-removal.md) |
-| 3 | 带可擦除方向标记的格图最短引导游走 (*Shortest Guided Walk with Erasable Direction Marks*) | State-erasing grid graph navigation, optimal 35-step walk, and SAT-backed lower bound proof | [3-grid-guidance-walk.md](problems/3-grid-guidance-walk.md) |
-
-- **Compiled Problem Set PDF**: [output/pdf/XCreeperPa-LLM-math-problems.pdf](output/pdf/XCreeperPa-LLM-math-problems.pdf) (one page per problem)
-- **Merged Markdown Collection**: [面向 LLM 的数学小题.md](面向%20LLM%20的数学小题.md) (regenerated via `python problems/merge_problems.py`)
-- For single-problem testing, use the individual Markdown files under `problems/`.
-
-## Complete Reference Solutions, Grading & Reproducible Appendix
-
-- **Grading Rubric (Chinese)**: [answers/grading.md](answers/grading.md)
-- [**Revised solutions by GPT 6.3 Astra (high) and verification code (Chinese)**](answers/gpt-6.3-astra-high/解答.md). GPT 6.3 Astra (high) independently completed the original solutions to all three problems in ChatGPT Codex within 30 minutes. A subsequent review corrected an error bound in Problem 1 and the order of translations in Problem 2.
-- [**Partial solutions and verification record for DeepSeek v4.1 Flash 1214 (max) (Chinese)**](answers/deepseek-v4.1-flash-1214-max/README.md) (2026-12-14; original write-up in [解答.md](answers/deepseek-v4.1-flash-1214-max/解答.md)). Independently passed Problem 1 Basic (both exact placements and SVGs) and produced a verified 36-step walk for Problem 3 (1 step above the 35-step optimum, plus a verified SAT lower bound of $\ge 27$; note that the spaced string in `解答.md` drops the 3rd `E`, while the companion script and compact string pass official verification). Problem 2 and all Advanced requirements remain incomplete.
-- **GPT 6.3 Astra completed the Lean 4 proof of Problem 1.** In `v1.2.0`, both the basic and advanced uniqueness theorems passed full kernel verification using only `propext`, `Classical.choice` and `Quot.sound`. See the [theorems](lean/problem1/README.md), [reproduction instructions and certificates](lean/problem1/kernel/README.md) and [axiom audit](lean/problem1/kernel/audit.txt).
-- [Performance](lean/problem1/kernel/performance.md) · The full run took about 4 h 48 min for 13,817 modules with up to six concurrent jobs. See also the [earlier experiments](lean/kernel-pilot/README.md).
-- **Complete Reference Solutions PDF**: [output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf) (also embeds the full appendix archive)
-- **Reproducible Appendix (Browsable)**: [answers/appendix/](answers/appendix/) (see [answers/appendix/README.md](answers/appendix/README.md))
-- **Reproducible Appendix (ZIP Archive)**: [answers/XCreeperPa-LLM-math-appendix.zip](answers/XCreeperPa-LLM-math-appendix.zip), containing:
-  - Problem 1: SVG packings, exact rational checker, fixed-four 9D classification, and zero-float 20D global uniqueness verifier & certificates.
-  - Problem 2: Arbitrary-$n$ linear-step $O(n)$ motion generator, rigorous rational interval certificates, sample sequences, and an offline interactive animation.
-  - Problem 3: Interactive step-by-step replay (HTML/JSON) of a 35-step optimal solution, plus the SAT encoding, full DIMACS CNF formula, and lower-bound verification scripts ruling out $\le 34$ steps.
-- **XeLaTeX Sources**: [tex/](tex/) contains the full editable sources (`problems.tex` and `answers.tex`, compiled with XeLaTeX inside `tex/`).
+The public collection is a diagnostic probe. Its problems and solutions are openly available, so results alone cannot establish performance on unseen tasks.
 
 ## License & Citation
 

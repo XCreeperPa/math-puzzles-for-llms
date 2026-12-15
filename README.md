@@ -7,88 +7,53 @@
 
 出题人 **XCreeperPa**
 
-一组原创的、以谜题和挑战的形式呈现的数学与算法难题。每道题从直观的对象或可操作的规则出发，题意容易理解，鼓励用创造性构造、编程计算和严格论证来求解。题集考查大语言模型能否给出可核验的解，并进一步找到不同的构造、降低操作成本，或证明最优性与完整分类。
+一组原创的、以谜题和挑战的形式呈现的数学与算法难题。每道题从直观的对象或可操作的规则出发，题意容易理解，鼓励通过创造性构造、编程计算、自然语言论证与形式化证明（Lean 4）来求解。题集考查大语言模型（LLM）及其智能体产品（Agent）能否构造满足要求的具体实例，进一步优化构造、证明最优性或完成严格分类，并实现数学证明的形式化与构造方案的可视化。
 <!-- PROBLEM_HEADER_END -->
 
-> **English Title**: *Math Puzzles for LLMs*
+**[v2.0.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.0.0)**
 
----
+## 如何测评
 
-## 项目定位与开放策略
+每道题设基础和进阶两个难度，每个难度分别考查自然语言解答与 Lean 4 形式化证明。三个背景共六个数学任务、十二个测评点。两条线共享数学目标，进阶可以使用已完成的基础成果。
 
-- **原创探针测试**：本项目全部题目均为原创，定位为面向大语言模型深度推理、构造与证明能力的**探针测试（Diagnostic Probe）**，而非封闭式打榜题库。
-- **高开放度开源**：为促进 LLM 数学与算法测评方法的发展，本项目完整公开**全部题目、评阅标准、完整参考答案与证明、PDF 与 XeLaTeX 源码，以及机器可复算的验证代码与证书**。
-- **语言策略**：本项目以**简体中文**为第一语言，仅对项目名称与 README 提供英文版本（[README_EN.md](README_EN.md)）作为第二语言；**题目正文与参考答案保持中文原文，不提供英文翻译**。
-- **持续演进**：当前版本（`v1.2.0`）收录 3 道原创题（含 GPT 6.3 Astra (high) 三题解答修订版、第 1 题 Lean 4 完整纯内核证明，以及 DeepSeek v4.1 Flash 1214 (max) 探针测评归档），后续可能视情况继续扩充新题，并通过 GitHub Release 同步归档至 Zenodo。
+受测 LLM 或 Agent 先完成自然语言解答。通过核验后，同一 LLM 或 Agent 拿到**自己完成的解答**以及官方 Lean 4 定义和定理声明，继续完成形式化证明。第一、二题的自然语言作答还包括绘图或动画。实例计算与可视化暂不独立设项。
 
-## 关于数据污染的说明
+**每个测评点都先有参考答案，再开展测评。** 参考答案展示一种出题人认可的方向，其他正确解法同样认可。只认定完整成果，未完成的工作可以归档。
 
-> **本测评集仅为探针，本身不抗污染；但针对这套题目做专项优化是无效的，因为背后的命题思路本身是抗污染的。**
+[建设进度与测评流程](V2.md) · [评阅标准](grading.md) · [测评档案](evaluations/README.md)
 
-- **静态题集本身不抗污染**：由于题面、完整解答、证明过程及验证程序均已公开发布，这套具体题目本身不具备防数据污染能力，不应被当作长期封闭跑分榜单使用。
-- **专项优化/过拟合无效**：真正具备抗污染能力的不是这几道已公开的题目实例，而是这套题背后的**设计范式**——从极易理解的直观规则出发，将“基础可行构造”与“进阶最优性/唯一性严格证明”分层，并确保答案与证明具备客观、可独立复算的核验闭环。沿用同一思路可以持续构造新的题目与变体，因此仅对当前公开探针集做针对性优化并无实际意义。
+## 题面与作答模板
 
-## 部分探针测评概况
+| 题目 | 基础 | 进阶 | Lean 4 模板 |
+| --- | --- | --- | --- |
+| [七图形不重叠放置](problems/1-seven-shape-placement.md) | 给出两种不同摆法 | 证明分类完备 | [Problem1.lean](problems/lean/Problem1.lean) |
+| [阶梯矩形移出](problems/2-staircase-rectangle-removal.md) | 对所有规模构造合法运动 | 证明线性步数上界 | 待建设 |
+| [格图最短引导游走](problems/3-grid-guidance-walk.md) | 给出合法操作串 | 构造并证明最短游走 | 待建设 |
 
-以下记录基于**发布时已存在的公开 LLM Agent 产品**进行的部分探针测试观察，**尚未形成系统的、统一条件的基准评估**，仅供参考：
+[自然语言题册 PDF](output/pdf/XCreeperPa-LLM-math-problems.pdf) · [合并版 Markdown](面向 LLM 的数学小题.md)
 
-| 模型 / 产品系列 | 探针观察结果 |
-| --- | --- |
-| **GPT** | 可以完成全部题目 |
-| **Gemini** | 可以完成部分题目 |
-| **Claude** | 暂未测试 |
-| **国产模型** | **DeepSeek v4.1 Flash 1214 (max)**（2026-12-14）可完成部分基础题（第 1 题基础通过，第 3 题基础给出 36 步合法解、距最优 35 步差 1 步；第 2 题及全部进阶证明未完成） |
+## 参考答案与复算
 
-## 题面
+- [GPT 6.3 Astra（high）三题解答修订版](answers/gpt-6.3-astra-high/解答.md)及[参考答案册 PDF](output/pdf/XCreeperPa-LLM-math-reference.pdf)，后者内嵌复算附录。
+- [复算附录](answers/appendix/README.md)收录验证工具、实例、动画和证书，也可下载 [ZIP](answers/XCreeperPa-LLM-math-appendix.zip)。
+- [第一题 Lean 4 参考证明](lean/problem1/README.md)由 GPT 6.3 Astra 完成。[纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md)
 
-当前版本包含以下 3 道原创题，每题均设**基础**与**进阶**两档作答要求：
+## 开放策略
 
-| 编号 | 题目 | 核心考查方向 | Markdown |
-| :---: | --- | --- | --- |
-| 1 | 七图形不重叠放置问题 | 连续几何构造、SVG 精确表达与 20 维空间唯一性证明 | [1-seven-shape-placement.md](problems/1-seven-shape-placement.md) |
-| 2 | 阶梯矩形移出问题 | 连续刚体运动规划与 $O(n)$ 步数渐近最优构造 | [2-staircase-rectangle-removal.md](problems/2-staircase-rectangle-removal.md) |
-| 3 | 带可擦除方向标记的格图最短引导游走 | 含状态擦除的受限图搜索、最短路构造与下界证明 | [3-grid-guidance-walk.md](problems/3-grid-guidance-walk.md) |
+本项目是公开的诊断性探针。题面、答案与复算材料全部公开，LLM 及其 Agent 可能已经接触过这些具体实例。考查新问题上的迁移能力时，可沿用从直观规则到构造、最优性或完整分类的命题思路设计变体。题面与解答以简体中文发布。
 
-- **排版题册 PDF**：[output/pdf/XCreeperPa-LLM-math-problems.pdf](output/pdf/XCreeperPa-LLM-math-problems.pdf)（每题一页，适合直接阅读或投喂测试）
-- **整本合并版 Markdown**：[面向 LLM 的数学小题.md](面向%20LLM%20的数学小题.md)（可运行 `python problems/merge_problems.py` 重新生成）
-- 逐题测试时，可以直接使用 `problems/` 目录下对应的单题 Markdown。
+## 重建题册
 
-## 参考答案、评阅标准与复算附录
+在仓库根目录运行 `python problems/merge_problems.py` 更新合并版。安装 XeLaTeX 和 Python 的 pypdf 后，在 PowerShell 中运行以下命令生成两本 PDF 并嵌入附录。
 
-- **评阅标准**：[answers/grading.md](answers/grading.md)
-- [**GPT 6.3 Astra（high）三题解答（修订版）及复算程序**](answers/gpt-6.3-astra-high/解答.md)。模型在 ChatGPT Codex 上独立完成三题原解答，总用时不超过 30 分钟。复核后修正了第一题的误差界和第二题的平移顺序。
-- [**DeepSeek v4.1 Flash 1214 (max) 探针测评归档与复核说明**](answers/deepseek-v4.1-flash-1214-max/README.md)（2026-12-14，原解答见 [解答.md](answers/deepseek-v4.1-flash-1214-max/解答.md)）。模型完成第 1 题基础要求（两种精确合法摆法及 SVG）与第 3 题 36 步合法构造（距最优 35 步差 1 步，另经 SAT 证得下界 $\ge 27$ 步；主文档展示串漏抄 1 个 `E`，配套回放脚本与紧凑串已通过官方复核）；第 2 题及三题进阶要求均未完成。
-- **第 1 题 Lean 4 证明由 GPT 6.3 Astra 完成**。在 `v1.2.0` 中，基础定理和进阶唯一性定理均已通过纯内核验证，仅依赖 `propext`、`Classical.choice`、`Quot.sound`。见[定理陈述](lean/problem1/README.md)、[复现命令与证书](lean/problem1/kernel/README.md)和[公理审计](lean/problem1/kernel/audit.txt)。
-- [全量验证性能](lean/problem1/kernel/performance.md) · 本机六路并发约 4 小时 48 分钟，验证 13,817 个模块。另有[早期实验记录](lean/kernel-pilot/README.md)。
-- **完整参考答案册 PDF**：[output/pdf/XCreeperPa-LLM-math-reference.pdf](output/pdf/XCreeperPa-LLM-math-reference.pdf)（已内嵌完整复算附录 ZIP）
-- **复算附录（在线浏览）**：[answers/appendix/](answers/appendix/)（说明见 [answers/appendix/README.md](answers/appendix/README.md)）
-- **复算附录（打包下载）**：[answers/XCreeperPa-LLM-math-appendix.zip](answers/XCreeperPa-LLM-math-appendix.zip)，内含：
-  - 第 1 题：SVG 摆法图、有理数验算程序、四块固定 9 维分类与零浮点 20 维全局唯一性验证程序及证书；
-  - 第 2 题：任意规模 $O(n)$ 单块动作生成器、严格有理区间证书、多规模操作序列与离线交互动画；
-  - 第 3 题：35 步最优解逐步回放页面（HTML/JSON）、排除 34 步以内的 SAT 编码、完整 DIMACS 公式与验证脚本。
-- **XeLaTeX 源码**：[tex/](tex/) 保留题册与参考答案册的完整可编辑源码。在 `tex/` 目录分别使用 XeLaTeX 编译 `problems.tex` 与 `answers.tex` 即可重新生成 PDF。
-
-## 仓库结构
-
-```text
-.
-├── README.md                                     # 中文主说明
-├── README_EN.md                                  # English README
-├── 面向 LLM 的数学小题.md                          # 合并版题集 Markdown
-├── problems/                                     # 逐题 Markdown 与合并脚本
-├── answers/
-│   ├── grading.md                                # 评阅标准
-│   ├── gpt-6.3-astra-high/                       # GPT 6.3 Astra (high) 解答修订版、图示、动画与复算程序
-│   ├── deepseek-v4.1-flash-1214-max/             # DeepSeek v4.1 Flash 1214 (max) 部分成果归档与复核说明
-│   ├── appendix/                                 # 解压后的复算程序、证书与回放
-│   └── XCreeperPa-LLM-math-appendix.zip          # 打包版复算附录
-├── lean/
-│   └── problem1/                                 # 第 1 题 Lean 4 形式化证明（GPT 6.3 Astra (persistent)）
-├── output/pdf/                                   # 题册与参考答案册 PDF
-├── tex/                                          # XeLaTeX 源文件
-├── LICENSE / LICENSE-CONTENT / LICENSE-CODE      # 开源协议
-├── CITATION.cff                                  # 引用元数据
-└── .zenodo.json                                  # Zenodo 归档元数据
+```powershell
+Push-Location tex
+foreach ($name in 'problems','answers') {
+    xelatex -halt-on-error "$name.tex"
+    xelatex -halt-on-error "$name.tex"
+}
+python package_pdf.py .
+Pop-Location
 ```
 
 ## 开源协议与引用

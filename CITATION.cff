@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this probe collection, please cite it as below."
 title: "面向 LLM 的数学小题 (Math Puzzles for LLMs)"
-version: "1.2.0"
+version: "2.0.0"
 date-released: "2026-12-15"
 authors:
   - family-names: "XCreeperPa"
@@ -11,6 +11,7 @@ doi: "10.5281/zenodo.24943624"
 license: "CC-BY-4.0"
 keywords:
   - "LLM evaluation"
+  - "Agent evaluation"
   - "mathematical reasoning"
   - "diagnostic probe"
   - "math puzzles"
@@ -18,10 +19,5 @@ keywords:
   - "Lean 4"
   - "formal verification"
 abstract: >-
-  An original, openly released diagnostic probe collection of mathematical and
-  algorithmic puzzles for evaluating large language models, including complete
-  problem statements, full reference solutions, proofs, PDF/XeLaTeX sources,
-  and independently reproducible verification code and certificates. Simplified
-  Chinese is the primary language; English is provided for the project title
-  and README. GPT 6.3 Astra completed the Lean 4 proof of Problem 1.
-  Both the basic and advanced theorems passed full kernel verification.
+  This collection presents original mathematical and algorithmic challenges as puzzles. Each starts with familiar objects or simple rules and invites creative constructions, computation, natural-language arguments and formal proofs in Lean 4. The puzzles test whether large language models (LLMs) and their agent products (Agents) can construct valid examples, improve them, prove optimality or classify all solutions, and formalize proofs and visualize constructions.
+  Version 2.0.0 includes natural-language references for all three puzzles and kernel-verified Lean 4 proofs of both tasks in Problem 1 by GPT 6.3 Astra.
