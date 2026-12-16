@@ -21,3 +21,8 @@
 使用官方定义和定理声明，完成相应构造与证明。可添加辅助定义和引理，可使用 Mathlib 等可信库。注明实际使用的 Lean 及依赖版本。提交的构造和定理须通过内核检查，不能依赖占位证明或自行假设的结论。
 
 [第一题模板](problems/lean/Problem1.lean)与[参考证明](lean/problem1/README.md)采用 Lean 4.36.0 和 Mathlib 4.36.0。将模板复制到含 Mathlib 的项目，用自己的两种摆法补全 `sol₁`、`sol₂`，完成 `problem1_basic`。进阶沿用这两个定义并完成 `problem1_advanced`。可用 `lake env lean Problem1.lean` 检查文件，并查看末尾的公理依赖。
+
+[第二题定义与命题](problems/lean/Problem2.lean)和[参考证明](lean/problem2/README.md)同样采用 Lean 4.36.0 和 Mathlib 4.36.0。在 `Staircase` 命名空间中证明以下命题，并用 `#print axioms` 检查公理依赖。
+
+- 基础 `problem2_basic : Basic` 要求对每个 n ≥ 3 证明存在一串有限操作，每一步在整个闭时间区间内都合法，且最后全部矩形都已移出。
+- 进阶 `problem2_advanced : Advanced` 要求证明存在统一的操作序列函数和与 n 无关的自然数常数 C，使得对所有 n ≥ 3，序列均为合法解且长度至多为 Cn。允许使用非可计算函数，常数可自行选取。

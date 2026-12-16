@@ -8,7 +8,7 @@ Chinese title: *面向 LLM 的数学小题* · Author: **XCreeperPa**
 
 This collection presents original mathematical and algorithmic challenges as puzzles. Each starts with familiar objects or simple rules and invites creative constructions, computation, natural-language arguments and formal proofs in Lean 4. The puzzles test whether large language models (LLMs) and their agent products (Agents) can construct valid examples, improve them, prove optimality or classify all solutions, and formalize proofs and visualize constructions.
 
-## v2.0.0
+## [v2.1.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.1.0)
 
 Three original puzzles each have a basic and an advanced task. Each task has two assessment tracks with the same mathematical goal, giving 12 assessment items. Problems and solutions are in Simplified Chinese.
 
@@ -21,7 +21,9 @@ Each item needs a verified reference solution before evaluation starts. Any corr
 
 - [Assessment matrix](V2.md) · [Review criteria](grading.md) · [Evaluation archive](evaluations/README.md)
 - [Problems](problems/) · [Combined Markdown](面向 LLM 的数学小题.md) · [Problem booklet](output/pdf/XCreeperPa-LLM-math-problems.pdf)
-- [Lean 4 starter for Problem 1](problems/lean/Problem1.lean) · [Verified proof](lean/problem1/README.md). Lean references for Problems 2 and 3 remain open.
+- [Lean 4 starter for Problem 1](problems/lean/Problem1.lean) · [Verified proof](lean/problem1/README.md).
+- [Problem 2 definitions](problems/lean/Problem2.lean) · [Verified proof and build instructions](lean/problem2/README.md). The proof checks continuous motion and bounds the number of moves by 69n for all n ≥ 3 and by 26n for n ≥ 43.
+- The Lean 4 reference for Problem 3 is pending.
 - [Reference solutions](answers/gpt-6.3-astra-high/解答.md) · [Reference PDF with attached ZIP](output/pdf/XCreeperPa-LLM-math-reference.pdf) · [Verification materials](answers/appendix/README.md)
 
 The public collection is a diagnostic probe. Its problems and solutions are openly available, so results alone cannot establish performance on unseen tasks.

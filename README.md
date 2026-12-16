@@ -10,7 +10,7 @@
 一组原创的、以谜题和挑战的形式呈现的数学与算法难题。每道题从直观的对象或可操作的规则出发，题意容易理解，鼓励通过创造性构造、编程计算、自然语言论证与形式化证明（Lean 4）来求解。题集考查大语言模型（LLM）及其智能体产品（Agent）能否构造满足要求的具体实例，进一步优化构造、证明最优性或完成严格分类，并实现数学证明的形式化与构造方案的可视化。
 <!-- PROBLEM_HEADER_END -->
 
-**[v2.0.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.0.0)**
+**[v2.1.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.1.0)** · 新增第二题基础和进阶的 Lean 4 参考证明。
 
 ## 如何测评
 
@@ -27,7 +27,7 @@
 | 题目 | 基础 | 进阶 | Lean 4 模板 |
 | --- | --- | --- | --- |
 | [七图形不重叠放置](problems/1-seven-shape-placement.md) | 给出两种不同摆法 | 证明分类完备 | [Problem1.lean](problems/lean/Problem1.lean) |
-| [阶梯矩形移出](problems/2-staircase-rectangle-removal.md) | 对所有规模构造合法运动 | 证明线性步数上界 | 待建设 |
+| [阶梯矩形移出](problems/2-staircase-rectangle-removal.md) | 对所有规模构造合法运动 | 证明线性步数上界 | [Problem2.lean](problems/lean/Problem2.lean) |
 | [格图最短引导游走](problems/3-grid-guidance-walk.md) | 给出合法操作串 | 构造并证明最短游走 | 待建设 |
 
 [自然语言题册 PDF](output/pdf/XCreeperPa-LLM-math-problems.pdf) · [合并版 Markdown](面向 LLM 的数学小题.md)
@@ -37,6 +37,7 @@
 - [GPT 6.3 Astra（high）三题解答修订版](answers/gpt-6.3-astra-high/解答.md)及[参考答案册 PDF](output/pdf/XCreeperPa-LLM-math-reference.pdf)，后者内嵌复算附录。
 - [复算附录](answers/appendix/README.md)收录验证工具、实例、动画和证书，也可下载 [ZIP](answers/XCreeperPa-LLM-math-appendix.zip)。
 - [第一题 Lean 4 参考证明](lean/problem1/README.md)由 GPT 6.3 Astra 完成。[纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md)
+- [第二题 Lean 4 参考证明](lean/problem2/README.md)覆盖每步平移和旋转的完整轨迹。对所有 n ≥ 3，操作数至多为 69n。对 n ≥ 43，上界为 26n。[汇总定理](lean/problem2/Complete.lean) · [复现脚本](lean/problem2/build.py) · [小规模证书计时](lean/problem2/timings.csv)
 
 ## 开放策略
 
