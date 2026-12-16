@@ -67,6 +67,7 @@ Pop-Location
 如在评测报告、论文或公开讨论中使用本项目，请注明作者 **XCreeperPa** 与项目出处（亦可通过仓库根目录的 [CITATION.cff](CITATION.cff) 自动生成引用）：
 
 - **Zenodo Concept DOI（始终指向最新版本）**：`10.5281/zenodo.24943624`（https://doi.org/10.5281/zenodo.24943624）
+- **Zenodo `v2.1.0` DOI** · [10.5281/zenodo.25269531](https://doi.org/10.5281/zenodo.25269531)
 - **Zenodo `v2.0.0` DOI** · [10.5281/zenodo.25244636](https://doi.org/10.5281/zenodo.25244636)
 - **Zenodo `v1.2.0` DOI**：`10.5281/zenodo.25243258`（https://doi.org/10.5281/zenodo.25243258）
 - **Zenodo `v1.1.1` DOI**：`10.5281/zenodo.25202521`（https://doi.org/10.5281/zenodo.25202521）
