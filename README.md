@@ -28,7 +28,7 @@
 | --- | --- | --- | --- |
 | [七图形不重叠放置](problems/1-seven-shape-placement.md) | 给出两种不同摆法 | 证明分类完备 | [Problem1.lean](problems/lean/Problem1.lean) |
 | [阶梯矩形移出](problems/2-staircase-rectangle-removal.md) | 对所有规模构造合法运动 | 证明线性步数上界 | [Problem2.lean](problems/lean/Problem2.lean) |
-| [格图最短引导游走](problems/3-grid-guidance-walk.md) | 给出合法操作串 | 构造并证明最短游走 | 待建设 |
+| [格图最短引导游走](problems/3-grid-guidance-walk.md) | 给出合法操作串 | 构造并证明最短游走 | [Problem3.lean](problems/lean/Problem3.lean) |
 
 [自然语言题册 PDF](output/pdf/XCreeperPa-LLM-math-problems.pdf) · [合并版 Markdown](面向 LLM 的数学小题.md)
 
@@ -38,6 +38,7 @@
 - [复算附录](answers/appendix/README.md)收录验证工具、实例、动画和证书，也可下载 [ZIP](answers/XCreeperPa-LLM-math-appendix.zip)。
 - [第一题 Lean 4 参考证明](lean/problem1/README.md)由 GPT 6.3 Astra 完成。[纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md)
 - [第二题 Lean 4 参考证明](lean/problem2/README.md)覆盖每步平移和旋转的完整轨迹。对所有 n ≥ 3，操作数至多为 69n。对 n ≥ 43，上界为 26n。[汇总定理](lean/problem2/Complete.lean) · [复现脚本](lean/problem2/build.py) · [小规模证书计时](lean/problem2/timings.csv)
+- [第三题基础 Lean 4 参考证明](lean/problem3/Problem3.lean)验证参考答案中的操作串在 35 个计费步内命中全部目标。[复现与公理审计](lean/problem3/README.md)
 
 ## 开放策略
 
