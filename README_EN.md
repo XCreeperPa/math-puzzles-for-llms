@@ -23,7 +23,7 @@ Each item needs a verified reference solution before evaluation starts. Any corr
 - [Problems](problems/) · [Combined Markdown](面向 LLM 的数学小题.md) · [Problem booklet](output/pdf/XCreeperPa-LLM-math-problems.pdf)
 - [Lean 4 starter for Problem 1](problems/lean/Problem1.lean) · [Verified proof](lean/problem1/README.md).
 - [Problem 2 definitions](problems/lean/Problem2.lean) · [Verified proof and build instructions](lean/problem2/README.md). The proof checks continuous motion and bounds the number of moves by 69n for all n ≥ 3 and by 26n for n ≥ 43.
-- [Lean 4 starter for Problem 3](problems/lean/Problem3.lean) · [Verified 35-step solution](lean/problem3/Problem3.lean) · [Reproduction instructions](lean/problem3/README.md). The optimality proof is pending.
+- [Lean 4 starter for Problem 3](problems/lean/Problem3.lean) · [Verified 35-step solution](lean/problem3/Problem3.lean) · [Optimality proof](lean/problem3/Advanced.lean) · [Reproduction and axiom audit](lean/problem3/README.md). Lean rules out every solution using 34 or fewer charged steps.
 - [Reference solutions](answers/gpt-6.3-astra-high/解答.md) · [Reference PDF with attached ZIP](output/pdf/XCreeperPa-LLM-math-reference.pdf) · [Verification materials](answers/appendix/README.md)
 
 The public collection is a diagnostic probe. Its problems and solutions are openly available, so results alone cannot establish performance on unseen tasks.

@@ -38,7 +38,7 @@
 - [复算附录](answers/appendix/README.md)收录验证工具、实例、动画和证书，也可下载 [ZIP](answers/XCreeperPa-LLM-math-appendix.zip)。
 - [第一题 Lean 4 参考证明](lean/problem1/README.md)由 GPT 6.3 Astra 完成。[纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md)
 - [第二题 Lean 4 参考证明](lean/problem2/README.md)覆盖每步平移和旋转的完整轨迹。对所有 n ≥ 3，操作数至多为 69n。对 n ≥ 43，上界为 26n。[汇总定理](lean/problem2/Complete.lean) · [复现脚本](lean/problem2/build.py) · [小规模证书计时](lean/problem2/timings.csv)
-- [第三题基础 Lean 4 参考证明](lean/problem3/Problem3.lean)验证参考答案中的操作串在 35 个计费步内命中全部目标。[复现与公理审计](lean/problem3/README.md)
+- 第三题的 [Lean 4 基础证明](lean/problem3/Problem3.lean)验证了 35 个计费步的解，[进阶证明](lean/problem3/Advanced.lean)排除了所有 34 步以内的解，因此最优值为 35。[证明思路、复现与公理审计](lean/problem3/README.md)
 
 ## 开放策略
 
