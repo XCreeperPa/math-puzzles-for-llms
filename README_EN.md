@@ -12,23 +12,45 @@ This collection presents original mathematical and algorithmic challenges as puz
 
 All 12 assessment items now have verified reference solutions. The new Lean 4 proof establishes that 35 charged steps are optimal for Problem 3.
 
-Three original puzzles each have a basic and an advanced task. Each task has two assessment tracks with the same mathematical goal, giving 12 assessment items. Problems and solutions are in Simplified Chinese.
+## How evaluation works
 
-1. The LLM or Agent first solves the task in natural language. The first problem also requires SVG drawings. The second requires concrete motion sequences and animations.
-2. After the solution is accepted, the same LLM or Agent receives **its own solution** and the official Lean 4 definitions and theorem statements. Advanced tasks may use completed basic results.
+Each of the three puzzles has a basic task and an advanced task. Each task has two assessment tracks with the same mathematical goal, giving 12 assessment items in total. The problems and solutions are in Simplified Chinese.
 
-Each item needs a verified reference solution before evaluation starts. Any correct approach is welcome. Only completed work counts. Partial attempts may be archived. Computation and visualization remain a possible future track.
+1. The LLM or agent first solves the task in natural language. Problem 1 also requires SVG drawings. Problem 2 requires concrete motion sequences and animations. Computation and visualization are not scored separately.
+2. Once the solution passes review, the same LLM or agent receives **its own solution** and the official Lean 4 definitions and theorem statements to formalize the proof. Advanced tasks may build on completed basic tasks.
 
-## Materials
+Evaluation begins only after a reference solution has been verified for the item. Any correct approach is welcome.
 
-- [Assessment matrix](V2.md) · [Review criteria](grading.md) · [Evaluation archive](evaluations/README.md)
-- [Problems](problems/) · [Combined Markdown](面向 LLM 的数学小题.md) · [Problem booklet](output/pdf/XCreeperPa-LLM-math-problems.pdf)
-- [Lean 4 starter for Problem 1](problems/lean/Problem1.lean) · [Verified proof](lean/problem1/README.md).
-- [Problem 2 definitions](problems/lean/Problem2.lean) · [Verified proof and build instructions](lean/problem2/README.md). The proof checks continuous motion and bounds the number of moves by 69n for all n ≥ 3 and by 26n for n ≥ 43.
-- [Lean 4 starter for Problem 3](problems/lean/Problem3.lean) · [Verified 35-step solution](lean/problem3/Problem3.lean) · [Optimality proof](lean/problem3/Advanced.lean) · [Reproduction and axiom audit](lean/problem3/README.md). Lean rules out every solution using 34 or fewer charged steps.
-- [Reference solutions](answers/gpt-6.3-astra-high/解答.md) · [Reference PDF with attached ZIP](output/pdf/XCreeperPa-LLM-math-reference.pdf) · [Verification materials](answers/appendix/README.md)
+**Each item is scored independently.** Only complete solutions receive credit. There is no partial credit. Incomplete submissions may be archived.
 
-The public collection is a diagnostic probe. Its problems and solutions are openly available, so results alone cannot establish performance on unseen tasks.
+[Assessment matrix and procedure](V2.md) · [Review criteria](grading.md) · [Evaluation archive](evaluations/README.md)
+
+## Problems and Lean 4 templates
+
+| Problem | Basic task | Advanced task | Lean 4 template |
+| --- | --- | --- | --- |
+| [Packing seven shapes without overlap](problems/1-seven-shape-placement.md) | Give two inequivalent arrangements | Prove the classification is complete | [Problem1.lean](problems/lean/Problem1.lean) |
+| [Removing rectangles from a staircase](problems/2-staircase-rectangle-removal.md) | Construct legal motions for every size | Prove a linear upper bound on the number of moves | [Problem2.lean](problems/lean/Problem2.lean) |
+| [Shortest guided walk on a grid](problems/3-grid-guidance-walk.md) | Give a valid action sequence | Find a shortest walk and prove optimality | [Problem3.lean](problems/lean/Problem3.lean) |
+
+[Problem booklet (PDF)](output/pdf/XCreeperPa-LLM-math-problems.pdf) · [Combined Markdown](面向 LLM 的数学小题.md)
+
+## Reference solutions
+
+All 12 assessment items have verified reference solutions. None of the puzzles are open problems.
+
+XCreeperPa and several versions of GPT jointly produced most of the natural-language solutions. GPT 6.3 Astra produced most of the Lean 4 proofs.
+
+| Material | Reference solutions | Reproduction and verification |
+| --- | --- | --- |
+| Natural-language solutions for all three puzzles | [Revised solutions](answers/gpt-6.3-astra-high/解答.md) · [Solution booklet with embedded appendix (PDF)](output/pdf/XCreeperPa-LLM-math-reference.pdf) | [Verification appendix](answers/appendix/README.md) · [Download ZIP](answers/XCreeperPa-LLM-math-appendix.zip) |
+| Seven shapes | [Lean 4 proof](lean/problem1/README.md) | [Kernel verification](lean/problem1/kernel/README.md) · [Axiom audit](lean/problem1/kernel/audit.txt) · [Timings](lean/problem1/kernel/performance.md) · [Pilot experiments](lean/kernel-pilot/README.md) |
+| Staircase rectangles | [Lean 4 proof](lean/problem2/README.md) · [Main theorems](lean/problem2/Complete.lean) | [Build script](lean/problem2/build.py) · [Certificate timings for small cases](lean/problem2/timings.csv) |
+| Guided grid walk | [Basic Lean 4 proof](lean/problem3/Problem3.lean) · [Proof that 35 charged steps are optimal](lean/problem3/Advanced.lean) | [Proof outline, reproduction and axiom audit](lean/problem3/README.md) |
+
+## Openness and data contamination
+
+We aim to make as much of the project public as possible. The published problems, reference solutions and supporting materials could appear in model training data. So far, we have observed no clear evidence of such contamination in our evaluations.
 
 ## License & Citation
 

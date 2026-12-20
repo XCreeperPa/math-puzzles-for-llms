@@ -18,7 +18,9 @@
 
 受测 LLM 或 Agent 先完成自然语言解答。通过核验后，同一 LLM 或 Agent 拿到**自己完成的解答**以及官方 Lean 4 定义和定理声明，继续完成形式化证明。第一、二题的自然语言作答还包括绘图或动画。实例计算与可视化暂不独立设项。
 
-**每个测评点都先有参考答案，再开展测评。** 参考答案展示一种出题人认可的方向，其他正确解法同样认可。只认定完整成果，未完成的工作可以归档。
+**每个测评点都先有参考答案，再开展测评。** 参考答案展示一种出题人认可的方向，其他正确解法同样认可。
+
+每个测评点独立评分，仅认可完整解答，不设部分分。未完成的解答可归档留存。
 
 [建设进度与测评流程](V2.md) · [评阅标准](grading.md) · [测评档案](evaluations/README.md)
 
@@ -32,31 +34,22 @@
 
 [自然语言题册 PDF](output/pdf/XCreeperPa-LLM-math-problems.pdf) · [合并版 Markdown](面向 LLM 的数学小题.md)
 
-## 参考答案与复算
+## 参考答案
 
-- [GPT 6.3 Astra（high）三题解答修订版](answers/gpt-6.3-astra-high/解答.md)及[参考答案册 PDF](output/pdf/XCreeperPa-LLM-math-reference.pdf)，后者内嵌复算附录。
-- [复算附录](answers/appendix/README.md)收录验证工具、实例、动画和证书，也可下载 [ZIP](answers/XCreeperPa-LLM-math-appendix.zip)。
-- [第一题 Lean 4 参考证明](lean/problem1/README.md)由 GPT 6.3 Astra 完成。[纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md)
-- [第二题 Lean 4 参考证明](lean/problem2/README.md)覆盖每步平移和旋转的完整轨迹。对所有 n ≥ 3，操作数至多为 69n。对 n ≥ 43，上界为 26n。[汇总定理](lean/problem2/Complete.lean) · [复现脚本](lean/problem2/build.py) · [小规模证书计时](lean/problem2/timings.csv)
-- 第三题的 [Lean 4 基础证明](lean/problem3/Problem3.lean)验证了 35 个计费步的解，[进阶证明](lean/problem3/Advanced.lean)排除了所有 34 步以内的解，因此最优值为 35。[证明思路、复现与公理审计](lean/problem3/README.md)
+本项目的 12 个测评点均已解决，并提供经过核验的参考答案。所有题目均非开放问题。
+
+自然语言参考答案主要由 XCreeperPa 与不同版本的 GPT 共同完成，Lean 4 形式化参考证明主要由 GPT 6.3 Astra 完成。
+
+| 内容 | 参考答案 | 复算与验证 |
+| --- | --- | --- |
+| 三题自然语言解答 | [三题解答修订版](answers/gpt-6.3-astra-high/解答.md) · [参考答案册 PDF（内嵌复算附录）](output/pdf/XCreeperPa-LLM-math-reference.pdf) | [复算附录](answers/appendix/README.md) · [下载 ZIP](answers/XCreeperPa-LLM-math-appendix.zip) |
+| 七图形不重叠放置 | [Lean 4 证明](lean/problem1/README.md) | [纯内核复现](lean/problem1/kernel/README.md) · [公理审计](lean/problem1/kernel/audit.txt) · [验证耗时](lean/problem1/kernel/performance.md) · [早期实验](lean/kernel-pilot/README.md) |
+| 阶梯矩形移出 | [Lean 4 证明](lean/problem2/README.md) · [汇总定理](lean/problem2/Complete.lean) | [复现脚本](lean/problem2/build.py) · [小规模证书计时](lean/problem2/timings.csv) |
+| 格图最短引导游走 | [Lean 4 基础证明](lean/problem3/Problem3.lean) · [35 步最优性证明](lean/problem3/Advanced.lean) | [证明思路、复现与公理审计](lean/problem3/README.md) |
 
 ## 开放策略
 
-本项目是公开的诊断性探针。题面、答案与复算材料全部公开，LLM 及其 Agent 可能已经接触过这些具体实例。考查新问题上的迁移能力时，可沿用从直观规则到构造、最优性或完整分类的命题思路设计变体。题面与解答以简体中文发布。
-
-## 重建题册
-
-在仓库根目录运行 `python problems/merge_problems.py` 更新合并版。安装 XeLaTeX 和 Python 的 pypdf 后，在 PowerShell 中运行以下命令生成两本 PDF 并嵌入附录。
-
-```powershell
-Push-Location tex
-foreach ($name in 'problems','answers') {
-    xelatex -halt-on-error "$name.tex"
-    xelatex -halt-on-error "$name.tex"
-}
-python package_pdf.py .
-Pop-Location
-```
+本项目遵循尽可能公开的原则。由于题面、参考答案及相关材料均已公开，测评存在数据污染的可能性。截至目前，尚未在实际测评中发现明确的数据污染现象。
 
 ## 开源协议与引用
 
