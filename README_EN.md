@@ -40,6 +40,7 @@ This repository is dual-licensed (see [LICENSE](LICENSE)):
 If you use or reference this collection in evaluations, papers, or public discussions, please credit **XCreeperPa** and cite the repository (see [CITATION.cff](CITATION.cff)):
 
 - **Zenodo Concept DOI (always resolves to the latest version)**: `10.5281/zenodo.24943624` (https://doi.org/10.5281/zenodo.24943624)
+- **Zenodo `v2.2.0` DOI** · [10.5281/zenodo.25433937](https://doi.org/10.5281/zenodo.25433937)
 - **Zenodo `v2.1.0` DOI** · [10.5281/zenodo.25269531](https://doi.org/10.5281/zenodo.25269531)
 - **Zenodo `v2.0.0` DOI** · [10.5281/zenodo.25244636](https://doi.org/10.5281/zenodo.25244636)
 - **Zenodo `v1.2.0` DOI**: `10.5281/zenodo.25243258` (https://doi.org/10.5281/zenodo.25243258)
