@@ -27,4 +27,4 @@
 - 基础 `problem2_basic : Basic` 要求对每个 n ≥ 3 证明存在一串有限操作，每一步在整个闭时间区间内都合法，且最后全部矩形都已移出。
 - 进阶 `problem2_advanced : Advanced` 要求证明存在统一的操作序列函数和与 n 无关的自然数常数 C，使得对所有 n ≥ 3，序列均为合法解且长度至多为 Cn。允许使用非可计算函数，常数可自行选取。
 
-[第三题模板](problems/lean/Problem3.lean)和[基础参考证明](lean/problem3/README.md)采用 Lean 4.36.0，无需 Mathlib。在 `GridWalk` 命名空间中填写操作串 `sol` 和计费步数 `steps`，完成 `problem3_basic`。进阶还须完成 `problem3_advanced`，证明所有返回正值的操作串计费均不低于 `steps`。若进阶更换操作串，须对新答案重新证明基础定理。
+[第三题模板](problems/lean/Problem3.lean)和[基础与进阶参考证明](lean/problem3/README.md)采用 Lean 4.36.0，无需 Mathlib。在 `GridWalk` 命名空间中填写操作串 `sol` 和计费步数 `steps`，完成 `problem3_basic`。进阶还须完成 `problem3_advanced`，证明所有返回正值的操作串计费均不低于 `steps`。若进阶更换操作串，须对新答案重新证明基础定理。

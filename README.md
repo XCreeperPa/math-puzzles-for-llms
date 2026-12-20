@@ -10,7 +10,7 @@
 一组原创的、以谜题和挑战的形式呈现的数学与算法难题。每道题从直观的对象或可操作的规则出发，题意容易理解，鼓励通过创造性构造、编程计算、自然语言论证与形式化证明（Lean 4）来求解。题集考查大语言模型（LLM）及其智能体产品（Agent）能否构造满足要求的具体实例，进一步优化构造、证明最优性或完成严格分类，并实现数学证明的形式化与构造方案的可视化。
 <!-- PROBLEM_HEADER_END -->
 
-**[v2.1.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.1.0)** · 新增第二题基础和进阶的 Lean 4 参考证明。
+**[v2.2.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.2.0)** · 三题的基础与进阶任务均已收录自然语言解答和 Lean 4 证明，[12 个测评点](V2.md)的参考答案全部齐备。
 
 ## 如何测评
 

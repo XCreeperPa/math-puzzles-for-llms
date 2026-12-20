@@ -8,7 +8,9 @@ Chinese title: *面向 LLM 的数学小题* · Author: **XCreeperPa**
 
 This collection presents original mathematical and algorithmic challenges as puzzles. Each starts with familiar objects or simple rules and invites creative constructions, computation, natural-language arguments and formal proofs in Lean 4. The puzzles test whether large language models (LLMs) and their agent products (Agents) can construct valid examples, improve them, prove optimality or classify all solutions, and formalize proofs and visualize constructions.
 
-## [v2.1.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.1.0)
+## [v2.2.0](https://github.com/XCreeperPa/math-puzzles-for-llms/releases/tag/v2.2.0)
+
+All 12 assessment items now have verified reference solutions. The new Lean 4 proof establishes that 35 charged steps are optimal for Problem 3.
 
 Three original puzzles each have a basic and an advanced task. Each task has two assessment tracks with the same mathematical goal, giving 12 assessment items. Problems and solutions are in Simplified Chinese.
 

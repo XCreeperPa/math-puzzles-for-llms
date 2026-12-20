@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this probe collection, please cite it as below."
 title: "面向 LLM 的数学小题 (Math Puzzles for LLMs)"
-version: "2.1.0"
-date-released: "2026-12-16"
+version: "2.2.0"
+date-released: "2026-12-20"
 authors:
   - family-names: "XCreeperPa"
     alias: "XCreeperPa"
@@ -20,4 +20,4 @@ keywords:
   - "formal verification"
 abstract: >-
   This collection presents original mathematical and algorithmic challenges as puzzles. Each starts with familiar objects or simple rules and invites creative constructions, computation, natural-language arguments and formal proofs in Lean 4. The puzzles test whether large language models (LLMs) and their agent products (Agents) can construct valid examples, improve them, prove optimality or classify all solutions, and formalize proofs and visualize constructions.
-  Version 2.1.0 includes natural-language references for all three puzzles and kernel-verified Lean 4 proofs of the basic and advanced tasks in Problems 1 and 2.
+  Version 2.2.0 includes natural-language solutions and kernel-verified Lean 4 proofs for the basic and advanced tasks of all three puzzles. The new proof establishes the minimum of 35 charged steps for the grid walk.
